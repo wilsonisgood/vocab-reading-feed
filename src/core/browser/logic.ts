@@ -2,6 +2,10 @@
 import type { StatusFilter, TalkSummary } from "../types";
 
 export type LengthFilter = "all" | "lt10" | "10to20" | "gt20";
+/** IELTS band estimate (METHOD §3.7); talks missing from the bundled index never match a band. */
+export type IeltsFilter = "all" | "5" | "6" | "7";
+/** slug → estimated IELTS band. */
+export type LevelIndex = ReadonlyMap<string, number>;
 
 export interface BrowserFilter {
   /** "" = all topics. */
@@ -11,9 +15,10 @@ export interface BrowserFilter {
   length: LengthFilter;
   /** Load/read/favorite status (METHOD §3.4). */
   status: StatusFilter;
+  ielts: IeltsFilter;
 }
 
-export const EMPTY_FILTER: BrowserFilter = { topic: "", keyword: "", length: "all", status: "all" };
+export const EMPTY_FILTER: BrowserFilter = { topic: "", keyword: "", length: "all", status: "all", ielts: "all" };
 
 /** Key sets the status filter needs; all keys are `loadedKey(source, id)`. */
 export interface StatusContext {
@@ -75,8 +80,18 @@ export function matchesLength(duration: number, f: LengthFilter): boolean {
   }
 }
 
-export function matchesFilter(t: TalkSummary, f: BrowserFilter, ctx: StatusContext = EMPTY_CONTEXT): boolean {
+export function matchesIelts(slug: string, f: IeltsFilter, levels: LevelIndex): boolean {
+  return f === "all" || levels.get(slug) === Number(f);
+}
+
+export function matchesFilter(
+  t: TalkSummary,
+  f: BrowserFilter,
+  ctx: StatusContext = EMPTY_CONTEXT,
+  levels: LevelIndex = new Map(),
+): boolean {
   if (!matchesStatus(t.slug, f.status, ctx)) return false;
+  if (!matchesIelts(t.slug, f.ielts, levels)) return false;
   if (f.topic !== "" && !t.topics.includes(f.topic)) return false;
   const kw = f.keyword.trim().toLowerCase();
   if (kw !== "" && !t.title.toLowerCase().includes(kw) && !t.speaker.toLowerCase().includes(kw)) return false;
@@ -88,8 +103,9 @@ export function filterTalks(
   f: BrowserFilter,
   ctx: StatusContext = EMPTY_CONTEXT,
   hidden: ReadonlySet<string> = new Set(),
+  levels: LevelIndex = new Map(),
 ): TalkSummary[] {
-  return items.filter((t) => !isHidden(t.slug, hidden) && matchesFilter(t, f, ctx));
+  return items.filter((t) => !isHidden(t.slug, hidden) && matchesFilter(t, f, ctx, levels));
 }
 
 /** Sorted distinct topics across the loaded pages. */

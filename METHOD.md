@@ -238,6 +238,15 @@ POST https://www.ted.com/graphql   content-type: application/json
 - 補做：`rf-source: ted` 但沒有 `cover` 的舊筆記，打開時抓一次 talk 頁（`TedClient.fetchImages`），
   用 `processFrontMatter` 補寫 `cover`／`thumbnail`（§1 已有的欄位，不改格式合約）；失敗就等下次插件載入再試。
 
+### 3.7 IELTS 篩選（2026-12-06 使用者要求；規則暫定、未校準）
+- 瀏覽面板篩選列加「IELTS：全部／5／6／7」；列表每列的資訊行後面加 `· IELTS n`。
+- 等級來自內建清單 `src/core/ted/ieltsLevels.json`（`{"5": [slug…], "6": […], "7": […]}`），由
+  `pipeline/tools/ted_level_trial.py analyze` 產生；只有 slug 與等級，⛔ 不含原文（憲法 1）。
+- 不在清單裡的 talk（較新的、表演類）選了 5／6／7 就不列；選「全部」照常列。
+- 暫定規則（CEFR 對照 IELTS 5≈B1、6≈B2、7≈C1）：以 CEFR-J 1.5＋Octanove C1/C2 詞表算覆蓋率，
+  B1 以內 ≥ 95% → 5；B2 以內 ≥ 95% → 6；其餘 → 7。只看詞彙，不看語速；wpm < 80（表演類）不分級。
+  數字見 LEDGER 2026-12-06。發布前要在插件裡標詞表出處（CEFR-J 要求引用；Octanove 是 CC BY-SA 4.0）。
+
 ## 4. （之後）BBC 時間戳管線
 
 v1 不做。設計保留在 git 歷史 `ed3a6c8` 的 METHOD.md（段落切法、指紋 fp、時間戳 JSON、whisper 對齊、驗收門檻），

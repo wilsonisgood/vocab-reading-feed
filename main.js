@@ -701,8 +701,279 @@ var noTranscript_default = [
 // src/core/ted/noTranscript.ts
 var NO_TRANSCRIPT = new Set(noTranscript_default);
 
+// src/core/ted/ieltsLevels.json
+var ieltsLevels_default = {
+  "5": [
+    "abigail_washburn_building_us_china_relations_by_banjo",
+    "adam_alter_why_our_screens_make_us_less_happy",
+    "adam_de_la_zerda_we_can_start_winning_the_war_against_cancer",
+    "adam_sadowsky_how_to_engineer_a_viral_music_video",
+    "adam_whybrew_why_you_should_talk_about_your_anxiety_at_work",
+    "adeola_fayehun_africa_is_a_sleeping_giant_i_m_trying_to_wake_it_up",
+    "adriann_negreros_don_t_be_a_jerk_to_your_barista_and_other_thoughts_on_frontline_work",
+    "ameera_harouda_why_i_put_myself_in_danger_to_tell_the_stories_of_gaza",
+    "becci_manson_re_touching_lives_through_photos",
+    "betty_hart_how_compassion_could_save_your_strained_relationships",
+    "brenda_romero_gaming_for_understanding",
+    "chetna_gala_sinha_how_women_in_rural_india_turned_courage_into_capital",
+    "chin_teng_lin_the_mind_reading_potential_of_ai",
+    "christopher_bell_bring_on_the_female_superheroes",
+    "daan_roosegaarde_a_smog_vacuum_cleaner_and_other_magical_city_designs",
+    "dan_gilbert_why_we_make_bad_decisions",
+    "david_carson_design_and_discovery",
+    "david_ikard_the_real_story_of_rosa_parks_and_why_we_need_to_confront_myths_about_black_history",
+    "doug_roble_digital_humans_that_look_just_like_us",
+    "freeman_dyson_let_s_look_for_life_in_the_outer_solar_system",
+    "hamdi_ulukaya_the_anti_ceo_playbook",
+    "jaime_lerner_a_song_of_the_city",
+    "jonathan_harris_the_web_as_art",
+    "joshua_johnson_and_blake_mycoskie_the_secret_to_deeper_conversations",
+    "lorrie_faith_cranor_what_s_wrong_with_your_pa_w0rd",
+    "luvvie_ajayi_jones_how_to_be_a_professional_troublemaker",
+    "margaret_heffernan_dare_to_disagree",
+    "mesmin_destin_how_everyday_interactions_shape_your_future",
+    "michael_green_how_flags_unite_and_divide_us",
+    "nancy_frates_meet_the_mom_who_started_the_ice_bucket_challenge",
+    "naomi_mcdougall_jones_what_it_s_like_to_be_a_woman_in_hollywood",
+    "neil_frauenglass_and_anuj_gupta_you_have_more_power_than_you_realize",
+    "ronny_edry_israel_and_iran_a_love_story",
+    "russell_wilson_my_secret_to_staying_focused_under_pressure",
+    "sergey_brin_why_google_glass",
+    "seyi_oyesola_a_hospital_tour_in_nigeria",
+    "sian_leah_beilock_why_we_choke_under_pressure_and_how_to_avoid_it",
+    "tom_hulme_what_can_we_learn_from_shortcuts",
+    "william_kamkwamba_how_i_harnessed_the_wind"
+  ],
+  "6": [
+    "a_j_jacobs_how_healthy_living_nearly_killed_me",
+    "a_j_jacobs_my_journey_to_thank_all_the_people_responsible_for_my_morning_coffee",
+    "a_j_jacobs_my_year_of_living_biblically",
+    "a_j_jacobs_the_evolution_of_the_coffee_cup_lid",
+    "a_j_jacobs_the_world_s_largest_family_reunion_we_re_all_invited",
+    "aala_el_khani_what_it_s_like_to_be_a_parent_in_a_war_zone",
+    "aaron_bastani_a_socialist_perspective_on_the_pursuit_of_happiness",
+    "aaron_huey_america_s_native_prisoners_of_war",
+    "aaron_koblin_visualizing_ourselves_with_crowd_sourced_data",
+    "aaron_o_connell_making_sense_of_a_visible_quantum_object",
+    "aaswath_raman_how_we_can_turn_the_cold_of_outer_space_into_a_renewable_resource",
+    "abdoulaye_diabate_how_to_end_malaria_once_and_for_all",
+    "abe_davis_new_video_technology_that_reveals_an_object_s_hidden_properties",
+    "abha_dawesar_life_in_the_digital_now",
+    "abhishek_gopalka_how_motivation_can_fix_public_systems",
+    "abigail_disney_dignity_isn_t_a_privilege_it_s_a_worker_s_right",
+    "abraham_verghese_a_doctor_s_touch",
+    "achim_steiner_humanity_s_planet_shaping_powers_and_what_they_mean_for_the_future",
+    "adam_davidson_what_we_learned_from_teetering_on_the_fiscal_cliff",
+    "adam_foss_a_prosecutor_s_vision_for_a_better_justice_system",
+    "adam_galinsky_how_to_speak_up_for_yourself",
+    "adam_garone_healthier_men_one_moustache_at_a_time",
+    "adam_grant_how_to_stop_languishing_and_start_finding_flow",
+    "adam_grant_the_surprising_habits_of_original_thinkers",
+    "adam_grant_what_frogs_in_hot_water_can_teach_us_about_thinking_again",
+    "adam_kucharski_why_does_uncertainty_bother_us_so_much",
+    "adam_mosseri_a_creator_led_internet_built_on_blockchain",
+    "adam_munder_how_ai_can_bridge_the_deaf_and_hearing_worlds",
+    "adam_ostrow_after_your_final_status_update",
+    "adam_savage_how_simple_ideas_lead_to_scientific_discoveries",
+    "adam_savage_my_love_letter_to_cosplay",
+    "adam_spencer_why_i_fell_in_love_with_monster_prime_numbers",
+    "adetayo_bamiduro_africa_s_path_to_clean_mobility_driven_by_motorcycles",
+    "adie_delaney_an_aerialist_on_listening_to_your_body_s_signals",
+    "aditi_gupta_a_taboo_free_way_to_talk_about_periods",
+    "adong_judith_how_i_use_art_to_bridge_misunderstanding",
+    "adora_svitak_what_adults_can_learn_from_kids",
+    "adrian_k_haugabrook_3_ways_to_lower_the_barriers_to_higher_education",
+    "adriana_galvan_3_reasons_to_take_risks_like_a_teenager",
+    "ali_kashani_a_friendly_autonomous_robot_that_delivers_your_food",
+    "alison_gopnik_what_do_babies_think",
+    "amanda_renteria_a_bold_plan_to_transform_access_to_the_us_social_safety_net",
+    "amy_cuddy_your_body_language_may_shape_who_you_are",
+    "anand_agarawala_rethink_the_desktop_with_bumptop",
+    "anne_lamott_12_truths_i_learned_from_life_and_writing",
+    "annie_rauwerda_the_joy_of_learning_random_things_on_wikipedia",
+    "ashwini_anburajan_how_cryptocurrency_can_help_start_ups_get_investment_capital",
+    "avi_loeb_my_search_for_proof_aliens_exist",
+    "beau_lotto_and_cirque_du_soleil_how_we_experience_awe_and_why_it_matters",
+    "bill_clinton_my_wish_rebuilding_rwanda",
+    "bill_ford_a_future_beyond_traffic_gridlock",
+    "brian_cox_why_we_need_the_explorers",
+    "cameron_sinclair_my_wish_a_call_for_open_source_architecture",
+    "candy_chang_before_i_die_i_want_to",
+    "casey_gerald_the_gospel_of_doubt",
+    "catherine_mohr_the_tradeoffs_of_building_green",
+    "chance_coughenour_how_your_pictures_can_help_reclaim_lost_history",
+    "chimamanda_ngozi_adichie_the_danger_of_a_single_story",
+    "chris_gerdes_the_future_race_car_150mph_and_no_driver",
+    "christina_costa_how_gratitude_rewires_your_brain",
+    "christopher_emdin_teach_teachers_how_to_create_magic",
+    "deepa_narayan_7_beliefs_that_can_silence_women_and_how_to_unlearn_them",
+    "dilip_ratha_the_hidden_force_in_global_economics_sending_money_home",
+    "drew_mccartor_the_deadly_threat_affecting_millions_and_how_to_prevent_it",
+    "dustin_schroeder_how_we_look_kilometers_below_the_antarctic_ice_sheet",
+    "ed_gavagan_a_story_about_knots_and_surgeons",
+    "elizabeth_cawein_how_to_build_a_thriving_music_scene_in_your_city",
+    "emma_hart_self_assembling_robots_and_the_potential_of_artificial_evolution",
+    "farida_nabourema_is_your_country_at_risk_of_becoming_a_dictatorship_here_s_how_to_know",
+    "fredy_peccerelli_a_forensic_anthropologist_who_brings_closure_for_the_disappeared",
+    "gail_reed_where_to_train_the_world_s_doctors_cuba",
+    "german_santillan_a_taste_of_mexico_s_ancient_chocolate_making_tradition",
+    "gina_gutierrez_the_relationship_between_sex_and_imagination",
+    "golan_levin_art_that_looks_back_at_you",
+    "guy_winch_why_we_all_need_to_practice_emotional_first_aid",
+    "hadyn_parry_re_engineering_mosquitos_to_fight_disease",
+    "haley_van_dyck_how_a_start_up_in_the_white_house_is_changing_business_as_usual",
+    "halla_tomasdottir_use_your_voice_vote_and_wallet_for_climate_action",
+    "hans_rosling_the_good_news_of_the_decade_we_re_winning_the_war_against_child_mortality",
+    "helen_fisher_the_brain_in_love",
+    "henna_pryor_want_to_get_ahead_at_work_risk_the_awkward_moments",
+    "hetain_patel_who_am_i_think_again",
+    "huang_hung_how_american_and_chinese_values_shaped_the_coronavirus_response",
+    "hugh_evans_what_does_it_mean_to_be_a_citizen_of_the_world",
+    "irwin_redlener_how_to_survive_a_nuclear_attack",
+    "isadora_kosofsky_intimate_photos_of_a_senior_love_triangle",
+    "jackson_katz_violence_against_women_it_s_a_men_s_issue",
+    "james_balog_time_lapse_proof_of_extreme_ice_loss",
+    "jamie_drummond_let_s_crowdsource_the_world_s_goals",
+    "jen_gunter_do_you_really_need_8_hours_of_sleep_every_night",
+    "jennifer_aaker_and_naomi_bagdonas_why_great_leaders_take_humor_seriously",
+    "jennifer_golbeck_your_social_media_likes_expose_more_than_you_think",
+    "jenny_chase_solar_energy_is_even_cheaper_than_you_think",
+    "jill_shargaa_please_please_people_let_s_put_the_awe_back_in_awesome",
+    "jimmy_wales_the_birth_of_wikipedia",
+    "jinha_lee_reach_into_the_computer_and_grab_a_pixel",
+    "jonathan_marks_in_praise_of_conflict",
+    "june_jo_lee_our_savory_spicy_significant_relationship_with_food",
+    "karen_gurney_the_truth_about_faking_orgasms",
+    "kate_adams_4_larger_than_life_lessons_from_soap_operas",
+    "keke_palmer_how_i_set_myself_free",
+    "keller_rinaudo_cliffton_a_mini_robot_powered_by_your_phone",
+    "kristen_wenz_what_if_a_single_human_right_could_change_the_world",
+    "kwabena_boahen_a_computer_that_works_like_the_brain",
+    "lara_setrakian_3_ways_to_fix_a_broken_news_industry",
+    "larry_brilliant_a_global_pandemic_calls_for_global_solutions",
+    "lauren_dunford_the_future_isn_t_just_coded_it_s_built",
+    "lisa_harouni_a_primer_on_3d_printing",
+    "ludwick_marishane_a_bath_without_water",
+    "luis_von_ahn_how_to_make_learning_as_addictive_as_social_media",
+    "margaret_gould_stewart_how_giant_websites_design_for_you_and_a_billion_others_too",
+    "mark_forsyth_what_s_a_snollygoster_a_short_lesson_in_political_speak",
+    "mark_rober_my_60_million_science_experiment",
+    "mark_t_rivera_3_ways_to_better_connect_with_your_coworkers",
+    "martin_j_eppler_want_to_give_a_great_presentation_use_ugly_sketches",
+    "meklit_hadero_the_unexpected_beauty_of_everyday_sounds",
+    "meredith_wilson_parfet_how_to_handle_grief_at_work_and_beyond",
+    "myriam_sidibe_the_simple_power_of_hand_washing",
+    "nighat_dad_how_pakistani_women_are_taking_the_internet_back",
+    "nithya_vaduganathan_5_hiring_tips_every_company_and_job_seeker_should_know",
+    "pattie_gonia_why_joy_is_a_serious_way_to_take_action",
+    "paul_ewald_can_we_domesticate_germs",
+    "paul_greenberg_the_four_fish_we_re_overeating_and_what_to_eat_instead",
+    "penny_chisholm_the_tiny_creature_that_secretly_powers_the_planet",
+    "peter_singer_the_why_and_how_of_effective_altruism",
+    "priya_parker_3_steps_to_turn_everyday_get_togethers_into_transformative_gatherings",
+    "randall_munroe_comics_that_ask_what_if",
+    "robert_neuwirth_the_age_old_sharing_economies_of_africa_and_why_we_should_scale_them",
+    "safeena_husain_a_bold_plan_to_empower_1_6_million_out_of_school_girls_in_india",
+    "sal_khan_let_s_use_video_to_reinvent_education",
+    "sarah_crawford_bohl_how_to_speak_up_even_when_you_don_t_want_to",
+    "shaka_senghor_why_your_worst_deeds_don_t_define_you",
+    "sharon_brous_it_s_time_to_reclaim_religion",
+    "sheikha_al_mayassa_globalizing_the_local_localizing_the_global",
+    "sheryl_wudunn_our_century_s_greatest_injustice",
+    "solitaire_townsend_are_ad_agencies_pr_firms_and_lobbyists_destroying_the_climate",
+    "sonaar_luthra_we_need_to_track_the_world_s_water_like_we_track_the_weather",
+    "stephanie_kelton_the_big_myth_of_government_deficits",
+    "steve_ramirez_and_xu_liu_a_mouse_a_laser_beam_a_manipulated_memory",
+    "susan_colantuono_the_career_advice_you_probably_didn_t_get",
+    "susan_david_the_gift_and_power_of_emotional_courage",
+    "thomas_thwaites_how_i_built_a_toaster_from_scratch",
+    "todd_scott_an_intergalactic_guide_to_using_a_defibrillator",
+    "tracie_keesee_how_police_and_the_public_can_create_safer_neighborhoods_together",
+    "tracie_revis_a_new_national_park_to_reclaim_indigenous_land",
+    "trevor_aaronson_how_this_fbi_strategy_is_actually_creating_us_based_terrorists",
+    "tristram_stuart_the_global_food_waste_scandal",
+    "victor_ochen_the_intersection_of_war_and_climate_change",
+    "wanjira_mathai_3_ways_to_uproot_a_culture_of_corruption",
+    "wendy_de_la_rosa_pay_off_your_credit_cards_faster_with_these_4_easy_changes",
+    "xu_hao_how_we_re_turning_pollution_into_toys_toothpaste_and_more",
+    "zeynep_tufekci_online_social_change_easy_to_organize_hard_to_win"
+  ],
+  "7": [
+    "aarathi_krishnan_5_ethical_principles_for_digitizing_humanitarian_aid",
+    "aaron_morris_how_your_body_could_become_its_own_diagnostic_lab",
+    "abbas_ardehali_the_miracle_of_organ_donation_and_a_breakthrough_for_the_future",
+    "abigail_marsh_why_some_people_are_more_altruistic_than_others",
+    "achenyo_idachaba_how_i_turned_a_deadly_plant_into_a_thriving_business",
+    "adam_aleksic_are_we_cooked_how_social_media_shapes_your_language",
+    "adam_aleksic_why_are_people_starting_to_sound_like_chatgpt",
+    "adam_bry_the_invisible_infrastructure_in_the_sky",
+    "adam_driver_my_journey_from_marine_to_actor",
+    "adam_garske_how_designing_brand_new_enzymes_could_change_the_world",
+    "adam_grant_are_you_a_giver_or_a_taker",
+    "adam_grosser_a_mobile_fridge_for_vaccines",
+    "adam_savage_my_obsession_with_objects_and_the_stories_they_tell",
+    "aditi_shankardass_a_second_opinion_on_developmental_disorders",
+    "adjany_costa_lasting_conservation_led_by_indigenous_heritage",
+    "al_gore_what_the_fossil_fuel_industry_doesn_t_want_you_to_know",
+    "anand_giridharadas_a_tale_of_two_americas_and_the_mini_mart_where_they_collided",
+    "anjan_sundaram_meet_our_planet_s_hidden_defenders",
+    "ayana_elizabeth_johnson_a_coral_reef_love_story",
+    "ben_katchor_comics_of_bygone_new_york",
+    "benjamin_lewis_could_psychedelics_help_patients_in_therapy",
+    "beth_viner_why_businesses_need_a_dreamer_s_magic_and_a_doer_s_realism",
+    "caroline_weaver_why_the_pencil_is_perfect",
+    "christopher_bahl_a_new_type_of_medicine_custom_made_with_tiny_proteins",
+    "claudia_vega_the_hidden_cost_of_buying_gold",
+    "dan_dennett_cute_sexy_sweet_funny",
+    "daniel_bogre_udell_how_to_save_a_language_from_extinction",
+    "david_brooks_should_you_live_for_your_resume_or_your_eulogy",
+    "dessa_can_we_choose_to_fall_out_of_love_sep_2019",
+    "don_levy_a_cinematic_journey_through_visual_effects",
+    "don_tapscott_how_the_blockchain_is_changing_money_and_business",
+    "glenn_cantave_how_augmented_reality_is_changing_activism",
+    "greg_gage_how_a_dragonfly_s_brain_is_designed_to_kill",
+    "hartmut_neven_quantum_computers_aren_t_what_you_think_they_re_cooler",
+    "henna_maria_uusitupa_how_the_gut_microbes_you_re_born_with_affect_your_lifelong_health",
+    "jeff_smith_lessons_in_business_from_prison",
+    "jeffrey_t_reed_can_ai_help_us_speak_with_wolves",
+    "jen_gunter_the_truth_about_yeast_in_your_body",
+    "jen_gunter_what_s_a_food_allergy_and_what_s_not",
+    "jennifer_brea_what_happens_when_you_have_a_disease_doctors_can_t_diagnose",
+    "jing_corpuz_5_values_for_repairing_the_harms_of_colonialism",
+    "kashfia_rahman_how_risk_taking_changes_a_teenager_s_brain",
+    "mads_tang_christensen_the_brain_science_of_obesity",
+    "marc_bamuthi_joseph_what_soccer_can_teach_us_about_freedom",
+    "mark_tyndall_the_harm_reduction_model_of_drug_addiction_treatment",
+    "maryn_mckenna_what_do_we_do_when_antibiotics_don_t_work_any_more",
+    "nancy_n_chen_the_inaccurate_link_between_body_ideals_and_health",
+    "nanjira_sambuli_what_ancestral_intelligence_can_teach_us_about_ai",
+    "parag_khanna_how_megacities_are_changing_the_map_of_the_world",
+    "peter_attia_is_the_obesity_crisis_hiding_a_bigger_problem",
+    "richard_resnick_welcome_to_the_genomic_revolution",
+    "rives_a_mockingbird_remix_of_ted2006",
+    "roman_krznaric_how_to_be_a_good_ancestor",
+    "shimon_steinberg_natural_pest_control_using_bugs",
+    "shyam_sankar_the_rise_of_human_computer_cooperation",
+    "siddhartha_mukherjee_soon_we_ll_cure_diseases_with_a_cell_not_a_pill",
+    "stephen_wolfram_how_to_think_computationally_about_ai_the_universe_and_everything",
+    "steven_cowley_fusion_is_energy_s_future",
+    "stewart_brand_what_squatter_cities_can_teach_us",
+    "tammy_ma_the_secret_force_for_limitless_energy_lasers",
+    "tan_le_a_headset_that_reads_your_brainwaves",
+    "victoria_gill_what_a_nun_can_teach_a_scientist_about_ecology",
+    "vishaan_chakrabarti_how_we_can_design_timeless_cities_for_our_collective_future",
+    "yadvinder_malhi_how_to_measure_the_planet_s_heartbeat"
+  ]
+};
+
+// src/core/ted/ieltsLevels.ts
+var bands = ieltsLevels_default;
+var IELTS_LEVELS = new Map(
+  Object.entries(bands).flatMap(([band, slugs]) => slugs.map((s) => [s, Number(band)]))
+);
+
 // src/core/browser/logic.ts
-var EMPTY_FILTER = { topic: "", keyword: "", length: "all", status: "all" };
+var EMPTY_FILTER = { topic: "", keyword: "", length: "all", status: "all", ielts: "all" };
 var EMPTY_CONTEXT = { loaded: /* @__PURE__ */ new Set(), read: /* @__PURE__ */ new Set(), favorites: /* @__PURE__ */ new Set() };
 function matchesStatus(slug, status2, ctx) {
   const key = tedKey(slug);
@@ -745,15 +1016,19 @@ function matchesLength(duration, f) {
       return duration > 1200;
   }
 }
-function matchesFilter(t, f, ctx = EMPTY_CONTEXT) {
+function matchesIelts(slug, f, levels) {
+  return f === "all" || levels.get(slug) === Number(f);
+}
+function matchesFilter(t, f, ctx = EMPTY_CONTEXT, levels = /* @__PURE__ */ new Map()) {
   if (!matchesStatus(t.slug, f.status, ctx)) return false;
+  if (!matchesIelts(t.slug, f.ielts, levels)) return false;
   if (f.topic !== "" && !t.topics.includes(f.topic)) return false;
   const kw = f.keyword.trim().toLowerCase();
   if (kw !== "" && !t.title.toLowerCase().includes(kw) && !t.speaker.toLowerCase().includes(kw)) return false;
   return matchesLength(t.duration, f.length);
 }
-function filterTalks(items, f, ctx = EMPTY_CONTEXT, hidden = /* @__PURE__ */ new Set()) {
-  return items.filter((t) => !isHidden(t.slug, hidden) && matchesFilter(t, f, ctx));
+function filterTalks(items, f, ctx = EMPTY_CONTEXT, hidden = /* @__PURE__ */ new Set(), levels = /* @__PURE__ */ new Map()) {
+  return items.filter((t) => !isHidden(t.slug, hidden) && matchesFilter(t, f, ctx, levels));
 }
 function collectTopics(items) {
   return [...new Set(items.flatMap((t) => t.topics))].sort((a, b) => a.localeCompare(b));
@@ -786,6 +1061,12 @@ var LENGTH_LABELS = [
   ["lt10", "< 10 \u5206"],
   ["10to20", "10\u201320 \u5206"],
   ["gt20", "> 20 \u5206"]
+];
+var IELTS_LABELS = [
+  ["all", "IELTS\uFF1A\u5168\u90E8"],
+  ["5", "IELTS 5"],
+  ["6", "IELTS 6"],
+  ["7", "IELTS 7"]
 ];
 var BrowserView = class extends import_obsidian2.ItemView {
   constructor(leaf, deps) {
@@ -847,6 +1128,12 @@ var BrowserView = class extends import_obsidian2.ItemView {
     for (const [v, label] of LENGTH_LABELS) lenSel.createEl("option", { value: v, text: label });
     lenSel.onchange = () => {
       this.filter.length = lenSel.value;
+      this.onFilterChanged();
+    };
+    const ieltsSel = bar.createEl("select", { cls: "dropdown rf-filter-ielts" });
+    for (const [v, label] of IELTS_LABELS) ieltsSel.createEl("option", { value: v, text: label });
+    ieltsSel.onchange = () => {
+      this.filter.ielts = ieltsSel.value;
       this.onFilterChanged();
     };
     this.listEl = root.createDiv("rf-browser-list");
@@ -911,7 +1198,7 @@ var BrowserView = class extends import_obsidian2.ItemView {
   }
   visible() {
     const hidden = /* @__PURE__ */ new Set([...NO_TRANSCRIPT, ...this.deps.getSettings().noTranscript]);
-    return filterTalks(this.items, this.filter, this.statusContext(), hidden);
+    return filterTalks(this.items, this.filter, this.statusContext(), hidden, IELTS_LEVELS);
   }
   /** Fetch the next page when either scroll container is near its bottom (or not scrollable). */
   checkBottom() {
@@ -1066,7 +1353,11 @@ var BrowserView = class extends import_obsidian2.ItemView {
     const title = body.createDiv({ cls: "rf-row-title" });
     (0, import_obsidian2.setIcon)(title.createSpan({ cls: "rf-row-now", attr: { "aria-label": "\u64AD\u653E\u4E2D" } }), "volume-2");
     title.appendText(item.title);
-    body.createDiv({ cls: "rf-row-meta", text: `${item.speaker} \xB7 ${item.published} \xB7 ${formatDuration(item.duration)}` });
+    const band = IELTS_LEVELS.get(item.slug);
+    body.createDiv({
+      cls: "rf-row-meta",
+      text: `${item.speaker} \xB7 ${item.published} \xB7 ${formatDuration(item.duration)}` + (band ? ` \xB7 IELTS ${band}` : "")
+    });
     const tags = body.createDiv("rf-row-tags");
     if (isLoaded) tags.createSpan({ cls: "rf-tag rf-tag-loaded", text: "\u5DF2\u8F09\u5165" });
     for (const t of item.topics) tags.createSpan({ cls: "rf-tag", text: t });

@@ -24,7 +24,7 @@ v1 目標：**TED、只串流**。面板列出 TED 演講（標題、講者、�
 | V1-10 書的章節筆記（`rf-source: book`，METHOD §1.2） | ✅ | 程式＋測試完成；桌面＋iPhone 播 m4a、拖曳（Range）待實機 |
 | V1-11 我的書（從使用者自己的書庫下載章節，METHOD §5） | ✅ | 程式＋測試完成；對真的書庫實機下載／更新待驗 |
 | V1-12 播放歷史（METHOD §3.5，分支 `feat/play-history`） | ✅ | 程式＋測試完成；面板外觀（尤其是手機底部 sheet）、點一筆接著播待實機 |
-| IELTS 5／6／7 分級（試算） | 🔵 | 200 場試算完（LEDGER 2026-12-06）；等使用者聽 20–30 場標等級來校準門檻 |
+| IELTS 5／6／7 分級（METHOD §3.7，分支 `feat/ielts-filter`） | 🔵 | 面板篩選已做（暫定規則、全量清單）；使用者實際用過後再討論門檻／要不要加語速 |
 | V1-13 頂部橫幅＋舊筆記補 cover（METHOD §3.6，分支 `feat/ted-banner`） | ✅ | 桌面實機確認；手機版面待使用者測 |
 ## V1-0 插件骨架（主 session 自己做）
 - [x] 照 `../obsidian-vocab-tracker` 的工具鏈：`package.json` scripts（typecheck → lint → test → build = `npm run check`）、
@@ -114,9 +114,10 @@ v1 目標：**TED、只串流**。面板列出 TED 演講（標題、講者、�
 
 ## IELTS 分級（試算中；結果見 LEDGER 2026-12-06）
 - [x] 抽 200 場算 B1／B2 詞彙覆蓋率、語速、句長（`pipeline/tools/ted_level_trial.py`）。
-- [ ] 使用者聽 20–30 場、自己標 5／6／7 → 回推門檻（覆蓋率＋語速）。
-- [ ] 決定：索引放哪（插件內建 JSON／伺服器）、要不要寫進 frontmatter（動 METHOD §1 = 必停點）、詞表出處標示。
-- [ ] 表演類（wpm < 80）排除或另標。
+- [x] 面板篩選列「IELTS：全部／5／6／7」＋列表顯示 `IELTS n`（METHOD §3.7）；全量 talk 的內建清單。
+- [ ] 使用者用過後討論：門檻、要不要加語速、聽 20–30 場校準。
+- [ ] 發布前：設定頁或 README 標詞表出處（CEFR-J 引用、Octanove CC BY-SA 4.0）。
+- [ ] 新 talk 不在內建清單 → 目前選 5／6／7 時不列；要不要載入時即時算（寫 frontmatter = 動 METHOD §1，必停點）。
 
 ## 之後（v1 不做）
 - BBC 6 Minute English：要先在 `pipeline/` 用 whisper 算時間戳並發布（設計見 METHOD §4）。

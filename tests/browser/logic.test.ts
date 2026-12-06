@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import {
-  collectTopics, EMPTY_FILTER, isHidden, matchesStatus, filterTalks, formatDuration, loadedKey, matchesLength, tedKey, uniquePath,
+  collectTopics, EMPTY_FILTER, isHidden, matchesIelts, matchesStatus, filterTalks, formatDuration, loadedKey, matchesLength, tedKey, uniquePath,
 } from "../../src/core/browser/logic";
 import type { TalkSummary } from "../../src/core/types";
 
@@ -16,6 +16,14 @@ describe("filters", () => {
     t("c", { title: "Cities", speaker: "Cara CLIMATE", topics: ["design"], duration: 1200 }),
     t("d", { title: "Long", topics: ["science"], duration: 1201 }),
   ];
+  it("ielts band: only talks in the index with that band; unknown talks never match a band", () => {
+    const levels = new Map([["a", 5], ["b", 6], ["c", 7]]);
+    expect(filterTalks(items, { ...EMPTY_FILTER, ielts: "6" }, undefined, undefined, levels).map((x) => x.slug)).toEqual(["b"]);
+    expect(filterTalks(items, { ...EMPTY_FILTER, ielts: "all" }, undefined, undefined, levels)).toHaveLength(4);
+    expect(matchesIelts("d", "7", levels)).toBe(false);
+    expect(matchesIelts("d", "all", levels)).toBe(true);
+    expect(filterTalks(items, { ...EMPTY_FILTER, ielts: "5" })).toHaveLength(0);
+  });
   it("topic", () => {
     expect(filterTalks(items, { ...EMPTY_FILTER, topic: "science" }).map((x) => x.slug)).toEqual(["a", "d"]);
   });

@@ -4,10 +4,11 @@ import { readRfKey } from "../../core/note/parse";
 import { notePath, renderNote } from "../../core/note/render";
 import { NoTranscriptError } from "../../core/ted/talkPage";
 import { NO_TRANSCRIPT } from "../../core/ted/noTranscript";
+import { IELTS_LEVELS } from "../../core/ted/ieltsLevels";
 import { RF_READ_KEY, type ReadingFeedSettings, type StatusFilter, type TalkSummary } from "../../core/types";
 import {
   collectTopics, EMPTY_FILTER, filterTalks, formatDuration, loadedKey, tedKey, uniquePath,
-  type BrowserFilter, type LengthFilter, type StatusContext,
+  type BrowserFilter, type IeltsFilter, type LengthFilter, type StatusContext,
 } from "../../core/browser/logic";
 import type { TedClient } from "../../services/ted/TedClient";
 
@@ -48,6 +49,13 @@ const LENGTH_LABELS: [LengthFilter, string][] = [
   ["lt10", "< 10 分"],
   ["10to20", "10–20 分"],
   ["gt20", "> 20 分"],
+];
+
+const IELTS_LABELS: [IeltsFilter, string][] = [
+  ["all", "IELTS：全部"],
+  ["5", "IELTS 5"],
+  ["6", "IELTS 6"],
+  ["7", "IELTS 7"],
 ];
 
 export class BrowserView extends ItemView {
@@ -117,6 +125,12 @@ export class BrowserView extends ItemView {
     for (const [v, label] of LENGTH_LABELS) lenSel.createEl("option", { value: v, text: label });
     lenSel.onchange = () => {
       this.filter.length = lenSel.value as LengthFilter;
+      this.onFilterChanged();
+    };
+    const ieltsSel = bar.createEl("select", { cls: "dropdown rf-filter-ielts" });
+    for (const [v, label] of IELTS_LABELS) ieltsSel.createEl("option", { value: v, text: label });
+    ieltsSel.onchange = () => {
+      this.filter.ielts = ieltsSel.value as IeltsFilter;
       this.onFilterChanged();
     };
 
@@ -189,7 +203,7 @@ export class BrowserView extends ItemView {
   private visible(): TalkSummary[] {
     // Bundled + runtime-found no-transcript talks are not listed at all (METHOD §2.5).
     const hidden = new Set([...NO_TRANSCRIPT, ...this.deps.getSettings().noTranscript]);
-    return filterTalks(this.items, this.filter, this.statusContext(), hidden);
+    return filterTalks(this.items, this.filter, this.statusContext(), hidden, IELTS_LEVELS);
   }
 
   private readonly onScroll = (): void => this.checkBottom();
@@ -357,7 +371,11 @@ export class BrowserView extends ItemView {
     const title = body.createDiv({ cls: "rf-row-title" });
     setIcon(title.createSpan({ cls: "rf-row-now", attr: { "aria-label": "播放中" } }), "volume-2");
     title.appendText(item.title);
-    body.createDiv({ cls: "rf-row-meta", text: `${item.speaker} · ${item.published} · ${formatDuration(item.duration)}` });
+    const band = IELTS_LEVELS.get(item.slug);
+    body.createDiv({
+      cls: "rf-row-meta",
+      text: `${item.speaker} · ${item.published} · ${formatDuration(item.duration)}` + (band ? ` · IELTS ${band}` : ""),
+    });
     const tags = body.createDiv("rf-row-tags");
     if (isLoaded) tags.createSpan({ cls: "rf-tag rf-tag-loaded", text: "已載入" });
     for (const t of item.topics) tags.createSpan({ cls: "rf-tag", text: t });

@@ -1,7 +1,7 @@
 """試算：TED 演講能不能按 IELTS 5／6／7（≈ CEFR B1／B2／C1）分級。
 
 用法：
-  python3 -I pipeline/tools/ted_level_trial.py fetch [N]   抽 N 場（預設 200，seed 固定）抓逐字稿
+  python3 -I pipeline/tools/ted_level_trial.py fetch [N|all]   抽 N 場（預設 200，seed 固定）或全部抓逐字稿
   python3 -I pipeline/tools/ted_level_trial.py analyze     算指標、印分布、寫 pipeline/data/ted_level_trial.json
 
 - 逐字稿只存在 pipeline/.cache/ted_text/（gitignore；憲法 1：原文不進 repo、不發布）。
@@ -24,15 +24,17 @@ LOG = ROOT / "data" / "ted_transcript.jsonl"
 TEXT = ROOT / ".cache" / "ted_text"
 WL = ROOT / ".cache" / "wordlists"
 OUT = ROOT / "data" / "ted_level_trial.json"
+BANDS = ROOT.parent / "src" / "core" / "ted" / "ieltsLevels.json"  # 插件內建：只有 slug 與等級
 
 
-def sample(n: int) -> list[str]:
+def sample(n: int | None) -> list[str]:
+    """n=None → 全部有逐字稿的 talk（ted_transcript.jsonl 裡 ok 的）。"""
     ok = [json.loads(l) for l in LOG.read_text(encoding="utf-8").splitlines()]
     slugs = sorted(r["slug"] for r in ok if r["ok"])
-    return random.Random(42).sample(slugs, n)
+    return slugs if n is None else random.Random(42).sample(slugs, n)
 
 
-def cmd_fetch(n: int) -> None:
+def cmd_fetch(n: int | None) -> None:
     TEXT.mkdir(parents=True, exist_ok=True)
     todo = [s for s in sample(n) if not (TEXT / f"{s}.json").exists()]
     print(f"todo {len(todo)}", flush=True)
@@ -206,11 +208,33 @@ def cmd_analyze() -> None:
                                    for p in (0.05, 0.25, 0.5, 0.75, 0.95)))
     print("最常見的詞表外字（檢查屈折規則漏網）:", ", ".join(f"{w}:{n}" for w, n in offlist.most_common(60)))
     OUT.write_text(json.dumps(rows, ensure_ascii=False, indent=0), encoding="utf-8")
+    bands: dict[str, list[str]] = {"5": [], "6": [], "7": []}
+    skipped = 0
+    for r in rows:
+        b = band(r)
+        if b is None:
+            skipped += 1
+        else:
+            bands[str(b)].append(r["slug"])
+    BANDS.write_text(json.dumps({k: sorted(v) for k, v in bands.items()}, indent=0) + "\n", encoding="utf-8")
+    print("IELTS:", {k: len(v) for k, v in bands.items()}, f"未分級 {skipped}", f"→ {BANDS.relative_to(ROOT.parent)}")
+
+
+def band(r: dict) -> int | None:
+    """暫定規則（METHOD §3.7，尚未校準）：95% 覆蓋率門檻，只看詞彙；表演類（wpm < 80）不分級。"""
+    if r["wpm"] is None or r["wpm"] < 80:
+        return None
+    if r["cov_B1"] >= 0.95:
+        return 5
+    if r["cov_B2"] >= 0.95:
+        return 6
+    return 7
 
 
 if __name__ == "__main__":
     if sys.argv[1:2] == ["fetch"]:
-        cmd_fetch(int(sys.argv[2]) if len(sys.argv) > 2 else 200)
+        arg = sys.argv[2] if len(sys.argv) > 2 else "200"
+        cmd_fetch(None if arg == "all" else int(arg))
     elif sys.argv[1:2] == ["analyze"]:
         cmd_analyze()
     else:
