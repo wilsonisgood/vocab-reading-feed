@@ -116,7 +116,7 @@ v1 目標：**TED、只串流**。面板列出 TED 演講（標題、講者、�
 - [x] 抽 200 場算 B1／B2 詞彙覆蓋率、語速、句長（`pipeline/tools/ted_level_trial.py`）。
 - [x] 面板篩選列「IELTS：全部／5／6／7」＋列表顯示 `IELTS n`（METHOD §3.7）；全量 talk 的內建清單。
 - [ ] 使用者用過後討論：門檻、要不要加語速、聽 20–30 場校準。
-- [ ] 發布前：設定頁或 README 標詞表出處（CEFR-J 引用、Octanove CC BY-SA 4.0）。
+- [x] 詞表出處：CHANGELOG 0.1.9 與 `src/core/ted/ieltsLevels.ts` 註解（CEFR-J 引用、Octanove CC BY-SA 4.0）。
 - [ ] 新 talk 不在內建清單 → 目前選 5／6／7 時不列；要不要載入時即時算（寫 frontmatter = 動 METHOD §1，必停點）。
 
 ## 之後（v1 不做）
