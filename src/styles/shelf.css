@@ -178,3 +178,12 @@ body.theme-light .rf-shelf-cc .rf-shelf-lnk { color: #2b2b30; }
 .rf-shelf-tl-btn { all: unset; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; padding: 4px 0; }
 .rf-shelf-tl-btn:focus-visible { outline: 2px solid var(--interactive-accent); }
 .rf-shelf-tl-rel { color: var(--text-muted); font-weight: 400; font-size: 12px; }
+
+/* Obsidian's own button rule (background-color) out-ranks `all: unset` on a single class: link-style
+   buttons need one more class of specificity to stay plain text (seen in the real app, 2026-12-17). */
+.rf-shelf-root .rf-shelf-lnk,
+.rf-shelf-root .rf-shelf-cc-name,
+.rf-shelf-root .rf-shelf-stop-btn { background: none; box-shadow: none; }
+/* Cover cards: the bottom-right link can sit on a dark (or light) part of the photo. */
+body.theme-light .rf-shelf-card.has-img .rf-shelf-lnk { text-shadow: 0 0 6px #fff, 0 0 2px #fff; }
+body.theme-dark .rf-shelf-card.has-img .rf-shelf-lnk { text-shadow: 0 0 6px #000, 0 0 2px #000; }

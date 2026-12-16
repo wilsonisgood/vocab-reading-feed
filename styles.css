@@ -1223,5 +1223,17 @@ body.theme-light .rf-shelf-cc .rf-shelf-lnk {
   font-weight: 400;
   font-size: 12px;
 }
+.rf-shelf-root .rf-shelf-lnk,
+.rf-shelf-root .rf-shelf-cc-name,
+.rf-shelf-root .rf-shelf-stop-btn {
+  background: none;
+  box-shadow: none;
+}
+body.theme-light .rf-shelf-card.has-img .rf-shelf-lnk {
+  text-shadow: 0 0 6px #fff, 0 0 2px #fff;
+}
+body.theme-dark .rf-shelf-card.has-img .rf-shelf-lnk {
+  text-shadow: 0 0 6px #000, 0 0 2px #000;
+}
 
 /* src/styles/index.css */
