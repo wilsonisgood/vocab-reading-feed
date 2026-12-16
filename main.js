@@ -28,6 +28,8 @@ var import_obsidian8 = require("obsidian");
 // src/core/types.ts
 var RF_SCHEMA = 2;
 var TED_LICENSE = "CC BY-NC-ND 4.0 \u2014 TED Conferences, LLC";
+var READ_DWELL_MS = 3e3;
+var READ_DONE_RATIO = 0.9;
 var READ_IDLE_MS = 2 * 60 * 1e3;
 var HISTORY_PER_NOTE = 3;
 var DEFAULT_SETTINGS = {
@@ -30682,6 +30684,62 @@ var attachHls = (audio, url, http) => {
 // src/ui/reading/bar.ts
 var import_obsidian5 = require("obsidian");
 
+// src/core/progress/logic.ts
+function parseRanges(s) {
+  const out = /* @__PURE__ */ new Set();
+  for (const part of s.split(",")) {
+    const m = /^\s*(\d+)\s*(?:-\s*(\d+))?\s*$/.exec(part);
+    if (!m) continue;
+    const a = Number(m[1]);
+    const b = m[2] === void 0 ? a : Number(m[2]);
+    if (!Number.isSafeInteger(a) || !Number.isSafeInteger(b) || b < a) continue;
+    for (let i = a; i <= b; i++) out.add(i);
+  }
+  return out;
+}
+function formatRanges(ords) {
+  const sorted = [...new Set(ords)].filter((n) => Number.isInteger(n) && n >= 0).sort((a, b) => a - b);
+  const parts = [];
+  for (let i = 0; i < sorted.length; ) {
+    let j = i;
+    while (j + 1 < sorted.length && sorted[j + 1] === sorted[j] + 1) j++;
+    parts.push(j > i ? `${sorted[i]}-${sorted[j]}` : `${sorted[i]}`);
+    i = j + 1;
+  }
+  return parts.join(",");
+}
+function emptyProgress() {
+  return { read: "", total: 0, furthest: -1, seconds: 0, last: 0 };
+}
+function markParagraph(p, idx, total, now2) {
+  if (!Number.isInteger(idx) || idx < 0 || idx >= total) return false;
+  const set = parseRanges(p.read);
+  const added = !set.has(idx);
+  if (added) {
+    set.add(idx);
+    p.read = formatRanges(set);
+  }
+  p.total = total;
+  p.furthest = Math.max(p.furthest, idx);
+  p.last = now2;
+  return added;
+}
+function readCount(p) {
+  let n = 0;
+  for (const i of parseRanges(p.read)) if (i < p.total) n++;
+  return n;
+}
+function readPercent(p) {
+  return p.total > 0 ? Math.floor(readCount(p) / p.total * 100) : 0;
+}
+function isFinished(p) {
+  return p.total > 0 && readCount(p) / p.total >= READ_DONE_RATIO;
+}
+function addSeconds(p, sec, now2) {
+  p.seconds += sec;
+  p.last = now2;
+}
+
 // src/ui/reading/logic.ts
 function pubKey(v) {
   if (v instanceof Date && !isNaN(v.getTime())) return v.toISOString().slice(0, 10);
@@ -30737,6 +30795,15 @@ function bannerInfo(fm, fallbackTitle) {
   const dur = fm == null ? void 0 : fm["duration"];
   const parts = [who, day, typeof dur === "number" && dur > 0 ? formatDuration(dur) : ""].filter((x) => x !== "");
   return { src, title, sub: parts.join(" \xB7 ") };
+}
+function fullyInside(el, clips, tol = 1) {
+  if (el.right <= el.left || el.bottom <= el.top) return false;
+  return clips.every((c) => el.left >= c.left - tol && el.top >= c.top - tol && el.right <= c.right + tol && el.bottom <= c.bottom + tol);
+}
+function badgePercent(p, total) {
+  var _a, _b, _c, _d;
+  if (total <= 0) return null;
+  return readPercent({ read: (_a = p == null ? void 0 : p.read) != null ? _a : "", furthest: (_b = p == null ? void 0 : p.furthest) != null ? _b : -1, seconds: (_c = p == null ? void 0 : p.seconds) != null ? _c : 0, last: (_d = p == null ? void 0 : p.last) != null ? _d : 0, total });
 }
 
 // src/ui/reading/bar.ts
@@ -30887,6 +30954,71 @@ function createBar(player, path, a) {
   return { el, update };
 }
 
+// src/ui/reading/progressView.ts
+var BAD_HOST = ".hover-popover, .markdown-embed";
+function box(r) {
+  return { left: r.left, top: r.top, right: r.right, bottom: r.bottom };
+}
+function stillVisible(el) {
+  if (!el.isConnected || document.visibilityState !== "visible") return false;
+  if (!el.closest(".markdown-reading-view") || el.closest(BAD_HOST)) return false;
+  const clips = [{ left: 0, top: 0, right: window.innerWidth, bottom: window.innerHeight }];
+  const scroller = el.closest(".markdown-preview-view");
+  if (scroller) clips.push(box(scroller.getBoundingClientRect()));
+  return fullyInside(box(el.getBoundingClientRect()), clips);
+}
+function createDwellObserver(tracker, totalOf) {
+  const meta = /* @__PURE__ */ new WeakMap();
+  const io = new IntersectionObserver(
+    (entries) => {
+      for (const e of entries) {
+        const m = meta.get(e.target);
+        if (!m) continue;
+        const el = e.target;
+        if (e.isIntersecting && e.intersectionRatio >= 0.99) {
+          if (el.closest(BAD_HOST)) continue;
+          const total = totalOf(m.path);
+          if (total > 0) tracker.visible(m.path, m.idx, total, () => stillVisible(el));
+        } else {
+          tracker.hidden(m.path, m.idx);
+        }
+      }
+    },
+    { threshold: [1] }
+  );
+  return {
+    observe(el, path, idx) {
+      meta.set(el, { path, idx });
+      io.observe(el);
+    },
+    disconnect() {
+      io.disconnect();
+    }
+  };
+}
+function syncBadge(view2, percent) {
+  const root = view2.previewMode.containerEl;
+  const badges = Array.from(root.querySelectorAll(".rf-pbadge"));
+  const drop = (list) => list.forEach((b) => b.remove());
+  if (percent === null) return drop(badges);
+  const text = `${percent}%`;
+  const bannerTitle = root.querySelector(".rf-banner-title");
+  const inline = root.querySelector(".mod-header .inline-title");
+  const okAt = (b) => bannerTitle ? b.parentElement === bannerTitle : !!inline && b.previousElementSibling === inline;
+  const keep = badges.find(okAt);
+  drop(badges.filter((b) => b !== keep));
+  if (keep) {
+    if (keep.textContent !== text) keep.textContent = text;
+    return;
+  }
+  const el = createSpan({ cls: "rf-pbadge", text, attr: { title: "\u9019\u7BC7\u8B80\u904E\u7684\u6BB5\u843D\u6BD4\u4F8B\uFF08Reading Feed\uFF09" } });
+  if (bannerTitle) bannerTitle.appendChild(el);
+  else if (inline) inline.after(el);
+}
+function removeAllBadges() {
+  document.querySelectorAll(".rf-pbadge").forEach((b) => b.remove());
+}
+
 // src/core/history/logic.ts
 var SESSION_GAP_MS = 30 * 60 * 1e3;
 var SNIPPET_MAX = 60;
@@ -31002,8 +31134,99 @@ function rangeLabel(r) {
   return r.lo === r.hi ? `\u7B2C ${r.lo + 1} \u6BB5` : `\u7B2C ${r.lo + 1}\u2013${r.hi + 1} \u6BB5`;
 }
 
-// src/services/history/HistoryRecorder.ts
+// src/services/progress/ReadingTracker.ts
 var SAVE_EVERY_MS = 15e3;
+var ReadingTracker = class {
+  constructor(deps) {
+    this.deps = deps;
+    this.dwells = /* @__PURE__ */ new Map();
+    this.lastSave = -Infinity;
+    var _a, _b, _c;
+    this.now = (_a = deps.now) != null ? _a : Date.now;
+    this.setTimer = (_b = deps.setTimer) != null ? _b : ((fn, ms) => globalThis.setTimeout(fn, ms));
+    this.clearTimer = (_c = deps.clearTimer) != null ? _c : ((id) => globalThis.clearTimeout(id));
+    this.lastActivity = this.now();
+  }
+  mark(path, idx, total) {
+    var _a, _b, _c, _d, _e;
+    const all = this.deps.progress();
+    const p = (_a = all[path]) != null ? _a : emptyProgress();
+    const wasFinished = isFinished(p);
+    const added = markParagraph(p, idx, total, this.now());
+    if (!added) return;
+    all[path] = p;
+    (_c = (_b = this.deps).onChange) == null ? void 0 : _c.call(_b, path);
+    if (!wasFinished && isFinished(p)) {
+      this.saveNow();
+      (_e = (_d = this.deps).onFinished) == null ? void 0 : _e.call(_d, path);
+    } else {
+      this.saveThrottled();
+    }
+  }
+  visible(path, idx, total, isStillVisible) {
+    const key = `${path}\0${idx}`;
+    if (this.dwells.has(key)) return;
+    const id = this.setTimer(() => {
+      this.dwells.delete(key);
+      if (isStillVisible()) this.mark(path, idx, total);
+    }, READ_DWELL_MS);
+    this.dwells.set(key, { path, id });
+  }
+  hidden(path, idx) {
+    const key = `${path}\0${idx}`;
+    const d = this.dwells.get(key);
+    if (!d) return;
+    this.clearTimer(d.id);
+    this.dwells.delete(key);
+  }
+  cancelDwell(path) {
+    for (const [key, d] of [...this.dwells]) {
+      if (path !== void 0 && d.path !== path) continue;
+      this.clearTimer(d.id);
+      this.dwells.delete(key);
+    }
+  }
+  activity() {
+    this.lastActivity = this.now();
+  }
+  tick(viewing, playing) {
+    var _a, _b, _c;
+    const now2 = this.now();
+    const paths = /* @__PURE__ */ new Set();
+    if (viewing !== null && now2 - this.lastActivity <= READ_IDLE_MS) paths.add(viewing);
+    if (playing !== null) paths.add(playing);
+    if (paths.size === 0) return;
+    const all = this.deps.progress();
+    for (const path of paths) {
+      const p = (_a = all[path]) != null ? _a : all[path] = emptyProgress();
+      addSeconds(p, 1, now2);
+      (_c = (_b = this.deps).onChange) == null ? void 0 : _c.call(_b, path);
+    }
+    this.saveThrottled();
+  }
+  rename(oldPath, newPath) {
+    if (renamePath(this.deps.progress(), oldPath, newPath)) this.saveNow();
+  }
+  remove(path) {
+    if (removePath(this.deps.progress(), path)) this.saveNow();
+  }
+  flush() {
+    this.saveNow();
+  }
+  destroy() {
+    this.cancelDwell();
+  }
+  saveThrottled() {
+    if (this.now() - this.lastSave >= SAVE_EVERY_MS) this.saveNow();
+  }
+  saveNow() {
+    this.lastSave = this.now();
+    this.deps.save();
+  }
+};
+
+// src/services/history/HistoryRecorder.ts
+var SAVE_EVERY_MS2 = 15e3;
 var HistoryRecorder = class {
   constructor(deps) {
     this.deps = deps;
@@ -31047,7 +31270,7 @@ var HistoryRecorder = class {
     const now2 = this.now();
     if (!canContinue(this.session.rec, now2)) return;
     touchRecord(this.session.rec, now2, player.currentIndex, this.snippetAt(this.session.path, player.currentIndex));
-    if (now2 - this.lastSave >= SAVE_EVERY_MS) this.flush(now2);
+    if (now2 - this.lastSave >= SAVE_EVERY_MS2) this.flush(now2);
   }
   onState() {
     if (this.closeIfMoved()) return;
@@ -31097,14 +31320,14 @@ var HistoryModal = class extends import_obsidian6.Modal {
     let focusEl = null;
     for (const f of folders) {
       const open = focusPath !== null && f.notes.some((n) => n.path === focusPath);
-      const box = root.createDiv({ cls: ["rf-history-folder", open ? "is-open" : ""] });
-      const head = box.createEl("button", { cls: "rf-history-folder-head" });
+      const box2 = root.createDiv({ cls: ["rf-history-folder", open ? "is-open" : ""] });
+      const head = box2.createEl("button", { cls: "rf-history-folder-head" });
       const chev = head.createSpan("rf-history-chev");
       (0, import_obsidian6.setIcon)(chev, "chevron-right");
       head.createSpan({ cls: "rf-history-folder-name", text: f.label });
       head.createSpan({ cls: ["rf-history-when", isThisWeek(f.last, now2) ? "is-week" : ""], text: whenLabel(f.last, now2) });
-      head.addEventListener("click", () => box.toggleClass("is-open", !box.hasClass("is-open")));
-      const body = box.createDiv("rf-history-folder-body");
+      head.addEventListener("click", () => box2.toggleClass("is-open", !box2.hasClass("is-open")));
+      const body = box2.createDiv("rf-history-folder-body");
       for (const n of f.notes) {
         const note = body.createDiv("rf-history-note");
         const nh = note.createDiv("rf-history-note-head");
@@ -31158,8 +31381,8 @@ function installReading(plugin, player, getSettings, saveSettings, fetchImages) 
   const bars = /* @__PURE__ */ new Map();
   async function getInfo(file, fm) {
     if (!readRfKey(fm)) return null;
-    const audioUrl = fm == null ? void 0 : fm["rf-audio"];
-    if (typeof audioUrl !== "string" || audioUrl === "") return null;
+    const rawUrl = fm == null ? void 0 : fm["rf-audio"];
+    const audioUrl = typeof rawUrl === "string" ? rawUrl : "";
     const hit = cache.get(file.path);
     if (hit && hit.mtime === file.stat.mtime && hit.audioUrl === audioUrl) return hit;
     const text = await app.vault.cachedRead(file);
@@ -31192,13 +31415,13 @@ function installReading(plugin, player, getSettings, saveSettings, fetchImages) 
   }
   function syncView(scroll) {
     const path = player.notePath;
-    const active = player.paragraphs[player.currentIndex];
+    const active2 = player.paragraphs[player.currentIndex];
     for (const view2 of previewViews(path)) {
       if (view2.getMode() !== "preview") continue;
       const root = view2.containerEl;
       root.querySelectorAll(".rf-active").forEach((n) => n.removeClass("rf-active"));
-      if (!active) continue;
-      if (unfoldSectionOf(view2, active.line)) {
+      if (!active2) continue;
+      if (unfoldSectionOf(view2, active2.line)) {
         window.setTimeout(() => syncView(scroll), 150);
         continue;
       }
@@ -31208,7 +31431,7 @@ function installReading(plugin, player, getSettings, saveSettings, fetchImages) 
       if (target == null ? void 0 : target.isConnected) {
         target.scrollIntoView({ block: "center", behavior: "smooth" });
       } else {
-        view2.previewMode.applyScroll(active.line);
+        view2.previewMode.applyScroll(active2.line);
       }
     }
   }
@@ -31227,7 +31450,7 @@ function installReading(plugin, player, getSettings, saveSettings, fetchImages) 
     player.load(file.path, url, times);
     if (times.length === 0) {
       void getInfo(file, fm).then((info) => {
-        if (info && player.notePath === file.path) player.load(file.path, info.audioUrl, info.times);
+        if (info && info.audioUrl !== "" && player.notePath === file.path) player.load(file.path, info.audioUrl, info.times);
       });
     }
     return times;
@@ -31433,7 +31656,7 @@ function installReading(plugin, player, getSettings, saveSettings, fetchImages) 
     } else {
       player.playStart();
       void getInfo(file, (_a = rfFm(file)) != null ? _a : void 0).then((info) => {
-        if (info && idx > 0 && player.notePath === path && info.times.length > 0) {
+        if (info && info.audioUrl !== "" && idx > 0 && player.notePath === path && info.times.length > 0) {
           player.load(path, info.audioUrl, info.times);
           player.seekTo(Math.min(idx, info.times.length - 1));
         }
@@ -31516,6 +31739,7 @@ function installReading(plugin, player, getSettings, saveSettings, fetchImages) 
       const fm = rfFm(view2.file);
       view2.containerEl.toggleClass("rf-note", fm !== null);
       syncBanner(view2, fm);
+      syncProgressBadge(view2, fm);
       if (fm && view2.file) backfillCover(view2.file, fm);
       if (!fm || !hasAudio(fm) || view2.getMode() !== "preview") continue;
       seen.add(view2);
@@ -31549,22 +31773,44 @@ function installReading(plugin, player, getSettings, saveSettings, fetchImages) 
     const st = view2.leaf.getViewState();
     void view2.leaf.setViewState({ ...st, state: { ...st.state, mode: "preview" } });
   }
-  const readMarked = /* @__PURE__ */ new Set();
-  function markRead() {
-    const path = player.notePath;
-    if (path === null || readMarked.has(path)) return;
-    readMarked.add(path);
-    const file = app.vault.getAbstractFileByPath(path);
-    if (file instanceof import_obsidian7.TFile) {
-      void app.fileManager.processFrontMatter(file, (fm) => {
-        var _a, _b;
-        (_b = fm[_a = RF_READ_KEY]) != null ? _b : fm[_a] = todayString();
+  const tracker = new ReadingTracker({
+    progress: () => getSettings().progress,
+    save: () => void (saveSettings == null ? void 0 : saveSettings()),
+    onFinished: (path) => {
+      var _a;
+      const file = fileAt(path);
+      if (!file) return;
+      const fm = (_a = app.metadataCache.getFileCache(file)) == null ? void 0 : _a.frontmatter;
+      if (fm == null ? void 0 : fm[RF_READ_KEY]) return;
+      void app.fileManager.processFrontMatter(file, (f) => {
+        var _a2, _b;
+        (_b = f[_a2 = RF_READ_KEY]) != null ? _b : f[_a2] = todayString();
       });
+    },
+    onChange: (path) => {
+      for (const v of previewViews(path)) if (v.getMode() === "preview") syncProgressBadge(v, rfFm(v.file));
     }
+  });
+  const dwell = createDwellObserver(tracker, (path) => {
+    var _a, _b;
+    return (_b = (_a = cache.get(path)) == null ? void 0 : _a.times.length) != null ? _b : 0;
+  });
+  function syncProgressBadge(view2, fm) {
+    const file = view2.file;
+    if (!fm || !file || view2.getMode() !== "preview") return syncBadge(view2, null);
+    const show = (info) => syncBadge(view2, badgePercent(getSettings().progress[file.path], info.times.length));
+    const hit = cache.get(file.path);
+    if (hit) return show(hit);
+    void getInfo(file, fm).then((info) => {
+      var _a;
+      if (info && ((_a = view2.file) == null ? void 0 : _a.path) === file.path && view2.getMode() === "preview") show(info);
+    });
   }
   function addPlayButton(target, path, info, idx) {
     target.dataset.rfIdx = String(idx);
+    dwell.observe(target, path, idx);
     if (player.notePath === path && player.currentIndex === idx) target.addClass("rf-active");
+    if (info.audioUrl === "" || info.times[idx].start === null) return;
     if (target.querySelector(":scope > .rf-play")) return;
     const btn = createEl("button", { cls: "rf-play", text: "\u25B6", attr: { "aria-label": "\u5F9E\u9019\u6BB5\u958B\u59CB\u64AD\u653E" } });
     btn.addEventListener("click", (e) => {
@@ -31606,8 +31852,8 @@ function installReading(plugin, player, getSettings, saveSettings, fetchImages) 
     });
     if (hits.length === 0) {
       const h = el.querySelector(":scope > h2");
-      const first = info.times.findIndex((t) => t.line > sec.lineEnd);
-      if (h && first >= 0) addSectionButton(h, file.path, info, first);
+      const first = info.times.findIndex((t) => t.line > sec.lineEnd && t.start !== null);
+      if (h && info.audioUrl !== "" && first >= 0) addSectionButton(h, file.path, info, first);
       return;
     }
     const items = Array.from(el.querySelectorAll(":scope > p, :scope li"));
@@ -31625,6 +31871,7 @@ function installReading(plugin, player, getSettings, saveSettings, fetchImages) 
   plugin.registerEvent(
     app.workspace.on("file-open", (f) => {
       warm();
+      tracker.activity();
       tryAutoPreview(f);
       refreshBars();
     })
@@ -31635,7 +31882,7 @@ function installReading(plugin, player, getSettings, saveSettings, fetchImages) 
       if (f.path === ((_a = app.workspace.getActiveFile()) == null ? void 0 : _a.path)) tryAutoPreview(f);
       if (f.path === player.notePath) {
         void getInfo(f, (_b = app.metadataCache.getFileCache(f)) == null ? void 0 : _b.frontmatter).then((info) => {
-          if (info && player.notePath === f.path) player.load(f.path, info.audioUrl, info.times);
+          if (info && info.audioUrl !== "" && player.notePath === f.path) player.load(f.path, info.audioUrl, info.times);
         });
       }
       refreshBars();
@@ -31643,6 +31890,7 @@ function installReading(plugin, player, getSettings, saveSettings, fetchImages) 
   );
   plugin.registerEvent(app.workspace.on("active-leaf-change", () => {
     warm();
+    tracker.activity();
     refreshBars();
   }));
   plugin.registerEvent(app.workspace.on("layout-change", refreshBars));
@@ -31659,11 +31907,13 @@ function installReading(plugin, player, getSettings, saveSettings, fetchImages) 
   plugin.registerEvent(
     app.vault.on("rename", (f, oldPath) => {
       if (renamePath(getSettings().history, oldPath, f.path)) void (saveSettings == null ? void 0 : saveSettings());
+      tracker.rename(oldPath, f.path);
     })
   );
   plugin.registerEvent(
     app.vault.on("delete", (f) => {
       if (removePath(getSettings().history, f.path)) void (saveSettings == null ? void 0 : saveSettings());
+      tracker.remove(f.path);
     })
   );
   const onUserScroll = (e) => {
@@ -31675,15 +31925,36 @@ function installReading(plugin, player, getSettings, saveSettings, fetchImages) 
   };
   plugin.registerDomEvent(document, "wheel", onUserScroll, { passive: true });
   plugin.registerDomEvent(document, "touchmove", onUserScroll, { passive: true });
+  const active = () => tracker.activity();
+  plugin.registerDomEvent(document, "wheel", active, { passive: true });
+  plugin.registerDomEvent(document, "touchmove", active, { passive: true });
+  plugin.registerDomEvent(document, "pointerdown", active);
+  plugin.registerDomEvent(document, "keydown", active);
+  plugin.registerDomEvent(document, "scroll", active, true);
+  plugin.registerDomEvent(document, "visibilitychange", () => {
+    if (document.visibilityState === "hidden") {
+      tracker.cancelDwell();
+      tracker.flush();
+    }
+  });
+  plugin.registerInterval(
+    window.setInterval(() => {
+      const view2 = app.workspace.getActiveViewOfType(import_obsidian7.MarkdownView);
+      const viewing = view2 && view2.file && rfFm(view2.file) && view2.getMode() === "preview" && document.visibilityState === "visible" ? view2.file.path : null;
+      tracker.tick(viewing, player.playing ? player.notePath : null);
+    }, 1e3)
+  );
   const offs = [
     player.on("index", () => {
+      if (player.playing && player.notePath !== null && player.currentIndex >= 0) {
+        tracker.mark(player.notePath, player.currentIndex, player.paragraphs.length);
+      }
       syncView(true);
       bars.forEach((b) => b.bar.update());
     }),
     player.on("follow", () => {
       bars.forEach((b) => b.bar.update());
     }),
-    player.on("started", markRead),
     player.on("started", bindMediaActions),
     player.on("state", () => {
       refreshBars();
@@ -31693,6 +31964,10 @@ function installReading(plugin, player, getSettings, saveSettings, fetchImages) 
   ];
   plugin.register(() => {
     offs.forEach((off) => off());
+    tracker.flush();
+    tracker.destroy();
+    dwell.disconnect();
+    removeAllBadges();
     for (const [action] of mediaActions) {
       try {
         media == null ? void 0 : media.setActionHandler(action, null);
