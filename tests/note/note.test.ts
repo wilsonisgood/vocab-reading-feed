@@ -117,8 +117,10 @@ describe("parseLineTimestamp / readRfKey", () => {
   it("handles trailing whitespace and missing stamps", () => {
     expect(parseLineTimestamp("hello %%rf:12.30%%  ")).toBe(12.3);
     expect(parseLineTimestamp("hello %%rf:7%%")).toBe(7);
-    expect(parseLineTimestamp("hello")).toBeNull();
-    expect(parseLineTimestamp("%%rf:1.00%% trailing text")).toBeNull();
+    expect(parseLineTimestamp("hello")).toBeUndefined();
+    expect(parseLineTimestamp("%%rf:1.00%% trailing text")).toBeUndefined();
+    expect(parseLineTimestamp("not narrated yet %%rf:-%%")).toBeNull();
+    expect(parseLineTimestamp("dash inside %%rf:-1%%")).toBeUndefined();
   });
   it("reads the key only when both are non-empty strings", () => {
     expect(readRfKey({ "rf-source": "ted", "rf-id": "x" })).toEqual({ source: "ted", id: "x" });
@@ -148,5 +150,17 @@ describe("timestamp ordinal survives frontmatter reflow", () => {
   });
   it("texts strip the marker", () => {
     expect(timestampTexts(after, parseTimestamps(after))).toEqual(["Hello there.", "Second one."]);
+  });
+});
+
+describe("untimed story paragraphs (%%rf:-%%, METHOD §1.3)", () => {
+  it("count as ordinals with start null; unmarked paragraphs are skipped", () => {
+    const text = ["---", "rf-source: story", "---", "", "One. %%rf:-%%", "", "No marker here.", "", "Two. %%rf:3.50%%", "", "(Applause) %%rf:-%%"].join("\n");
+    expect(parseTimestamps(text)).toEqual([
+      { line: 4, start: null },
+      { line: 8, start: 3.5 },
+      { line: 10, start: null, cue: true },
+    ]);
+    expect(timestampTexts(text, parseTimestamps(text))).toEqual(["One.", "Two.", "(Applause)"]);
   });
 });

@@ -141,7 +141,9 @@ export class PlayerService {
   /** Must run inside the click handler: play() is called synchronously (METHOD §3.2). */
   playFrom(index: number): void {
     if (this.path === null || index < 0 || index >= this.times.length) return;
-    this.audio.currentTime = this.times[index].start;
+    const start = this.times[index].start;
+    if (start === null) return; // `%%rf:-%%`: nothing to play (METHOD §1.3)
+    this.audio.currentTime = start;
     this.stopAt = this.deps.getSettings().playMode === "paragraph" ? stopTimeFor(this.times, index) : null;
     this.audio.playbackRate = this.rate;
     this.safePlay();
@@ -164,8 +166,10 @@ export class PlayerService {
   /** Move to paragraph `index` without starting playback; keeps playing if already playing. */
   seekTo(index: number): void {
     if (this.path === null || index < 0 || index >= this.times.length) return;
+    const start = this.times[index].start;
+    if (start === null) return;
     if (!this.audio.paused) return this.playFrom(index);
-    this.audio.currentTime = this.times[index].start;
+    this.audio.currentTime = start;
     this.stopAt = null;
     this.setIndex(index);
     this.dispatchFollow("resume");

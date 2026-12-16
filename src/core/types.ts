@@ -55,7 +55,8 @@ export interface Talk {
 /** A timestamp read back from a note: 0-based source line + start seconds (METHOD §1). */
 export interface ParagraphTime {
   line: number;
-  start: number;
+  /** Start seconds; null for `%%rf:-%%` (story not narrated yet, METHOD §1.3): counts as a paragraph ordinal, cannot be played. */
+  start: number | null;
   /** Paragraph is only stage cues like "(Applause)"; prev / next paragraph skip it (METHOD §3.1). Set only when true. */
   cue?: boolean;
 }
@@ -95,7 +96,33 @@ export interface ReadingFeedSettings {
   librarySync: LibrarySync;
   /** Last plays per note path, newest first, at most `HISTORY_PER_NOTE` each (METHOD §3.5). */
   history: Record<string, PlayRecord[]>;
+  /** Reading progress per note path (METHOD §1 `rf-read`; TODO 進度). */
+  progress: Record<string, NoteProgress>;
 }
+
+/**
+ * Reading progress of one note (METHOD §1 `rf-read`; TODO 進度, 2026-12-17). Paragraphs are ordinals of the
+ * `%%rf:…%%` markers, like `data-rf-idx` (METHOD §3.2). Accumulates across days; never resets.
+ */
+export interface NoteProgress {
+  /** Ordinals read, as sorted ranges "0-12,15,17-20" ("" = none); see core/progress/logic. */
+  read: string;
+  /** Marked paragraphs in the note when last seen (the denominator). */
+  total: number;
+  /** Highest ordinal read; only moves forward (going back to the top does not move it). -1 = none. */
+  furthest: number;
+  /** Accumulated reading seconds (whole seconds). */
+  seconds: number;
+  /** Epoch ms of the last reading activity on this note; 0 = never. */
+  last: number;
+}
+
+/** A paragraph counts as read after being fully on screen this long (METHOD §1). */
+export const READ_DWELL_MS = 3000;
+/** Read paragraphs / total at or above this = finished → `rf-read` (METHOD §1). */
+export const READ_DONE_RATIO = 0.9;
+/** Reading seconds stop accumulating after this long without scroll / pointer / key input (audio playing always counts). */
+export const READ_IDLE_MS = 2 * 60 * 1000;
 
 /** One listening session of a note (METHOD §3.5). Paragraphs are timestamp ordinals, like `data-rf-idx`. */
 export interface PlayRecord {
@@ -133,9 +160,10 @@ export const DEFAULT_SETTINGS: ReadingFeedSettings = {
   libraryUrl: "",
   librarySync: { chapters: {}, books: {} },
   history: {},
+  progress: {},
 };
 
-/** Frontmatter key set (YYYY-MM-DD) the first time any audio in the note plays (METHOD §1, §3.4). */
+/** Frontmatter key set (YYYY-MM-DD) the day the note is finished: ≥ READ_DONE_RATIO of paragraphs read (METHOD §1, §3.4). */
 export const RF_READ_KEY = "rf-read";
 
 /** Browser status filter (METHOD §3.4). */

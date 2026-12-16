@@ -28,6 +28,7 @@ var import_obsidian8 = require("obsidian");
 // src/core/types.ts
 var RF_SCHEMA = 2;
 var TED_LICENSE = "CC BY-NC-ND 4.0 \u2014 TED Conferences, LLC";
+var READ_IDLE_MS = 2 * 60 * 1e3;
 var HISTORY_PER_NOTE = 3;
 var DEFAULT_SETTINGS = {
   folder: "Reading Feed",
@@ -41,7 +42,8 @@ var DEFAULT_SETTINGS = {
   dockPos: { desktop: null, mobile: null },
   libraryUrl: "",
   librarySync: { chapters: {}, books: {} },
-  history: {}
+  history: {},
+  progress: {}
 };
 var RF_READ_KEY = "rf-read";
 
@@ -240,10 +242,11 @@ var TedClient = class {
 var import_obsidian2 = require("obsidian");
 
 // src/core/note/parse.ts
-var TIMESTAMP = /%%rf:(\d+(?:\.\d+)?)%%\s*$/;
+var TIMESTAMP = /%%rf:(\d+(?:\.\d+)?|-)%%\s*$/;
 function parseLineTimestamp(line) {
   const m = TIMESTAMP.exec(line);
-  return m ? Number(m[1]) : null;
+  if (!m) return void 0;
+  return m[1] === "-" ? null : Number(m[1]);
 }
 var CUE_ONLY = /^(?:\([^()]*\)\s*)+$/;
 function isCueLine(line) {
@@ -276,7 +279,7 @@ function parseTimestamps(text) {
     }
     if (fence !== null) continue;
     const start = parseLineTimestamp(line);
-    if (start === null) continue;
+    if (start === void 0) continue;
     out.push(isCueLine(line) ? { line: i, start, cue: true } : { line: i, start });
   }
   return out;
@@ -6695,23 +6698,22 @@ function isHlsUrl(url) {
 
 // src/services/player/logic.ts
 function findIndex(times, t) {
-  let lo = 0;
-  let hi = times.length - 1;
   let ans = -1;
-  while (lo <= hi) {
-    const mid = lo + hi >> 1;
-    if (times[mid].start <= t) {
-      ans = mid;
-      lo = mid + 1;
-    } else {
-      hi = mid - 1;
-    }
+  for (let i = 0; i < times.length; i++) {
+    const s = times[i].start;
+    if (s === null) continue;
+    if (s > t) break;
+    ans = i;
   }
   return ans;
 }
 function stopTimeFor(times, index) {
-  if (index < 0 || index + 1 >= times.length) return null;
-  return times[index + 1].start;
+  if (index < 0) return null;
+  for (let i = index + 1; i < times.length; i++) {
+    const s = times[i].start;
+    if (s !== null) return s;
+  }
+  return null;
 }
 function followReducer(s, e) {
   switch (e) {
@@ -6736,7 +6738,7 @@ function stepIndex(cur, times, dir) {
   const n = times.length;
   if (n <= 0) return -1;
   for (let i = cur < 0 ? 0 : cur + dir; i >= 0 && i < n; i += dir) {
-    if (!times[i].cue) return i;
+    if (!times[i].cue && times[i].start !== null) return i;
   }
   return Math.min(n - 1, Math.max(0, cur));
 }
@@ -6832,7 +6834,9 @@ var PlayerService = class {
   /** Must run inside the click handler: play() is called synchronously (METHOD §3.2). */
   playFrom(index) {
     if (this.path === null || index < 0 || index >= this.times.length) return;
-    this.audio.currentTime = this.times[index].start;
+    const start = this.times[index].start;
+    if (start === null) return;
+    this.audio.currentTime = start;
     this.stopAt = this.deps.getSettings().playMode === "paragraph" ? stopTimeFor(this.times, index) : null;
     this.audio.playbackRate = this.rate;
     this.safePlay();
@@ -6853,8 +6857,10 @@ var PlayerService = class {
   /** Move to paragraph `index` without starting playback; keeps playing if already playing. */
   seekTo(index) {
     if (this.path === null || index < 0 || index >= this.times.length) return;
+    const start = this.times[index].start;
+    if (start === null) return;
     if (!this.audio.paused) return this.playFrom(index);
-    this.audio.currentTime = this.times[index].start;
+    this.audio.currentTime = start;
     this.stopAt = null;
     this.setIndex(index);
     this.dispatchFollow("resume");
@@ -6955,7 +6961,7 @@ var PlayerService = class {
   }
 };
 
-// node_modules/hls.js/dist/hls.light.mjs
+// ../../../node_modules/hls.js/dist/hls.light.mjs
 var isFiniteNumber = Number.isFinite || function(value) {
   return typeof value === "number" && isFinite(value);
 };
@@ -31733,6 +31739,7 @@ var ReadingFeedPlugin = class extends import_obsidian8.Plugin {
     this.settings.noTranscript = [...this.settings.noTranscript];
     this.settings.dockPos = { ...DEFAULT_SETTINGS.dockPos, ...this.settings.dockPos };
     this.settings.history = { ...this.settings.history };
+    this.settings.progress = { ...this.settings.progress };
     const sync = this.settings.librarySync;
     this.settings.librarySync = { chapters: { ...sync == null ? void 0 : sync.chapters }, books: { ...sync == null ? void 0 : sync.books } };
   }
