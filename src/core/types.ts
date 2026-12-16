@@ -1,6 +1,7 @@
 // Shared types for every v1 task (AGENT.md §3). Change only in the main
 // session; parallel tasks import from here instead of declaring their own.
 import type { LibrarySync } from "./library/logic";
+import { DEFAULT_SHELF_STATE, type ShelfState } from "./shelf/types";
 
 /** Where a note came from: TED (loaded by the plugin, METHOD §2) or a book chapter (written by the user's own tools, METHOD §1.2). */
 export type RfSource = "ted" | "book";
@@ -98,6 +99,8 @@ export interface ReadingFeedSettings {
   history: Record<string, PlayRecord[]>;
   /** Reading progress per note path (METHOD §1 `rf-read`; TODO 進度). */
   progress: Record<string, NoteProgress>;
+  /** Bookshelf / timeline UI state (sort, collapsed sections and days, tab). */
+  shelf: ShelfState;
 }
 
 /**
@@ -161,6 +164,7 @@ export const DEFAULT_SETTINGS: ReadingFeedSettings = {
   librarySync: { chapters: {}, books: {} },
   history: {},
   progress: {},
+  shelf: DEFAULT_SHELF_STATE,
 };
 
 /** Frontmatter key set (YYYY-MM-DD) the day the note is finished: ≥ READ_DONE_RATIO of paragraphs read (METHOD §1, §3.4). */

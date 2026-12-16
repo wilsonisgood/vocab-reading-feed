@@ -37,6 +37,12 @@ export default class ReadingFeedPlugin extends Plugin {
     this.settings.dockPos = { ...DEFAULT_SETTINGS.dockPos, ...this.settings.dockPos };
     this.settings.history = { ...this.settings.history };
     this.settings.progress = { ...this.settings.progress };
+    this.settings.shelf = {
+      ...DEFAULT_SETTINGS.shelf,
+      ...this.settings.shelf,
+      closedSections: [...(this.settings.shelf?.closedSections ?? [])],
+      closedDays: [...(this.settings.shelf?.closedDays ?? [])],
+    };
     const sync = this.settings.librarySync;
     this.settings.librarySync = { chapters: { ...sync?.chapters }, books: { ...sync?.books } };
   }
