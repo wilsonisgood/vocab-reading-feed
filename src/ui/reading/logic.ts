@@ -1,6 +1,7 @@
 // Pure helpers for the floating bar (METHOD §3.1, §3.4): no DOM, no obsidian.
-import type { AfterEnd, DockPos } from "../../core/types";
+import type { AfterEnd, DockPos, NoteProgress } from "../../core/types";
 import { formatDuration } from "../../core/browser/logic";
+import { readPercent } from "../../core/progress/logic";
 
 export interface NoteRef {
   path: string;
@@ -94,4 +95,23 @@ export function bannerInfo(fm: Record<string, unknown> | null | undefined, fallb
   const dur = fm?.["duration"];
   const parts = [who, day, typeof dur === "number" && dur > 0 ? formatDuration(dur) : ""].filter((x) => x !== "");
   return { src, title, sub: parts.join(" · ") };
+}
+
+export interface Box {
+  left: number;
+  top: number;
+  right: number;
+  bottom: number;
+}
+
+/** True when `el` lies wholly inside every `clips` box (1px tolerance); what "paragraph fully on screen" means (METHOD §1). */
+export function fullyInside(el: Box, clips: readonly Box[], tol = 1): boolean {
+  if (el.right <= el.left || el.bottom <= el.top) return false;
+  return clips.every((c) => el.left >= c.left - tol && el.top >= c.top - tol && el.right <= c.right + tol && el.bottom <= c.bottom + tol);
+}
+
+/** Title badge percent: read paragraphs over the note's current paragraph count (METHOD §1); null = no badge. */
+export function badgePercent(p: NoteProgress | undefined, total: number): number | null {
+  if (total <= 0) return null;
+  return readPercent({ read: p?.read ?? "", furthest: p?.furthest ?? -1, seconds: p?.seconds ?? 0, last: p?.last ?? 0, total });
 }

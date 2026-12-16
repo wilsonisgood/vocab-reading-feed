@@ -7,7 +7,9 @@ import { PlayerService } from "../../services/player/PlayerService";
 import { attachHls } from "../../services/player/hlsAttach";
 import { loadedKey } from "../../core/browser/logic";
 import { createBar, type Bar, type BarActions } from "./bar";
-import { afterEndNote, bannerInfo, neighborNote, todayString, type NoteRef } from "./logic";
+import { afterEndNote, badgePercent, bannerInfo, neighborNote, todayString, type NoteRef } from "./logic";
+import { createDwellObserver, removeAllBadges, syncBadge } from "./progressView";
+import { ReadingTracker } from "../../services/progress/ReadingTracker";
 import { HistoryRecorder } from "../../services/history/HistoryRecorder";
 import { groupHistory, removePath, renamePath, snippetOf } from "../../core/history/logic";
 import { HistoryModal } from "./historyModal";
@@ -54,8 +56,9 @@ export function installReading(
   /** Timestamp table keyed by path + mtime; filled before any ▶ exists, so clicks stay synchronous. */
   async function getInfo(file: TFile, fm: Record<string, unknown> | undefined): Promise<NoteInfo | null> {
     if (!readRfKey(fm)) return null;
-    const audioUrl = fm?.["rf-audio"];
-    if (typeof audioUrl !== "string" || audioUrl === "") return null;
+    // Notes without rf-audio (stories) still get a table: progress is tracked, only playback is off.
+    const rawUrl = fm?.["rf-audio"];
+    const audioUrl = typeof rawUrl === "string" ? rawUrl : "";
     const hit = cache.get(file.path);
     if (hit && hit.mtime === file.stat.mtime && hit.audioUrl === audioUrl) return hit;
     const text = await app.vault.cachedRead(file);
@@ -132,7 +135,7 @@ export function installReading(
     player.load(file.path, url, times);
     if (times.length === 0) {
       void getInfo(file, fm as Record<string, unknown>).then((info) => {
-        if (info && player.notePath === file.path) player.load(file.path, info.audioUrl, info.times);
+        if (info && info.audioUrl !== "" && player.notePath === file.path) player.load(file.path, info.audioUrl, info.times);
       });
     }
     return times;
@@ -359,7 +362,7 @@ export function installReading(
       // Table not cached yet: start now (iOS), move to the paragraph once it is read.
       player.playStart();
       void getInfo(file, rfFm(file) ?? undefined).then((info) => {
-        if (info && idx > 0 && player.notePath === path && info.times.length > 0) {
+        if (info && info.audioUrl !== "" && idx > 0 && player.notePath === path && info.times.length > 0) {
           player.load(path, info.audioUrl, info.times);
           player.seekTo(Math.min(idx, info.times.length - 1));
         }
@@ -458,6 +461,7 @@ export function installReading(
       const fm = rfFm(view.file);
       view.containerEl.toggleClass("rf-note", fm !== null);
       syncBanner(view, fm);
+      syncProgressBadge(view, fm);
       if (fm && view.file) backfillCover(view.file, fm);
       if (!fm || !hasAudio(fm) || view.getMode() !== "preview") continue;
       seen.add(view);
@@ -493,23 +497,42 @@ export function installReading(
     void view.leaf.setViewState({ ...st, state: { ...st.state, mode: "preview" } });
   }
 
-  // First play of a note stamps rf-read once (METHOD §1, §3.4).
-  const readMarked = new Set<string>();
-  function markRead(): void {
-    const path = player.notePath;
-    if (path === null || readMarked.has(path)) return;
-    readMarked.add(path);
-    const file = app.vault.getAbstractFileByPath(path);
-    if (file instanceof TFile) {
-      void app.fileManager.processFrontMatter(file, (fm: Record<string, unknown>) => {
-        fm[RF_READ_KEY] ??= todayString();
+  // Reading progress (METHOD §1): dwell + playback mark paragraphs; finishing stamps rf-read once.
+  const tracker = new ReadingTracker({
+    progress: () => getSettings().progress,
+    save: () => void saveSettings?.(),
+    onFinished: (path) => {
+      const file = fileAt(path);
+      if (!file) return;
+      const fm = app.metadataCache.getFileCache(file)?.frontmatter;
+      if (fm?.[RF_READ_KEY]) return;
+      void app.fileManager.processFrontMatter(file, (f: Record<string, unknown>) => {
+        f[RF_READ_KEY] ??= todayString();
       });
-    }
+    },
+    onChange: (path) => {
+      for (const v of previewViews(path)) if (v.getMode() === "preview") syncProgressBadge(v, rfFm(v.file));
+    },
+  });
+  const dwell = createDwellObserver(tracker, (path) => cache.get(path)?.times.length ?? 0);
+
+  function syncProgressBadge(view: MarkdownView, fm: Record<string, unknown> | null): void {
+    const file = view.file;
+    if (!fm || !file || view.getMode() !== "preview") return syncBadge(view, null);
+    const show = (info: NoteInfo) => syncBadge(view, badgePercent(getSettings().progress[file.path], info.times.length));
+    const hit = cache.get(file.path);
+    if (hit) return show(hit);
+    void getInfo(file, fm).then((info) => {
+      if (info && view.file?.path === file.path && view.getMode() === "preview") show(info);
+    });
   }
 
   function addPlayButton(target: HTMLElement, path: string, info: NoteInfo, idx: number): void {
     target.dataset.rfIdx = String(idx);
+    dwell.observe(target, path, idx);
     if (player.notePath === path && player.currentIndex === idx) target.addClass("rf-active");
+    // No ▶ without audio (stories) or on `%%rf:-%%` paragraphs.
+    if (info.audioUrl === "" || info.times[idx].start === null) return;
     if (target.querySelector(":scope > .rf-play")) return;
     const btn = createEl("button", { cls: "rf-play", text: "▶", attr: { "aria-label": "從這段開始播放" } });
     btn.addEventListener("click", (e) => {
@@ -554,8 +577,8 @@ export function installReading(
     if (hits.length === 0) {
       // Section heading (METHOD §1.1): ▶ plays from the section's first small paragraph.
       const h = el.querySelector<HTMLElement>(":scope > h2");
-      const first = info.times.findIndex((t) => t.line > sec.lineEnd);
-      if (h && first >= 0) addSectionButton(h, file.path, info, first);
+      const first = info.times.findIndex((t) => t.line > sec.lineEnd && t.start !== null);
+      if (h && info.audioUrl !== "" && first >= 0) addSectionButton(h, file.path, info, first);
       return;
     }
     const items = Array.from(el.querySelectorAll<HTMLElement>(":scope > p, :scope li"));
@@ -574,6 +597,7 @@ export function installReading(
   plugin.registerEvent(
     app.workspace.on("file-open", (f) => {
       warm();
+      tracker.activity();
       tryAutoPreview(f);
       refreshBars();
     }),
@@ -585,13 +609,13 @@ export function installReading(
       // rf-read reflows the frontmatter: re-read the playing note's lines for applyScroll.
       if (f.path === player.notePath) {
         void getInfo(f, app.metadataCache.getFileCache(f)?.frontmatter).then((info) => {
-          if (info && player.notePath === f.path) player.load(f.path, info.audioUrl, info.times);
+          if (info && info.audioUrl !== "" && player.notePath === f.path) player.load(f.path, info.audioUrl, info.times);
         });
       }
       refreshBars();
     }),
   );
-  plugin.registerEvent(app.workspace.on("active-leaf-change", () => { warm(); refreshBars(); }));
+  plugin.registerEvent(app.workspace.on("active-leaf-change", () => { warm(); tracker.activity(); refreshBars(); }));
   plugin.registerEvent(app.workspace.on("layout-change", refreshBars));
 
   // Play history (METHOD §3.5): record sessions, follow renames and deletions.
@@ -605,11 +629,13 @@ export function installReading(
   plugin.registerEvent(
     app.vault.on("rename", (f, oldPath) => {
       if (renamePath(getSettings().history, oldPath, f.path)) void saveSettings?.();
+      tracker.rename(oldPath, f.path);
     }),
   );
   plugin.registerEvent(
     app.vault.on("delete", (f) => {
       if (removePath(getSettings().history, f.path)) void saveSettings?.();
+      tracker.remove(f.path);
     }),
   );
 
@@ -624,15 +650,38 @@ export function installReading(
   plugin.registerDomEvent(document, "wheel", onUserScroll, { passive: true });
   plugin.registerDomEvent(document, "touchmove", onUserScroll, { passive: true });
 
+  // Reading seconds (METHOD §1): the viewed note counts while active and input arrived within 2 min.
+  const active = () => tracker.activity();
+  plugin.registerDomEvent(document, "wheel", active, { passive: true });
+  plugin.registerDomEvent(document, "touchmove", active, { passive: true });
+  plugin.registerDomEvent(document, "pointerdown", active);
+  plugin.registerDomEvent(document, "keydown", active);
+  plugin.registerDomEvent(document, "scroll", active, true);
+  plugin.registerDomEvent(document, "visibilitychange", () => {
+    if (document.visibilityState === "hidden") {
+      tracker.cancelDwell();
+      tracker.flush();
+    }
+  });
+  plugin.registerInterval(
+    window.setInterval(() => {
+      const view = app.workspace.getActiveViewOfType(MarkdownView);
+      const viewing = view && view.file && rfFm(view.file) && view.getMode() === "preview" && document.visibilityState === "visible" ? view.file.path : null;
+      tracker.tick(viewing, player.playing ? player.notePath : null);
+    }, 1000),
+  );
+
   const offs = [
     player.on("index", () => {
+      if (player.playing && player.notePath !== null && player.currentIndex >= 0) {
+        tracker.mark(player.notePath, player.currentIndex, player.paragraphs.length);
+      }
       syncView(true);
       bars.forEach((b) => b.bar.update());
     }),
     player.on("follow", () => {
       bars.forEach((b) => b.bar.update());
     }),
-    player.on("started", markRead),
     player.on("started", bindMediaActions),
     player.on("state", () => {
       refreshBars();
@@ -642,6 +691,10 @@ export function installReading(
   ];
   plugin.register(() => {
     offs.forEach((off) => off());
+    tracker.flush();
+    tracker.destroy();
+    dwell.disconnect();
+    removeAllBadges();
     for (const [action] of mediaActions) {
       try {
         media?.setActionHandler(action, null);
