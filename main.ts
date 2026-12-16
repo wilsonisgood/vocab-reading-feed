@@ -4,6 +4,7 @@ import { ObsidianHttp } from "./src/platform/ObsidianHttp";
 import { TedClient } from "./src/services/ted/TedClient";
 import { installBrowser } from "./src/ui/browser/installBrowser";
 import { installLibrary } from "./src/ui/library/installLibrary";
+import { installShelf } from "./src/ui/shelf/installShelf";
 import { LibraryClient } from "./src/services/library/LibraryClient";
 import { ReadingFeedSettingTab } from "./src/ui/settings/SettingsTab";
 import { createPlayer, installReading, nowPlaying } from "./src/ui/reading/installReading";
@@ -25,6 +26,7 @@ export default class ReadingFeedPlugin extends Plugin {
       },
     });
     installLibrary(this, new LibraryClient(http), () => this.settings, () => this.saveSettings());
+    installShelf(this, () => this.settings, () => this.saveSettings());
     this.addSettingTab(new ReadingFeedSettingTab(this.app, this));
   }
 
