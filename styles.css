@@ -512,7 +512,7 @@
   border: 1px solid color-mix(in srgb, var(--interactive-accent) 45%, var(--background-primary));
   font-variant-numeric: tabular-nums;
 }
-.rf-note .markdown-reading-view .mod-header .inline-title {
+.rf-note:not(.rf-has-banner) .markdown-reading-view .mod-header .inline-title {
   display: inline-block;
   max-width: 100%;
 }

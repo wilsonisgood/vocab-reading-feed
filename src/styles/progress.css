@@ -14,8 +14,9 @@
   border: 1px solid color-mix(in srgb, var(--interactive-accent) 45%, var(--background-primary));
   font-variant-numeric: tabular-nums;
 }
-/* The badge is a sibling of the inline title (never inside: that element is contentEditable). */
-.rf-note .markdown-reading-view .mod-header .inline-title {
+/* The badge is a sibling of the inline title (never inside: that element is contentEditable).
+   Not with a banner: reading.css hides the inline title there, and this rule would out-rank it. */
+.rf-note:not(.rf-has-banner) .markdown-reading-view .mod-header .inline-title {
   display: inline-block;
   max-width: 100%;
 }
