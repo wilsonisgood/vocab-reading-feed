@@ -17,6 +17,22 @@ export function underFolder(path: string, folder: string): boolean {
   return path.startsWith(prefixOf(folder));
 }
 
+export const SHELF_FILE_NAME = "Bookshelf.md";
+export const SHELF_BLOCK_LANG = "reading-feed-shelf";
+
+/** The note that hosts the shelf code block: `<folder>/Bookshelf.md`. */
+export function shelfFilePath(folder: string): string {
+  return `${prefixOf(folder)}${SHELF_FILE_NAME}`;
+}
+
+/** Is this the shelf note itself? It is not an article and must never be scanned as one. */
+export function isShelfFile(path: string, folder: string): boolean {
+  return path === shelfFilePath(folder);
+}
+
+/** Initial content of a new shelf note: just the code block, no frontmatter. */
+export const SHELF_FILE_TEMPLATE = "```" + SHELF_BLOCK_LANG + "\n```\n";
+
 /** `<folder>/<section>/<book>/…` → section, book, kind. TED: every note is in the one book "TED". null = not on the shelf. */
 export function locate(path: string, folder: string): { section: string; book: string; kind: ShelfKind } | null {
   const prefix = prefixOf(folder);

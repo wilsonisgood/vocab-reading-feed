@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { coverFromFm, episodeFromFm, locate, toggleIn, underFolder, unitFromFm, vocabRows } from "../../src/ui/shelf/logic";
+import { coverFromFm, episodeFromFm, isShelfFile, locate, SHELF_FILE_TEMPLATE, shelfFilePath, toggleIn, underFolder, unitFromFm, vocabRows } from "../../src/ui/shelf/logic";
 
 describe("locate", () => {
   it("puts notes in section/book", () => {
@@ -52,5 +52,26 @@ describe("vocabRows / toggleIn", () => {
     expect(toggleIn(a, "y")).toEqual(["x", "y"]);
     expect(toggleIn(a, "x")).toEqual([]);
     expect(a).toEqual(["x"]);
+  });
+});
+
+describe("shelf note", () => {
+  it("shelfFilePath sits directly under the folder", () => {
+    expect(shelfFilePath("Reading Feed")).toBe("Reading Feed/Bookshelf.md");
+    expect(shelfFilePath("/RF/")).toBe("RF/Bookshelf.md");
+    expect(shelfFilePath("")).toBe("Bookshelf.md");
+  });
+  it("isShelfFile matches only that exact note", () => {
+    expect(isShelfFile("Reading Feed/Bookshelf.md", "Reading Feed")).toBe(true);
+    expect(isShelfFile("Reading Feed/Bookshelf.md", "Reading Feed/")).toBe(true);
+    expect(isShelfFile("Reading Feed/Stories/Bookshelf.md", "Reading Feed")).toBe(false);
+    expect(isShelfFile("Other/Bookshelf.md", "Reading Feed")).toBe(false);
+    expect(isShelfFile("Reading Feed/Bookshelf2.md", "Reading Feed")).toBe(false);
+  });
+  it("the shelf note never lands on the shelf", () => {
+    expect(locate("Reading Feed/Bookshelf.md", "Reading Feed")).toBeNull();
+  });
+  it("template is one code block, no frontmatter", () => {
+    expect(SHELF_FILE_TEMPLATE).toBe("```reading-feed-shelf\n```\n");
   });
 });

@@ -4,7 +4,7 @@ import { parseTimestamps, readRfKey } from "../../core/note/parse";
 import type { NoteProgress } from "../../core/types";
 import type { ArticleInput } from "../../core/shelf/types";
 import type { VocabCache } from "../../services/vocab/VocabCache";
-import { coverFromFm, episodeFromFm, locate, unitFromFm } from "./logic";
+import { coverFromFm, episodeFromFm, isShelfFile, locate, unitFromFm } from "./logic";
 
 /** Paragraph counts cached by mtime so re-collecting does not re-read every note. */
 export type ParaCache = Map<string, { m: number; n: number }>;
@@ -26,6 +26,7 @@ export async function collectInputs(
   const pending: TFile[] = [];
   const seen = new Set<string>();
   for (const f of app.vault.getMarkdownFiles()) {
+    if (isShelfFile(f.path, folder)) continue;
     const loc = locate(f.path, folder);
     if (!loc) continue;
     const fm = app.metadataCache.getFileCache(f)?.frontmatter;

@@ -5465,11 +5465,11 @@ var init_pow2 = __esm({
 });
 
 // ../story-reading/node_modules/pixi.js/lib/scene/container/utils/definedProps.mjs
-function definedProps(obj) {
+function definedProps(obj2) {
   const result = {};
-  for (const key in obj) {
-    if (obj[key] !== void 0) {
-      result[key] = obj[key];
+  for (const key in obj2) {
+    if (obj2[key] !== void 0) {
+      result[key] = obj2[key];
     }
   }
   return result;
@@ -37685,7 +37685,7 @@ var init_CanvasColorMaskPipe = __esm({
 });
 
 // ../story-reading/node_modules/parse-svg-path/dist/index.mjs
-function parse(path2) {
+function parse2(path2) {
   const data = [];
   path2.replace(segment, (_, cmd, args) => {
     let type = cmd.toLowerCase();
@@ -37733,7 +37733,7 @@ var init_dist = __esm({
 
 // ../story-reading/node_modules/pixi.js/lib/scene/graphics/shared/svg/parseSVGPath.mjs
 function parseSVGPath(svgPath, path2) {
-  const commands = parse(svgPath);
+  const commands = parse2(svgPath);
   const subpaths = [];
   let currentSubPath = null;
   let lastX = 0;
@@ -43199,7 +43199,7 @@ __export(main_exports, {
   default: () => ReadingFeedPlugin
 });
 module.exports = __toCommonJS(main_exports);
-var import_obsidian10 = require("obsidian");
+var import_obsidian12 = require("obsidian");
 
 // src/core/shelf/types.ts
 var SHELF_LEVELS = ["B1", "B2", "C1", "C2"];
@@ -49811,6 +49811,9 @@ function installLibrary(plugin, client, getSettings, saveSettings) {
   plugin.addCommand({ id: "open-library", name: "\u958B\u555F\u6211\u7684\u66F8", callback: () => void open() });
 }
 
+// src/ui/shelf/installShelf.ts
+var import_obsidian6 = require("obsidian");
+
 // src/core/vocab/wordLevels.json
 var wordLevels_default = { "0": "'m 're 's a a.m. about above action activity actor add address aeroplane afraid after afternoon again age ago agree airplane airport album all almost alone along already also always am an and angry animal another answer any anybody anyone anything apple april apron are arm around arrive art article as ask at august aunt autumn awake away baby back bad bag ball banana band bank bar baseball basketball bat bath bathroom be beach bean bear beautiful because become bed bedroom bee beef before begin behind believe bell below beside best better between bicycle big bike bird birth birthday biscuit black blank block blow blue board boat body bone book bookstore boring borrow both bottle bottom bowl box boy boyfriend brain bread break breakfast breathe bridge bright bring broken brother brown brush bucket build building burger bus business busy but butter butterfly button buy by bye cafe caf\xE9 cake call camera camp can candy cannot cap car card care careful carefully carry cartoon case cat catch cd celebrate celebration chair change character check cheese chicken child chocolate choose church cinema circle city class classmate classroom clean clever climb clock close closed cloth clothes cloud cloudy club coach coat code coffee coke cold collect collection college color colour come computer concert contest conversation cook cookie cool cop copy corn corner correct couch could course cousin cover cow cream cry culture cup cut cute dad daddy dance dancing dark date daughter day dear december delicious describe design desk dictionary did difference different difficult dig dinner dirty discuss dish do doctor does dog doing doll dollar door down dr dr. drama draw dream dress drink drive driver drop drum dry due dvd e-mail each ear early easy eat egg eight eighteen eighty either elementary eleven else email end engineer enjoy evening event every everybody everyday everyone everything everywhere example excellent excited exciting excuse exercise expensive eye face factory fair fairy false family famous fan farm farmer fast fat father favorite favourite february feed feel feeling festival fever field fifteen fifty fight file fill find fine finish fire first fish fishing five flag flat floor flower fly focus foggy following food football for foreign foreigner forget form forty four fourteen free friday friend frog from front fruit full fun funny future game garbage garden get ghost gift girl girlfriend give glad glass glasses go goal gold good grade grammar grandfather grandma grandmother grandpa grandparent grape grass gray great green greet grey ground group grow guess guest guitar guy habit had hair haircut half hall hamburger hand handsome happen happy hard has hat have he head headache health healthy hear heart heavy hello help her here hers hi hide high hill him his history hobby hold hole holiday home hometown homework hope horse hospital hot hotel hour house how hungry hurry hurt husband i ice idea ideal if imagine important in information inside interested interesting internet interview interviewer into introduce is island it item its jacket january jeans jet jewellery jewelry job join judge juice july jump june just keep key kick kid kill kind king kiss kitchen kite knee knife know lady language large late later laugh lazy leader leaf learn leave left leg lesson let letter library life light like lily line lion list listen little live living lonely long look lot love lovely luck lucky lunch machine magazine mail make man many map march match math maths matter may maybe me meal mean meat medicine meet meeting memory merry message middle milk mind mine minute miss mobile mom moment mommie mommy monday money monkey month moon more morning most mother mountain mouse mouth move movie mr mr. mrs mrs. much mum music musician must my name nationality near neck need neighbor neighbour never new news newspaper nice night nine nineteen ninety no noise nose not note notebook nothing november now number nurse o'clock october of off office officer often oh ok okay old olympics on once one only open opera or orange order other our ours out outside over own owner p.m. page paint painting pair palace pants paper paragraph pardon parent park partner party past pay peace pen pencil people period person personal pet phone photo piano pick picnic picture piece pig pink pizza place plan plane play player please pleasure pm pocket poem point pollution pool poor pop post poster potato practice practise pray present pretty price prince princess problem program programme purple push put quarter question quickly quiet rabbit radio rain rainy rat read reader reading ready real really reason red remember repeat reporter restaurant result review ribbon rice rich ride right ring river role room rose row rude rule ruler run sad sailor salad sale same sandwich saturday save saw say school science scientist sea seat second section see self sell sentence september set seven seventeen seventy shake share she sheep shelf ship shirt shoe shop shopping short should shoulder show shower shy sick side sight sign sing singer sir sister sit site six sixteen sixty size skill skirt sky sleep slow small smart smell smile smith smoke smoking snake snow snowy so soccer social sofa solve some someone something son song soon sorry soup speak special speech spell spend sport spot spring spy stage stand star start station stay step still stone stop store story straight strange street strict strong student study subject subway successful sugar suggestion sum summer sun sunday sunny sunshine super supermarket sure surf surprise survey sweet swim swimming t-shirt table take talk tall taxi tea teach teacher team technology tee-shirt telephone television tell temple ten tennis terrible test than thank thanks that the theater theatre their them then there these they thick thin thing think thirteen thirty this those three through throw thursday ticket tiger tight time tired to today together toilet tomato tomorrow tonight too tool tooth top topic touch towel tower town toy train travel tree trip trousers truck true try tube tuesday turkey turn tv twelve twenty two type ugly uh um umbrella uncle under underline until up us use usually vacation vase vegetable very video visit volleyball vote wait waiter waitress wake walk wall want war warm was wash watch water way we wear weather wednesday week weekend welcome well were what wheel when where which white who whose why wife will win wind window winter wish with woman wonderful word work worker world worry would write writer wrong yard year yellow yes yesterday yet yoghurt yogurt you young your yours yourself zero zoo", "1": "ability abroad accept acceptable accident according account achieve across act actually addition additional adjective adjust admire admit adult advanced advantage adventure advertisement advertising advice advise affair against aged agency agent ahead air aisle alarm alive allow alright although ambition among amused amusement ancestor ancient angel angrily ankle anniversary annoy annoying anxious anymore anyway anywhere apart apartment apologise apologize apparently appear appearance apply appointment appreciate appropriate architecture area argue argument armchair armed artificial asleep assistant association astronaut athlete atom attack attempt attention attitude attractive audience audio author automatic automatically average avoid award awful background badly badminton bake balcony balloon banking barbecue barber bargain base basic basically basket batch battery bay beauty been beer beg beginner beginning behavior behaviour being belly belong belt bench bend besides beyond bill bit bite blackboard blame blanket blonde blood bloom boil boiled bonus bookcase bookshelf bookshop bored boss bother bra brainstorm brake branch brand brave breeze bride brilliant budget bug bulb burn bury bush businessman businesswoman cab cafeteria calendar camping campus capital captain carrot cash cassette castle cause cent center centimeter centimetre centre century cereal certain certainly chain chairman challenge champagne championship chance chapter chart chat cheap cheek cheer chef chemical cheque chess chest childhood chili chilli chimpanzee chin chirp choice cigarette citizen claim classic cleaner clear clearly clerk click climbing clone clown clue coast coin cola colorful colourful column comb comfortable comic commitment committee common communicate communication company comparative compare competition complain complaint complete composer concentrate concern condition confident confuse confused consequence consider consist contact container context continent continue contrast control convenience convenient cooker cooking cooler correctly cost count country countryside couple court crazy create creative creativity creature credit cricket crime crisp criticise criticize cross crowd crowded crown cruise cupboard curry curse custom customer cycling daily dam dancer danger dangerous daylight dead deal death debate decide deep deeply degree delay dentist depend description desert dessert destroy detail develop developed diamond diary die diet differently difficulty dinosaur direct direction director disadvantage disagree disappear disappointed disappointing disco discover discussion dishonest dislike display disturb divide dizzy done double doubt download downstairs downtown drawer drawing dressed drill drug drugstore duck during dust earn earring earth earthquake easily east editor education educational effect effort elderly electric elephant elevator elsewhere embarrassing emergency empty encourage endangered ending energetic enormous enough enter entertainment entrance envelope envy episode error escalator escape especially essay establish euro even ever evidence exactly exam except exchange exhibition exist expect experience expert explain explanation explore express expression extra extremely fact fail fairly fall familiar fancy fantastic far fare fascinating fashion fault favor favour fear feather feature fee female fence few fiction fighter figure film final finally fisherman fit fix flea flight float flood flour fog folder follow fool footballer forbid force forest forever fork fortunately fortune forward frame frank freedom freeze fresh fridge fried friendship frighten frightened frightening fry fully function furniture further gallery garage garlic gas gate gather gender generation gentle given globe glove golden golf good-looking government grace gradually graduate gram gramme grandchild granddad granddaughter grandson granny grateful greatly greedy grilled guard guidebook gun half-price ham handbag handicapped handle happily happiness hardly harm harmful harmony harvest hate headphone headteacher heat heating heavily helpful hero herself hey highway hike hiking himself hip-hop hiphop hit hockey honey honor honour horror host however hug human hundred hunter id ill illegal image imagination impact impatient importance importantly impossible impress improve inch include increase indeed independence indicate indoor inexpensive influence injure inner insect inspiration instant instead instrument intelligence intelligent interest international invade invent invention invite issue itself jam jelly joke journey joy junior junk killer kilo kilogram kilogramme kilometer kilometre kindly kingdom kit knock knowledge labor labour lack lake lamp land landscape lane last latest latter law lawyer laziness lead learner least leather left-hand leisure lemon lemonade lend less level liberty licence license lie lifestyle likely lip liter litre lively load local lock logical loose lose lost loudly lover low luckily lunchtime lyric mad magic mainly major make-up maker male mall manage manager manner mark market married marry marvellous marvelous material max meaning medal medical melon member mention menu metal meter method metre midday midnight might military million mirror missing mistake mix model modern mood mosque mostly motorway ms ms. mug murder museum mushroom musical myself mysterious mystery napkin nation national native natural nature nearly necessary negative nervous net next nobody noisy noon normal north notice noun novel nowadays oak occupation offer official oil olympic omelet omelette onion online operate opinion opportunity oppose opposite organise organised organize organized original orphan ourselves oven overseas overweight pacific pack painter pal pan panic part partly pass passage passenger pasta path patient pc pea peaceful pear pence penfriend pepper perfect perfectly perform performance perfume perhaps permission personality petrol photograph photographer photography physical physically pile pilgrim pill pilot pity planet plant plastic plate playful playground pleasant pleased pleasing plenty plural plus police policeman policewoman polite political pollute popular population portrait position possible possibly pour power powerful precise predict prediction prefer prepare pressure pretend prevent pride principal print printer private pro probably produce product production professional progressive promise pronounce pronunciation proper provide psychologist public publish pull punctuation purpose pursue quality queen quick quietly quit quite quiz racket raincoat raise range rap rate rather rating raw ray reach realise realize receipt receive recent recently receptionist record recycle refer reflect refrigerator regret regular regularly relax relaxed release remain remind remote rent repair replace reply report represent request research response retire retired return reunion reveal rhythm right-hand road roast rob robbery robin rock roll romance romantic roof root rope roughly round roundabout royal rugby ruin rumor rumour runner running rush sadly safe sailing sake salt sample sandy satisfy sauce sausage scale scarf scene scenery schedule schoolchild schoolwork scientific scissors scream screen screw script seafood search seaside secret secretary seed seek seem semester send senior sense separate seriously serve several sew shade shadow shall shampoo shape shell shine shock shoot shore shorts shot shout shown shut sightseeing significant silence silently silly silver similar simple simply since singing single singular sink situation skate skateboarding skating ski skiing slave sleepless sleepy slice slide slim slowly smooth smoothly snack snowboarding soap society sock soda soft softly software soldier solution somebody someday somewhere sound source south space spaceship spaghetti speaker specific speed spill splash split spoon spread square stadium staff stair stamp state statement statue steak steal stomach stomachache storm stove stranger strategy strength strike string strongly structure stuff style succeed success successfully such sudden suggest suit suitable suitcase summary sunflower sunglasses sunlight superlative superstar supper support surfing surname surprised surprising survive swallow sweat sweater sweetheart swimsuit symbol symphony system tablespoon talent tap tape target task tear teenage teenager temperature terrify terrorist text textbook theirs themselves therefore thief third thirsty though thought thousand thunderstorm tidy tie tights till timetable tip title toast toe tone toothache toothbrush tour tourist toward towards track trade tradition traditional traffic training tram trap traveler traveller treasure trick trouble truly trust truth tune twice uncertain uncomfortable understand underwater uneasy unfair unforgettable unfortunately unhappy unhealthy uniform unimportant unit university unknown unlike unnecessary unpleasant unusual upon upset upstairs used useful usual valley value verb view village violent violin visitor vocabulary voice walking wallet wander washing-up wave weak wealth web website wedding weekday weekly weep weigh weight well-known west wet whatever wheelchair while whole whom wide widely wild windy wine winner wisdom wise within without wonder wood wooden wool worldwide worried worse worst writing yeah youth zone", "2": "abandon able abnormal aboard aborigine absence absent absolute absolutely absorb abstract abundance abundant academic academy accent acceptance access accessible accessory accidental accidentally accompany accomplish accountant accuracy accurate accurately accuse accustom ache achievement acknowledge acknowledgement acknowledgment acquaintance acquire active actress ad adapt addressee administration admiration admission adopt adorable advance adverb adverbial advert advertise adviser advisor aerobics affect affection afford afterward afterwards agenda aggressive agreement agricultural agriculture aid aim airline alcohol alcoholic alike allergic allowance aloud alphabet alternative altogether amazed amazing ambitious ambulance amount amusing analyse analysis analyze anger angle animated animation announce announcement annoyance annoyed annual annually ant anti antique antonym anxiety anxiously anyhow ape apology apparent appeal appetite applaud applause application appoint appreciation approach approval approve approximately architect arise arithmetic army arrange arrangement arrest arrival arrow artist artistic ashamed aside aspect aspirin assign assignment assist assistance associate assume astronomer athletic atlantic atmosphere atomic attach attachment attain attend attract attraction authority auxiliary available avenue aware awareness awesome awkward babysit babysitter backache backpack backpacker backpacking bacon baggage baker bakery balance bald bandage bang bare barely bark barman barrel basement basin basis bathe battle beard beast beat beautifully beaver bedside behalf behave belief beloved beneath benefit bent bet bilingual bin biochemistry biography biology bishop bitter bleed blend bless blessing blind blog blogger blush boast bold boldly bomb bond booking boom boot border bore boredom bounce bound bow boxing bracelet brainstorming brand-new brass bravely breakthrough breast breath breathless breed breeding brick brief briefly brightly broad broadcast broccoli bronze brotherhood bubble buddy builder bull bullet bulletin bump bunch burden bureau burglar burning burst bust butcher buyer cabbage cabin cage calculate calculation calculator calf caller calm calmness camel campsite canal cancel cancer candle canned canteen capable capacity capsule capture career careless carelessly carelessness carpet carriage carton cashpoint casual categorise categorize category cattle caution cautious cave cd-rom celebrity cell central ceremony certainty challenging champion channel chaos characterise characteristic characterize charge chariot charity charm chase check-in checkout cheerful chemist chemistry cherish chief choir choke christian chronological chuckle circular circus citizenship civil civilisation civilization classical classify cliff climate climber clinic clip closely coal coastal cod coffin collapse collar columnist combination combine comedian comedy comet comfort comma command comment commercial commit commonly companion comparison compete competitive competitor complement completely complex complicate complicated compliment compose composition compound compromise concentration concept concerned conclude conclusion conduct confidence confirm confirmation conflict confusing confusion congratulate connect connection connexion conquer conscious consequently conservation conservative considerable consideration consonant constantly constitute constitution construct construction consume consumer consumption contain content continual continually continuous continuously contrary contribute contribution controversial convey convince copyright correction cotton cough council counseling counselling counter countless county courage courageous courgette craft crash creator criminal crisis critic critical crop crossing crossroads crow cruel crush cucumber cultivate cultural cure curiosity curious curiously curly currency current currently curriculum curtain curve cushion customs cv cycle daisy damage damaged damp dangerously dare darkness dating daze dazzle deadline deadly deaf dealer debris debt decision declaration declare decline decrease dedicate deed defeat defence defend defender defense deficiency define definite definitely definition delete delicate delight delighted delightful deliver delivery demand democracy democratic demonstrate demonstration deny depart department departure dependent deposit depressed depressing depression deprive depth derive deserve designer desire despair desperate despite destination destruction destructive detective determination determine devastate devastating development device devotion diagram dial dialog dialogue diameter diaper differ digital diligence diligent dioxide directly dirt disability disable disabled disagreement disappoint disappointment disaster disastrous disc discomfort discount discourage discovery discrimination disease disgusting dishwasher disk dissolve distance distant distinction distinctly distinguish distribute distribution district disturbance dive diver diverse divine diving divorced dj doc document documentary dolphin dot downward doze dozen drag dramatic drown drunk dude dull dump dustbin dusty duty duty-free duvet dynasty eager eagerness earache earnest eastern easy-going easygoing eco ecological ecology economic economics economy ecosystem ecstasy edge edition educate effective efficiency efficient elbow election electrical electricity electron electronic element eliminate embarrass embarrassed embarrassment emerge emotion emotional emotionally emperor emphasis emphasize empire employment enable enclose encounter encouragement encouraging encyclopaedia encyclopedia endanger endless endure enemy engage engaged engine engineering englishman enjoyable enjoyment enquiry enrich ensure entertain entertainer enthusiasm enthusiast enthusiastic entire entirely entry environmental environmentalist equal equality equally equipment era essence essential establishment estimate eternal eternity evenly eventually evident exact examination examine examiner excellence excess excitedly excitement exclusive exhausted existence exit expand expense experienced experiment exploration explosion expose extend extensively extent extinct extinction extraordinary extreme eyesight face-to-face facility fade failure faint faithful fake fallen fantasy faraway farewell farming farmland farther farthest fascinate fashionable fasten favorable favourable fax feast fellow ferry festive fetch feverishly fifth filling film-maker filter finance financial finding finger firefighter firework firm firmly first-floor fitness flash flavor flavour flock flow flu fluent fluently flunk flute fold folk fond fondness foolish foot forbidden forecast forehead forgive formal formally format former formula forth fortnight fortunate foundation fountain fragment freely freezer freezing frequency frequent frequently freshman friendliness fright frost frozen frustrated frustration fuel full-time fund funeral fur furnish furthermore furthest fuss gain gall gallon gaol gap gardening garment gay gee gene general generally generate generous genetic genetically genetics gentleman geographical geography geology gesture giant gifted giggle ginger giraffe glance glide glimpse glint global glorious glory goalkeeper goddess golfer goodness goods gorgeous gorilla gossip govern governor gown grab graceful graduation grant graph graphic graphics gratitude grave gravy greenhouse greeting grill groom grouping growth guarantee guidance guide guilt guilty guitarist gym gymnastics habitat hairdresser hairdryer hammer hand-held handball handkerchief handshake handwriting handy hang hanging harbor harbour hard-working hardship harness hasty hatch hatred haunt haven hazard headline heal healing hearing hearted hearty heater heaven heavenly heel height helmet helpless herd hesitate hidden highlight highly hip hire historian historic historical hiv holy homeless honest honestly honesty honeymoon hop hopeful hopefully hopeless horizon horn horrible horrify hostel household housework huge humanity humid humor humorous humour hunger hunt hurriedly hut identity idiom idol ignore illegally illness illuminate imaginary imitate immediate immediately immigrate immigration impair impression impressive improper improvement incident including income inconvenient incorrect increasingly incredible incredibly independent indirect indirectly individual indoors industrial industry inevitable infection infinitive inform informative ingredient inhabitant inhale initial initially inject injury ink innermost innocent innovator inquiry insane inscribe inscription insight insist inspection inspire instal install instance institute instruction instructor insurance intend intense intensive intention intentionally interact interaction intermediate intermission internal internationally interrupt interval interviewee introduction invasion invest investigation invitation involuntarily involve involved iron ironing irregular irritate isle isolation ivory jade jail jar jazz jealous jewel jog jogging joint journal journalist judgement judgment jug juicy jumper jungle justice kettle keyboard killing kindness kitten knit lab laboratory ladder lamb landlord largely lasting latecomer lately laughter launch lawful lay layer leadership leading league lean leap lecture legal legally length lessen lettuce liar liberate liberation librarian lifeguard lifelong lift lighter lightly lightning likeness limit limitation limited limp link liquid literary literature liver loaf locate location lodge log logic logo lorry loss lottery loud loudspeaker lovingly loyal loyalty luggage lung luxury magical magician magnificent mailbox main maintain maintenance majority management mankind maple marble marine marked marriage mash mass massive mathematician mathematics maximum mayor meaningful meanwhile measure measurement mechanic mechanical meditate meditation mediterranean medium melt membership memorable memorise memorize mend mental mentally merchant mere merely mess messy middle-aged mild mile mineral minimise minimize minimum minor minority minus miracle mischief miserable misery mislead mission misty misunderstanding modal modem moderate modify moisture molecule monitor monk monster monthly monument moral moreover mosquito moss motherland motionless motivate motivation motive motor motorcycle motto mount mountaintop mourn movement mud mule murderer muscle mustard mutual myth nail naked nap narrate narrative narrow nasty nationalist naturally nearby necklace nectar needle negotiate negotiation neighborhood neighbourhood nephew nervousness ness network neutral nevertheless newborn newcomer newly next-door nickname niece nightlife nod noisily none nonetheless nonsense nor normally northeast northeastern northern northwest northwestern noticeable noticeboard notion notorious novelist nowhere nuclear nucleus numerous nutrient nutrition nutritious object objection objective observation observe obstacle obtain obvious obviously occasion occasional occasionally occupy occur ocean offensive officially oily old-fashioned oneself onstage onto opening operation opposition oppress oppression option oral orbit orchestra orderly ordinary organ organic organisation organism organization origin otherwise out-of-date outdoor outdoors outer outlaw outline outstanding outward outweigh overcome overjoyed overnight overwhelm overwhelming overwork owe owing oxygen pace package packing paddle paid pain painful pale palm parachute paradise paralyse paralyze parcel parental parking parrot part-time partial participant participate participle particularly passion passive passport password patience patrol pattern pause peanut peculiar penniless penny per percent performer permanent permanently permit personally persuade persuasive phantom pharmacy phenomenon philosopher philosophy phoenix photocopy phrase physics pie piety pillow pin pineapple pipe pit plain platform pleasantly plug poet poetry poison poisonous pole policy politely politician politics pollutant pond popcorn pork port positive positively possess possession possessive possibility postcard postman pot potential pottery pound poverty powder practical praise prayer precious preference prefix pregnant prejudice preparation prepared preposition preschool prescription presence presentation preservation preserve president press previous priest primarily primitive principle prison prisoner privacy prize probability proceed process proclaim procrastination producer productive profession professor progress prohibition prominent promote promotion pronoun proof properly property proportion proposal propose prosperity prosperous protect protection protective protest proud prove proverb provided psychological pub publicly publisher pullover pump punish punishment pupil puppy pure purify purse puzzle quake qualified qualify quantity questionnaire queue race racial radiation rage rail railroad railway rainfall rainforest rank rapid rapidly rare rarely raspberry ration rational razor react realistic reality rearrange reasonable rebuild recall reception recite reclaim recognise recognize recommend recording recover recovery recycled recycling reduce reduction reef referee reflection refreshments refund refusal refuse regain regard regarding region regional register registration regulation reject relate relation relationship relative relatively relaxing reliable religion religious rely remainder remark remarkable remedy remembrance remove renew repay repeatedly representative reproduce republic reputation require requirement rescue researcher resemble reservation reserve resident residential resist resolve resort resource respect respectable respond responsibility responsible rest restore restrict retail retain retell retrospect reunification reunify revise revision reward rewrite rid riddle ridiculous ripe rise risk roadside robot rolling rotten rough routine rubber rubbish rudely runaway runway sacred sadness safari safeguard safely safety salesman salmon sand sandal satellite satisfaction satisfied saucepan saucer scan scare scared scary scatter scenic scholar scholarship schoolmate schoolteacher scold scope score scratch sculpture season seawater seaweed second-hand secretly secure security seize select selection self-service selfish sensation separation sequence series serious server service session setting settle settlement settler severe severely sex shadowy shallow shame shameful sharp shave sheer sheet shelter sheriff shift shiny shiver shocked shocking shopper shortage shortly shrimp sickness sidewalk sigh signal signature significance signpost silent silk similarity similarly simplify simultaneously skeleton skin skyscraper slavery sleeve slight slightly slip slogan slope slot smoker sneeze snowboard snowstorm socially soil solid somehow someplace sometime sometimes soothe sophomore sore sorrow sort soul sour southeast southern southwest souvenir sparkle specialise specialist specialize specially spectacular spectator spelling sphere spice spicy spider spinach spiral spirit spiritual spoil sponge sponsor sports sportsmanship stable stall standard stare status steadily steady steam steel steep stem stick sticker sticky stir storage stormy storyteller strain strangely strategic straw strawberry stream strengthen stress stressed stressful stretch stricken strip stripe struggle stubborn stuck studio stuffed stumble stun stunning stupid stylish subconscious submarine substantial substitute suddenly suffer sufficient suffix suicide summarise summarize summit sunbathe sundial sunrise sunset superior superstition supply supporter supportive suppose supposedly surely surface surgeon surgery surprisingly surround surrounding survival survivor suspect suspicion swarm swear sweatshirt swell swimmer switch swollen sword sympathy symptom syndrome systematic tablet take-off takeaway takeoff tale talented talkative tank taste tasteless tasty tax teaching teammate teamwork tease technique technological teen telecommunications telegram teller temper temporary tempt tend tendency tense tension tent term terminal terribly terrific terrified terror terrorism thankful theft theory thirst thorough threat threatening thriller throughout thumb thump thunder thunderous thus tick tide tighten tightly tile timely tin tiny tire tiring tissue tobacco tongue toothpaste tornado toss total totally tourism tournament trace tracksuit traditionally tragedy tragic trail transfer transform transformation transitional translate transport transportation trash treat treatment tremble tremendous trend trigger trim triumph tropical trumpet trustworthy tumble tuna turbulence turning turtle twin twist typical typically unable unafraid unbelievable uncertainty unclear uncontrollable uncover underage undergo underneath underpants undo undress unemployed unemployment unexpected unexpectedly unfairly unfit unfold unfortunate unfriendly unheard unify uninterested uninteresting union unique unite universe unless unlikely unlucky unpack unpredictable unrelated untidy unusually unwanted unwell up-to-date update uplifted upload upper upward urge urgent usage useless vacancy vague vain valuable van variety various vary vast vegetarian vehicle vein vessel vet via vice victim victory viewpoint violence violently virtual virus visa visible vision visual visually vivid vividly volcano volume volunteer vowel voyage wagon ward wardrobe warmly warmth warn warning warranty warrior washbowl waste wasteful waterfall wax weakness weapon webcam weird well-dressed westward wetland whale whenever wherever whether whichever whisper whistle whoever widespread wildlife wildly willingness windscreen windsurfing wing wire wither witness wizard working workout workplace workshop worn worth worthwhile worthy wound wrap wrapping wrist wristwatch written yell yoga", "3": "abandoned abnormally abolish aboriginal abruptly absentee absurd abuse accessibility accommodation accordingly accumulate accusation achievable acid acquisition actively actual acute adaptable addict addicted addiction additionally adequate adequately adjustment administrative admirable admiringly admittedly adopted adoption adore adorn advancement advent adventurous adverse adversely adversity affectionate affectionately affordable ageless aggressively agonise agonize agony aircraft aircrew alcoholism alert allegation alliance ally alongside alphabetical altar alter alternate alternatively altitude aluminium aluminum amaze amazement amazingly ambassador ambiguity ambiguous ammonia amongst ample amplifier amplify amuse analogy analyst anchor anchorage anchorman anchorperson anguish animate anonymous antiaircraft antibacterial anticancer anticipate anticipation antipollution antistatic antivirus apostrophe applicant appreciative appropriately approximate arch archaeologist archeologist arctic arena aristocracy armful arouse arrogant artery articulate artificially artistry ash aspiration aspire assault assemble assembly assert assess assessment assumption assurance assure astonish astonished astonishing astonishment astronomy athletics attached attainable attainment attendance attentive attentively attractiveness attribute atypical aubergine audit audition authorise authoritative authorize availability await awe ax axe axis backup backward backwards backyard bad-tempered badge balanced balky ballad ballet ballot ban banker bankrupt bankruptcy barbershop barley barn barometer barren barrier bartender bathhouse battlefield beagle beak beam bearing beautify bellow belongings beneficial benevolence benevolent berry bestow bestseller betray bewilder bewilderment bid bidding bikini billion bind bio biological biotechnology birdcage birthplace bitterly bizarre blade blast blaze blindly blindness blink bloodstream bloody blooming blossom blur blurt boiling bolt bombard bomber bombing bony bookish booklet bookmark boost booth bossy botany bothered bothersome bourbon boxer bracket brag bravery breakable breakdown breakup breathtaking breezy brewery brilliantly broadband broadcaster broaden broadly brochure brother-in-law browse browser bruise bud bulimia bully bum bumper bun burdensome bureaucracy burglary burgle burial bustle bustling buzz cabinet cable calmly campaign candidate cane cannonball canon capability caption captive caravan carbon cardboard cardigan carefree caring carnival carpool carve cascade cast casually catalog catalogue catalyst catastrophe catastrophic catchy categorisation categorization catering cathedral cease ceiling cellar cellist cello cemetery centigrade certificate certification certify chancellor chaotic charming cheat checkpoint cheeky cheerfully cheerfulness chemotherapy cherished cherry chew childish chimney chip chop chunk circuit circuitry circumstance citywide clam clap clarify classification clause clearness clerical client clog closure clothing clumsy coaching coalition coarse coastline cocktail cocoa coconut coherence coherent coincide coincidence colleague collector collocation colon colonial coma comfortably commander commemorate commerce commission commonwealth communicative community commute compassion compassionate compatible compensate compensation competence competent compile completion complexion complexity component comprehension comprehensive compress compression compulsory compute conceal concede conceit conceivable conceive conception concerning concession concrete condemn conductor cone conference conferencing confess confession confidently confine confront conjunction conquest conscience consciousness consensus consent considerably considering consistent consolation console constant consult consultant contaminate contemporary contempt contract contradict contradiction contradictory controversy conveniently convention conventional converse conversely conversion convert convinced cooperate cooperation cooperative cope copper coral core cornerstone cornet corona corporal corporate corporation correctness correspond correspondence correspondent corresponding corridor corrupt corruption cosiness costly costume cosy cottage countryman countrywide courtesy coward cowardly coziness cozy crab crack craftsman crater crawl crease creation creatively creek creepy crew cripple critically criticism crocodile crossly crucial cruelly cruelty crystallise crystallize cube cubism cuff culmination culturally curl cursor cyberaddict cybercafe cybercaf\xE9 cybercrime cyberpet cyberschool cyberspace cyclist daft damn dandelion darling dash data database dated daughter-in-law dawn daytime dearly debit decade decay deceive decent deceptive decisive deck decomposition decorate decoration decorative dedication deduce deduction deem deer deficit deforestation defy dehumanise dehumanize delegate deliberate deliberately delicacy delicately demanding demolish denim dense densely dental dependable deputy descend descriptive desirable desktop desolation desperately desperation despise destiny detach detachment detailed detect determined determiner developing devil devote devoted diarrhea diarrhoea dictator digest dignify dignity dilemma dim dime dimension dip diphtheria diploma diplomat disappearance disapproval disapprove discharge disciple discipline disconnect discredit discriminate disgrace disguise dishonesty disillusion dismiss disorder disorderly disorganised disorganized dispensable displace displeasure disposal disposition dispute disqualify disregard disrupt dissatisfaction dissatisfied dissident distinguished distortion distract distraction distressing distributor diversion divert divided division divorce dna dock domestic dominate donate donation donkey doom doorkeeper doorway dorm dormitory dose doubly doubtful dove downfall downsize dowry draft drain dramatically drapery draught dread dreadful dreamy drinkable droop dropout drought duel dumb duplicate duplication dwarf dye dynamic eagerly eagle earnings ease eastward ecologically ecologist economical economist ecstatic edit editorial educated educator effectively effectiveness elect elective electrician electronically electronics elegance elegant elegantly elemental eligible elite eloquence eloquent embassy embrace emergence emphatically employ employee employer endeavor endeavour endlessly endorse endurance enduring energy enforce engagement engulf enhance enquire enrol enroll enterprise entertaining enthusiastically entitle entrepreneur environment environmentally equation equip equity erect erupt eruption essayist essentially estate estimated eternally ethic ethnic evacuate evacuation evaluate evaluation everlasting evidently evil evolution evolve exactness exaggerate exaggeration exalt examinee exceed excel exception exceptional exceptionally excessive exclaim exclude exclusion exclusively excursion execute execution executive exhaust exhausting exhaustion exhibit exile existing exotic expansion expectation expected expedition explode exploit explorer explosive export expressive exquisite extension extensive external extract extraordinarily exultant eyebrow eyelash eyelid fabric fabulous facilitate facilities factor faculty faith falter fame familiarise familiarize fantastically fascinated fascination fatal fate father-in-law faulty fearsome feat federal feedback ferryboat fiber fibre fictional fierce fighting figurative filial financially finely fingernail firearm fireplace firmness firstly fiscal fixed flame flap flaw flawless flax flee fleet flesh flexibility flexible flexibly flip fluency fluid flutter follower folly fondly foolishly footnote forcefully foreman foresee forestry formation formerly formidable forthcoming foul found fox fragrance frankly frantically fraud freak friendly frigate frontier frugal fulfil fulfill fume functional functionality fundamental funk funky furious furiously furor furore gaiety gambling gang gangster gardener gasp gateway gaudy gaze gear generalisation generalise generalization generalize generosity generously genius genre gently genuine genuinely geographic germ getaway ghetto giveaway glacis glamorous glamourous glare gleam glee globally glocal gloomy glorify glow goat god godly goodwill gook gorge governmental gracefulness gradual grain grand graphically grasp gravestone gravitation greatness grief grieve grim grin grip gross growing grown-up guerrilla guideline gulp gum gunshot guts gymnastic habitant hail hairy handicap handicraft handout handrail hardware harmless harrow haste hastily hatching haunting hay hazardous headquarters heap heart-warming heartbreaking heartwarming hedge helicopter hell helper hemp herb heritage hesitation hi-tech high-tech hijack hilarious hint holder hollow holocaust homeward hone honorable honourable hood hook hospice hospitable hospitalise hospitality hospitalize hourly housekeeper housemaster housewife hover hugely humane humanise humanist humanize humble humbug humiliate humiliating humiliation hunting hush hybrid hygiene hyperbole hyphen iceman icon icy ideally identical identification identify ideology idiot idle idolise idolize ignorance ignorant illustrate illustration imagery imitation immerse immigrant immoral immortal immortality impartial impatiently imperative impermanent implement implication imply impolite impolitely import impose impossibility impractical impressed impressionism impressionist imprison imprisonment improbable improperly improved impulse impulsive inaccurate inadequate inanimate inborn incense incentive incur incurable indebted indent independently indescribable index indifferent indignity indispensable indulge indulgent industrialise industrialize ineffective inert inexperienced infant infect infected infectious infer inference inflammation inflammatory inflate inflation influential influenza informal infringe infringement inhabit inherit initiative injection injured innate innocently innovation innovative input inquire inseparable inspect inspector inspirational instantly instil instill instinct institution instruct insufficient insult integrate intellectual intent interactive interfere interior interpersonal interpret interpretation interpreter interruption intersection intimate intransitive intravenous intrude intruder intrusion invariable invariably inventor investigate investigator investment investor invisible invitingly invoke involvement ironically irrational irresistible irresistibly irresponsible irritated irritating irritation islander italicise italicize itch jaw jealously jeopardise jeopardize jeweler jeweller journalism judo juror jury justify kangaroo karaoke keen keeper kerosene keystroke kneel knot knowingly known label laborer labourer lame lance landing landlady landslide lap laptop lark laser last-minute lastly laundry lava lawmaker lawn lawsuit layabout leaflet leak learning lease leash lecturer leek legend legendary legislate legislation legislative legislator legislature legitimate leisurely lengthen lengthy leopard lest liberal lick lid lifeless lifetime lighten lighting likewise limb linen liner ling linger listener literal literally litter loan lobby loneliness long-distance long-term loosely lousy lower lowland lucrative lush luxurious lyrics madam madame madness maestro magnify malady malaria mama mamma mango manipulate mansion manual manufacture manufacturer manufacturing marathon margin marketing mask massacre massage masseur master masterpiece mastery mate mathematical mature mausoleum means mechanise mechanize media mediaeval medication medieval mediocre melody memorial mentor merchandise mercy merge merger messenger metaphor metric micro microbe microcomputer micrometer micrometre microorganism microphone microscope microscopic microscopy microwave midst mighty migration mill millimeter millimetre millionaire mimic miniature minister mint misconception misfortune misleading missile mist mistreat mistrustful misunderstand mixture mobility mock modernisation modernise modernization modernize modest modification mogul mold momentarily momentary monastery moody moonlight moonscape morality morally mortal mortar mortgage mortify mother-in-law motion motivated motorbike motorist mould mournful moustache mover moving muddy multiple multiply mumble murmur muse mustache mutability mutable mutter mutton mystify nano narcissistic narrator narrowly nationwide naughty naval navigate navigation navy neat necessarily necessity needless needy negatively neglect neighboring neighbouring neither nerve nerves nervously netsurfer neurosis newscaster newsworthy nicely nightclub nightmare nobility noble nobleman nomad nomination nominee non-smoking nonprofessional northward nostril nought nourish nourishment novelty nuisance numerical nursery nut nutshell oath obedience obedient obey obituary obligation observer obsess obsession obsessive odd offence offend offender offense offhand offshore ointment olive olympia olympiad openly operator opponent optimism optimist optimistic optional orator orchestral orchid organiser organizer originality originally originate ornament ounce outback outbreak outcome outdistance outdo outfit outgrow outing outlet outlive outlook outpatient output outrage outrageous outshine outsider outskirts outwardly oval overall overboard overbook overcoat overemphasise overemphasize overestimate overhear overlap overlook overly overshadow oversize overstep overtake overthrow overtime overturn ow owl ox ozone pa packed packet pad paintbrush pajamas pallet pancake pandemic panel papaya paperless paperwork parade paradox paralysis paramedic paratrooper parliament participation particle particular partisan partnership passionate passionately pastor pastoral patch patiently patriot patriotic patriotism patron pave pavement paw pawnbroker pawnshop payment peacefully peach peak pearl pebble pedal pedantic pedestrian pee peel peep peer peg penalise penalize penalty penetrate penguin penicillin pension pentagon perceive percentage perception permanence permeate perseverance persist persistence persistent personification personify personnel perspective perspiration persuasion pessimist pessimistic petrified petty ph pharmacist phase philosophical physician pi pickle picky picturesque pillowcase pine pint piracy pirate pitch plague planning playmate playwright plead plot pluck plum plumber pneumonia pointless polio polish politeness politically polity polo ponder popularise popularity popularize porch portion pose posh possessed postal postpone potent potentially powerfully practicality practically prance prawn precede precisely predicament predicate predicative predictable predictive predictor prefect preferable preferably prehistoric prehuman preindustrial prejudge preliminary preoccupy prescribe presenter presidency presidential prestige prestigious presumably prevail prevention preventive previously priceless prick primary prime prior priority privately privilege probable probe procedure profile profit profitable programmer programming prohibit project projection prom prominence prompt promptly proponent proposed prose prosecute prospect prosper proudly proven province provision proximity psychologically psychology publication publicise publicity publicize pudding pulse pumpkin punch punctual punctuality purchase purposeful pursuit puzzled pyjamas qualification quantify quarantine quarrel quarrelsome queer query quotable quotation quote racism racist rack radar radiate radical radically radium rafter rag rainbow rainstorm rally ram ramp ranger rape rash rattle ravage reaction readily realisation realization rear reasonably rebel rebellious recession recipe reckon recognition recollect recollection recommendable recommendation reconsider recreation recruit rectangular redo redundant reed reference referent refinery reflective reform refrain refresh refuge refugee refute regardless reggae regime regrettably regulate rehearsal reinforce reinforcement rejection rejoin related relativity relaxation relay relevant relic relief relieve relieved reluctant remaining remains remarkably reminder rental reorganise reorganize repaint repertoire repetition replacement replica repress repression reprint reprove residence resign resignation resistance resolution resonant respectably respected respiration respiratory restriction resume retailer retard retina retirement retreat retrieve revelation revenge revenue reverence reverse revival revive revolution revolutionary revolutionise revolutionize revolve rhinoceros rhyme rhythmic rib rider ridge righteousness rightly rim rip risky rite ritual rival roam roar rocket rocky roommate rosy route royalty rub rubble rug ruinous rural rusty sack sag sage sail salary salesmanship salesperson saleswoman salon salsa salty sandstone sanitary sanitation satisfactory saving savings scandal scar scarcely scarlet scent scheduled scheme scholasticism schoolgirl scientifically scooter scramble scribble scrooge scuba scythe seal seasonal secondary secondly sector seesaw segment seldom self-confidence self-confident selfless seller semi-final semicolon seminar senator sensible sensitive separately serene serial servant setback sexism sexual sexy shabby shaken shakespearean shaky sharply shatter shed shield shipping shipwreck shooting shopkeeper shoplift shoplifter shoplifting short-term shortness showbiz showcase shrink shrug significantly signify silverware simplification simultaneous sincere sincerity sister-in-law skateboard skateboarder sketch skilful skilfully skilled skillful skillfully skim skip skylark skyward slam slang slap slash slaughter sliver sloppy smash smokestack snap sneak sneer sniff snore snowball so-called soak soaked soaking soar sob sociable socialise socialize softness solar solidity soliloquy solo solvent somewhat son-in-law sonnet sophisticated soundtrack southward soviet soybean spa span spare sparerib spark sparkling sparrow specialty species specifically specify spectacle speeder spellbound spin spite splatter spokesman spokeswoman spray spreadsheet sprint spur squad squash squeeze stab stability stack stagger stain stake stammer standby standstill stanza startle starvation starve starving statesman statewide statistics steely steer stepfather stepmother stereotype stern stew stiff stimulant stimulate stimulation stingy stink stitch stock stockpile stonework stool stopover stopwatch straighten straightforward strait strand strangle strictly stride striking strive stroke stubbornly stylist subcontinent subculture subdivision subjunctive submit subplot subside substance subtitle subtle subtract suburb successive suck sue suffering sufficiently suitably sulfur sulphur sunbeam superb superintendent supernatural supervise supervision supervisor supplement supplier suppress surge surrender surroundings surveillance suspend suspicious suspiciously sustain swan sweep swift swing syllable symbolic sympathetic sympathise sympathize synonym tablecloth tabloid tack tackle tactile tag tail tame tan tanned tatter tattoo taunt teaspoon technical technically telescope temperate temporarily temptation tender tenderly tenderness terrace terrifying territory testify testimony theme theorist therapist therapy thereafter thermometer thesis thickly thickness thigh thinker thirdly thoroughly thoughtful thoughtless thread threaten thrill thrilled thrilling throat tickle tightrope timeless timeliness times timing tiptoe tiredness tiresome toenail toil tolerant tolerate toll tomb ton torch tortoiseshell torture tough toxic trader trailer trainee trainer trait traitor tramp trample transcript transfusion transient transistor transition transitive translation translator transmission transmit transparent traverse tray tread treaty trek tremendously tremor trial triangle tribe tricky trio trivial trolley troop trophy tropic troublesome trunk trusty truthful truthfulness tub tuberculosis tug tuition tulip tumor tumour tunnel turbulent tutor twinkle twisted typhoid tyranny tyrant ultimate ultimately unacceptable unashamedly unattractive unauthorised unauthorized unavailable unaware unbearable unbeatable unchanged uncharacteristic unclearly uncomfortably uncommon unconcerned unconscious underestimate undergraduate underground undersea understandable understanding undertake underwear undoubtedly undreamed undressed unease uneasily unenthusiastic uneven unfamiliar unfashionable unforeseen ungodly unhappiness unhelpful unimaginable unimaginably united universal unjustly unkind unlimited unload unlock unmistakable unmistakably unnatural unofficial unpopular unrealistic unreasonable unreliable unrest unsafe unsatisfactory unselfish unstoppable unsuccessful unsuitable unsure untalented unthinkably untie unto untreated untrimmed unusualness unwilling unwise unworldly upbringing upgrade upright urban urgently user usher utilise utility utilize utter utterly vacant vaccine valentine valid vanish vanity variation varied venture venue verbal verbally verse version versus veteran vibrate vibration viewer vigor vigorous vigorously vigour villa villager vinegar violate virtually virtue visibly vital vitamin vocalist vomit voter vow wage waist waistcoat walkabout walker wallboard walnut warship wartime wasp waterproof weaken weakly wealthy wearisome weary weave wed weed welfare well-balanced well-built well-organised well-organized well-paid western wheat whereas whip whiskey whisky widen widow width wilderness willing willingly winding windshield wink wipe wit withdraw withdrawal witty wolf wondrous woodcarving wordlessly workaholic workbench workman worktable worldly worldview worm worn-out wornout worrying worsen worship worthless wreck wrongly x-ray yacht yawn yearn yield youthful yummy zebra zip zoom", "4": "abound abstraction accustomed acidic acoustic acoustically acoustics acre acutely adjoin adjoining adjustable adrenaline advantageous adversary advisory aesthetic aesthetically agreeable aimless aimlessly alienate align alignment allege alleviate altruism altruistic amateur amid amplification amply anchored animatedly anthropologist anthropology anticlimactic antics antiquated antiquity appal appall appalling appallingly appliance apprehensive apprentice apprenticeship apt aqua aquarium artistically assertion astray atmospheric avid baldly batter battered bearded beforehand beguiling beguilingly believably benign benignly bequeath billiards blankness bliss blister blithely blockbuster bouquet brainwash brainwashing bribe bribery bubbly buffer buffoon bulk bulky bureaucratic bureaucratically buzzer bypass calorie candid candidly canoe carpenter carpentry carrier cavity ceaseless ceaselessly cessation chaotically characterisation characterization charter chauffer chill chilly chisel chiselled churn circulate circulation citation cite clammy clan classy claustrophobia claustrophobic cleanly clench cleverness climactic climax clinical cloak closeness clutch clutter collaborate collaboration collaborative collaborator commend commendation commercially compel complementary compliance compliant compliantly complimentary comply comprise compromised compulsion con concerto concur conditional conditionally confide confinement conform conformity congregate conjure connoisseur conscientious conscientiously conservatory conserve constraint consultancy consultation contested contextual contextually continuity contractor convict conviction convoluted corps cost-effective coupled coverage crave craving creamy credential credibility credible credibly criteria crude crudely crumb crumble customary cynic cynical cynically cynicism damply darkroom daunt daunting daydream debut deceit degradation degrade degrading demise demo demographic demographically demography demolition depict depiction deprivation descent desertion detest detestable detriment detrimental detrimentally detritus devotee digitalisation digitalise digitalization digitalize discard discourse disdain disillusionment dislodge dismal dismally dismay dispensary dispense disquieting dissect dissection dither diverge divergence divergent diversity docile docilely domestically domesticate domestication dominant dominantly domination dramatist drawback durable duration dutiful dutifully dynamically eccentric eccentrically eclectic eclectically ecstatically effortless ego elaborate elaboration elastic elevate elevation elitist elongate elude elusive embark endorsement engross engrossing enormously enterprising enviable envisage estimation ethical ethically evoke ewe exert exhibitionist exhilarate exhilarating exhilaration exodus exotically expedite expire explanatory exploitation explosively exterior extortion extravagance exuberance exuberant exuberantly fabulously facial facilitation faction fanatic fanatically fanciful farce fatality fatigue favorably favourably ferocious ferociously fiddle fiddler fiddly fiend fiendish fiendishly fiercely firewall fissure fixture flashback flask flatter flattery flick flicker flourish folktale forensic forfeit formality formulate fossil fraction fragmentation frostily frosty fuse fusion gadget gamely gape gem genome geological geologically ghostly gig glean glum glumly gnaw goose gourmet graft grapefruit grounds gruelling gruesome gruesomely grumble gush gushing gushingly gusto gutsy gypsy hack haggle harass harassment headstrong hedgehog heifer heighten hence heroine hibernate hibernation homely honk hostess hostile hostility hypocrisy hypocrite hypocritical hypocritically immense immensely immortalize imp impede impediment impersonal impersonally impersonate impersonation impersonator impervious impish impishly implicate impoverished incision incisor inclusion inclusive inclusively indefinite indefinitely individuality induct induction inexcusable inexcusably inexhaustible inexplicable inexplicably ingenious ingenuity inherent inherently inheritance injustice innovate insecure insecurely insensitive insensitively insightful insightfully instinctive instinctively insubordinate insubordinately insubordination integral intellect interject interjection intuit intuition intuitive intuitively invoice irate irately irony isolate isolated itinerary jersey jurisdiction justly juvenile knowledgeable lackluster lacklustre lapse latent lavatory legacy lethargic lethargically lethargy liaison likelihood limitless linear linearly loom ludicrous ludicrously lust macabre magnetic magnetically magnetism malfunction maneuver manicure manipulation manoeuvre marginal marginally mark-up marvel maternal maternalistic meaningless meaninglessly mechanism methodical midwife mingle minutiae misplace monotonous monotonously monotony motley mountaineer munch muscular mutually mythological mythology naive naively naivety naturalness neglectful negligent negligently negligible neutralisation neutralise neutralization neutralize niche nocturnal nondescript norms notable notwithstanding numb oblige obscure obscurely occupant occupational oddity offspring orchard ordinarily organizational ornamental otter outset overalls overdraft oversee overseer panorama panoramic parasite paternal paternalistic pathos paywall peacock peasant pedicure pendulous pendulum peninsula perceptive perceptively perpetuate persecute persecution personalisation personalise personalization personalize persuasively pertinent phenomenal phenomenally physicality physique pigeon pinnacle pioneer placid placidly plaque plaster plausibility plausible plausibly pleasurable ploy plumbing plummet plunge poetess poise popularization portable portray portrayal possessor posture pounce preach preacher precision predecessor premier premise premises primitively principally privileged profess professionalism profound profoundly prohibitive prohibitively proliferate prolific prolifically prop prophet prophetic prospective protagonist provisions provocative provocatively provoke prowl psyche psychiatric psychiatrist purity quarry quest quip quirk quirky radiator rapport rarity raunchily raunchy readable realism realist reap reassurance reassure recess recessive recharge recognisable recognisably recognizable recognizably rediscover reenact refreshing refreshingly refurbish refurbishment relapse relinquish reluctantly remedial reminisce reminiscent remorse remorsefully remorseless remorselessly remotely removed render rendering renown repel repellant repertory repute resent resilience resilient resin resonate respite restoration restorative retention retrace revealing revere riveting robust robustly rotate roundup rudimentary rudiments rumble rustle ruthless ruthlessness sacrifice salivate saloon salvage salvation salve sanctity sap sarcasm sarcastic sarcastically sauna scathing scenario scoff scorn scornful scornfully screenplay screenwriter scrutinise scrutinize scrutiny sedate sedately sedentary seedling self-conscious self-worth sentient sentiment sentimental sentimentally sequel settee shambles shortlist showy silhouette simplicity sketchbook slack slackly slob smug smugly snail snooze socialization somber somberly sombre sombrely somersault spacious spartan specification specimen speculate speculation speculative sponsorship spontaneous spontaneously sprawl sprout squander staccato staggering stamina staple startling startlingly stately stiffen stimuli stoke strap strapping stray stressfully stretching structural structurally stuffily stuffiness stuffy stylistic stylistically subordinate substantially subtly suburban suburbia succession succulent succulently suds suffice suitor superficial superficially supple suspension sustainable sustainably swap symptomatic synopsis synthetic synthetically tact tactful tactfully tailor tangle tangled tantamount tantrum tastebud taut tautly tedious tediously tedium telltale temperament temperamental temperamentally terrain testament thereby timid tinker torment torturous toughness tract trampoline tranquil tranquility transatlantic transfix transit trauma traumatic trying turmoil twitch tycoon unassisted unconventional unconvincing unconvincingly undaunted unenviable unenviably uneventful uniformity uninspiring unison unmanageable unmanned unmusical unmusically unoccupied unplug unreliably unscathing unsettle unsettling unsustainable unsustainably untangle untangled unwavering unwaveringly upheaval utensil vegetation venerate veneration ventilate ventilation verandah verdict versatile versatility vertical verve vicious viciously victorious victoriously violet vitality voluntarily voluntary voracious voraciously wares wary washtub waterfront wayside whilst wicked wickedly withdrawn wizened woo wooded wrangle wrench wry wryly zany", "5": "aberration abhor abhorrent abhorrently abject abundantly accountability accrue acreage acrobatic acrobatically acrobatics ad-lib additive adept adhere adhesion adornment adulterate affectation aghast agile agility all-encompassing allegorical allegory allot allotment allude allusion amorphous amorphously anarchic angst angsty angular angularity annex anonymity antediluvian anthology anthropological anthropologically anticlimactically antidote antithesis antithetical apostle apprehend aptitude arcane arcanely archetypal archetype archival ardor ardour arduous arduously armory armoury articulation artifact artifice assimilate assimilation astringent athleticism attributive attrition attuned austere austerely austerity authenticity automate autonomous autonomously autopilot averse avian axiom axiomatic babble banish banishment baroque bauble behest belligerence belligerent beneficiary bereft bereftly besiege blandishment blight blitz blubber blubbery blurb bogus bout brandish breadwinner brevity brim brimstone brink brood brouhaha buccaneer buffoonery burgeoning buzzard caffeinate calamitous calamitously calamity callous callously calorific capacious carbonise carbonize catastrophically cay centralised centralized choreographical choreography chronologically chronology chrysalis cinematographer cinematography circumnavigate circumnavigation clinch cloister cloistered coax cocoon cogent cogently cognitive collide collider colloquial colloquially colloquium combustion commensurate commensurately commode commodity compellingly computerise computerize conciliation conciliatory concurrence condensation condone conduit confabulate confabulation confection confrontational confrontationally conglomerate conjecture connotation connote consign consignment consternation constrained contagion contemptuous contemptuously contractual contractually contraption contrive cordon corpse corpus correlate correlation cosmic cosset counsel counterproductive counterproductively crippling crony crystallisation crystallization cull cultish curate curator dampen deaden decentralise decentralize declination deficient deficiently delicatessen demystification demystify denotation denote denounce denunciation depraved depravity deprecate deprecatingly depressive derelict derision derisive derisively deterrent detract deviant deviantly diffuse diligently diminish disdainful disparage disparagement disparaging disparagingly dispersal disperse dissemble disseminate dissemination dissension distill distillation divination domesticity drabness dribble drudgery dubiously dwarfism ebb eccentricity echo echolocate echolocation economise economize ecotourism edification edifice edify egalitarian elasticity elated elation electrode elephantine embed embodiment embody eminence eminent emolument emulate emulation emulsification emulsifier emulsify enabler encompass encumber encumbrance enduringly engender enthuse ephemera ephemeral ephemerality epoxy equable equilibrium etch etching ethos euphemism euphemistic euphemistically euphoria euphoric euphorically evokingly exalted exaltedly exorcism exorcist extant extracurricular exude fabled fabricate fabrication fabulate fabulation facsimile fallacy farcical feign ferocity fete figuratively flagging flatout flightiness flighty flit floe floodgates fluctuate fluctuation forfeiture forlorn forlornly formidably fractious frolic fruition gale gambit gauche genomic genomically glitz glitzy gout gravitate gravitational gravitationally grievance habitation hamper haphazard haphazardly hapless happenstance haughtily haughty hauntingly headmistress helm herald hermetic hermit hinder hindrance hindsight histrionic histrionically hitch hitherto hoist homestead hotelier huddle hull hypnotherapy hypothesis hypothesize hypothetical hysteria hysterical hysterically idiomatic idiomatically idiosyncrasy idiosyncratic ignominious ignominiously impeccable impeccably imperceptible imperceptibly imposition impresario impressionistic impressionistically improvisational inartistic inchoate inchoately incipient incise incongruity incongruous incongruously incumbent indignant indignantly indiscrete indiscretion individualism indolence indolent indolently induce inducement indulgence indulgently inexorability inexorable inexorably infallibility infallible infallibly infernal infernally informant ingenuous ingenuously ingrate ingratiate ingratiating ingratiatingly innuendo inscrutable instantaneous instantaneously insular integration interlocking interlude intermediary interrogate interrogation interrogative interrogatively intersperse interweave intrinsic intrinsically ironic irrelevancy irrevocable irrevocably jargon jarring kinetic kinetically knack lament lamentation laryngitis lassitude laud laudatory leaven leavening legion liaise locomotion locomotive loiter lurid luridly lyrical lyrically lyricist maelstrom maggot magnanimity magnanimous magnanimously magnate magpie malice malicious maliciously malleability malleable mangle mariner marketability materialisation materialise materialism materialistic materialization materialize maverick meager meagre mediate mediation mediocrity melancholy melodious melodiously menace menacing menacingly menial mercantile mercenary merit mesh mesmeric metalled meteorological meteorology methodological methodologically methodology meticulous meticulously midwifery mien milieu minefield minster misdemanour misdemeanor modernism monastic moor moribund mottled mundanity munificence muscle-bound mutinous mutinously myriad mystique nascent neophyte nigh nonchalant nonchalantly nostalgia nostalgic nostalgically notoriety notoriously oblique octogenarian opacity opaque opulence opulent opulently ordain ore ornate ostensible ostensibly outmoded overlay painstaking painstakingly palatable palate parable paradoxical paradoxically paralysingly paralyzingly parameter paramount parasitic parochial patchily patchy patronise patronising patronisingly patronize patronizing patronizingly pedestal perch pervasive pervasiveness perverse perversity philanthropic philanthropically philanthropist philanthropy philistine physiological physiologically plumage plume plutocrat polysyllabic ponderous ponderously porten portraiture posit posterity postural posturing practitioner precocious precociously preconception predilection preeminent preoccupation prescriptive presentational preservationist pressurization pressurize presuppose presupposition primeval prise prissy procedural profitability proliferation prolong promenade promotable prone proportional proportionally proposition proprietary proprietorial proscribe proscription prostrate protrude protrusion proverbial provincial provocation proximal prurience prurient punitive punitively puritanical pyre qualitative qualm quiver rapture rapturous rapturously ravish rebound rebuke recitation recluse reclusive reconcile reconciliation recourse recumbent recuperate recuperation recuperative redundancy redundantly regulatory reissue relegate remit remittance remonstrance remonstrate remorseful repose reproach reptilian requisition residual residue resound resounding resoundingly resuscitate resuscitation retrospection retrospective revelatory reverb reverberate reverberation revile revulsion rhetoric rhetorical rhetorically rickety rife rift romp romper ruminant ruminate rumination ruminative salivary sandwiched scavenger scholarly scroll secular secularly seedy seismic selectivity self-aggrandisement self-aggrandizement shamble sheaf shimmer shoal side-step singe skew slab slither smattering snippet snobbery solicit soliloquize solipsism solitariness solitary solitude spatial spatially spire splinter spontaneity spurious spuriously squint squirm squirmy stabilise stabilize standing sterility stipulate stipulation stoicism stratosphere stringent stringently stultify stultifyingly subsidize subsidy subsist subsistence substantiate succumb suffuse sulphuric summarily superfluous superfluously surrealism surrealist surreptitious surreptitiously swivel syllabic synthesis tacit tacitly taciturn taciturnity tactic tactical tactically tantalise tantalisingly tantalize tantalizingly taste-maker teem telescopic telescopically tenacious tenaciously tenacity testimonial tetchy thicket timidity topographical topographically topography topple torrential totemic totter tranquilise tranquilize transmitter treacherous treacherously treachery trifle truism turret unadulterated uncanny undemonstrative undemonstratively undiminishing unencumbered unequivocal unequivocally unexceptional unexceptionally unexcused unfeasible unfeasibly unharried unmediated unnerve unnerving unnervingly unobtrusive unobtrusively unobtrusiveness unpromising unravel unsurpassed unsuspected utilisation utilitarian utilization vandal vandalize venomous venomously verbatim verily verisimilitude veritable vermin vestigial vestigially vicinity vindicate vindication virginal virtuosity virtuoso vis-a-vis vocational voracity vortex wallow wane wayward wheeze whir whirlwind wholly wistful wistfully wordage wordsmith wrack zoologist zoology", irregular: { am: "be", an: "a", are: "be", ate: "eat", became: "become", been: "be", began: "begin", begun: "begin", being: "be", best: "good", better: "good", bore: "bear", born: "bear", bought: "buy", bound: "bind", broke: "break", broken: "break", brought: "bring", built: "build", came: "come", caught: "catch", children: "child", chose: "choose", chosen: "choose", data: "data", did: "do", does: "do", done: "do", drawn: "draw", drew: "draw", driven: "drive", drove: "drive", dug: "dig", eaten: "eat", fallen: "fall", farther: "far", fed: "feed", feet: "foot", fell: "fall", felt: "feel", fled: "flee", flew: "fly", flown: "fly", forgot: "forget", forgotten: "forget", fought: "fight", found: "find", further: "far", gave: "give", given: "give", gone: "go", got: "get", gotten: "get", grew: "grow", grown: "grow", had: "have", has: "have", heard: "hear", held: "hold", her: "she", hid: "hide", hidden: "hide", him: "he", his: "he", hung: "hang", i: "i", is: "be", kept: "keep", knew: "know", knives: "knife", known: "know", laid: "lay", lain: "lie", least: "little", leaves: "leaf", led: "lead", left: "leave", lent: "lend", less: "little", lit: "light", lives: "life", lost: "lose", made: "make", me: "i", meant: "mean", media: "media", men: "man", met: "meet", mice: "mouse", more: "much", most: "much", my: "i", our: "we", paid: "pay", people: "person", ran: "run", ridden: "ride", risen: "rise", rode: "ride", rose: "rise", said: "say", sang: "sing", sat: "sit", saw: "see", seen: "see", selves: "self", sent: "send", shaken: "shake", shook: "shake", shot: "shoot", slept: "sleep", sold: "sell", sought: "seek", spent: "spend", spoke: "speak", spoken: "speak", stood: "stand", struck: "strike", stuck: "stick", sung: "sing", swam: "swim", taken: "take", taught: "teach", teeth: "tooth", their: "they", them: "they", thought: "think", threw: "throw", thrown: "throw", told: "tell", took: "take", understood: "understand", us: "we", was: "be", went: "go", were: "be", wives: "wife", woke: "wake", woken: "wake", women: "woman", won: "win", wore: "wear", worn: "wear", worse: "bad", worst: "bad", written: "write", wrote: "write" }, nt: { ain: "be", can: "can", shan: "shall", won: "will" }, skip: ["ll", "nd", "rd", "re", "st", "th", "ve"], version: "196aaabef0" };
 
@@ -50001,7 +50004,136 @@ var VocabCache = class {
   }
 };
 
-// src/ui/shelf/ShelfView.ts
+// src/core/shelf/vt.ts
+var STRONG_CORRECT = 5;
+var obj = (v2) => v2 && typeof v2 === "object" && !Array.isArray(v2) ? v2 : null;
+var num2 = (v2) => typeof v2 === "number" && Number.isFinite(v2) ? v2 : 0;
+function parse(text) {
+  if (!text) return null;
+  try {
+    return obj(JSON.parse(text));
+  } catch (e3) {
+    return null;
+  }
+}
+function parseVtSets(dataText, learnerText) {
+  var _a2, _b, _c;
+  const data = parse(dataText);
+  if (!data || !Array.isArray(data.entries)) return null;
+  const learner = parse(learnerText);
+  const ticked = /* @__PURE__ */ new Set();
+  const notePassages = learner == null ? void 0 : learner.notePassages;
+  if (Array.isArray(notePassages)) {
+    for (const p2 of notePassages) {
+      const checked = (_a2 = obj(p2)) == null ? void 0 : _a2.checked;
+      if (Array.isArray(checked)) {
+        for (const id of checked) if (typeof id === "string") ticked.add(id);
+      }
+    }
+  }
+  const correct = /* @__PURE__ */ new Map();
+  const events = learner == null ? void 0 : learner.events;
+  if (Array.isArray(events)) {
+    for (const e3 of events) {
+      const o2 = obj(e3);
+      const focus = obj(o2 == null ? void 0 : o2.focus);
+      if (!o2 || !focus || o2.track !== "vocab" || o2.result !== "correct" || focus.kind !== "word") continue;
+      if (typeof focus.id === "string") correct.set(focus.id, ((_b = correct.get(focus.id)) != null ? _b : 0) + 1);
+    }
+  }
+  const liked = /* @__PURE__ */ new Set();
+  const strong = /* @__PURE__ */ new Set();
+  for (const raw2 of data.entries) {
+    const e3 = obj(raw2);
+    if (!e3 || typeof e3.word !== "string" || typeof e3.id !== "string" || e3.deletedAt) continue;
+    if (e3.liked !== true && !ticked.has(e3.id)) continue;
+    const word = e3.word.trim().toLowerCase();
+    if (!word) continue;
+    liked.add(word);
+    const srs = obj(e3.srs);
+    const n2 = ((_c = correct.get(e3.id)) != null ? _c : 0) + (srs ? Math.max(0, num2(srs.reps) - num2(srs.lapses)) : 0);
+    if (n2 >= STRONG_CORRECT) strong.add(word);
+  }
+  return { liked, strong };
+}
+function vtCountsOf(words, sets) {
+  const liked = {};
+  const strong = {};
+  const seen = /* @__PURE__ */ new Set();
+  for (const lv of SHELF_LEVELS) {
+    liked[lv] = 0;
+    strong[lv] = 0;
+    for (const w2 of words[lv]) {
+      if (!sets.liked.has(w2)) continue;
+      liked[lv]++;
+      seen.add(w2);
+      if (sets.strong.has(w2)) strong[lv]++;
+    }
+  }
+  return { liked, strong, hearts: seen.size };
+}
+function vtCountsOfBook(list, sets) {
+  const merged = {};
+  for (const lv of SHELF_LEVELS) merged[lv] = /* @__PURE__ */ new Set();
+  for (const w2 of list) {
+    if (!w2) return null;
+    for (const lv of SHELF_LEVELS) for (const x2 of w2[lv]) merged[lv].add(x2);
+  }
+  const words = {};
+  for (const lv of SHELF_LEVELS) words[lv] = [...merged[lv]];
+  return vtCountsOf(words, sets);
+}
+
+// src/services/vocab/VtSource.ts
+var VtSource = class {
+  constructor(files, dir) {
+    this.files = files;
+    this.dir = dir;
+    this.key = "";
+    this.sets = null;
+    // One read per file state: the shelf can be drawn twice at once (reading view and Live Preview of Bookshelf.md),
+    // and a second caller must wait for the first read instead of taking the not-yet-filled result.
+    this.pending = null;
+  }
+  async get() {
+    var _a2;
+    const dataPath = `${this.dir}/data.json`;
+    const learnerPath = `${this.dir}/store/learner.json`;
+    let key;
+    let dm;
+    let lm;
+    try {
+      [dm, lm] = await Promise.all([this.files.stat(dataPath), this.files.stat(learnerPath)]);
+      key = `${dm}|${lm}`;
+    } catch (e3) {
+      return null;
+    }
+    if (key === this.key) return this.sets;
+    if (((_a2 = this.pending) == null ? void 0 : _a2.key) === key) return this.pending.done;
+    const done = (async () => {
+      if (dm === null) return null;
+      const data = await this.files.read(dataPath);
+      const learner = lm === null ? null : await this.files.read(learnerPath).catch(() => null);
+      return parseVtSets(data, learner);
+    })().then(
+      (sets) => {
+        if (sets !== null || dm === null) {
+          this.key = key;
+          this.sets = sets;
+        }
+        return sets;
+      },
+      () => null
+    ).finally(() => {
+      var _a3;
+      if (((_a3 = this.pending) == null ? void 0 : _a3.key) === key) this.pending = null;
+    });
+    this.pending = { key, done };
+    return done;
+  }
+};
+
+// src/ui/shelf/ShelfPanel.ts
 var import_obsidian4 = require("obsidian");
 
 // src/core/progress/logic.ts
@@ -50238,6 +50370,15 @@ var prefixOf = (folder) => {
 function underFolder(path2, folder) {
   return path2.startsWith(prefixOf(folder));
 }
+var SHELF_FILE_NAME = "Bookshelf.md";
+var SHELF_BLOCK_LANG = "reading-feed-shelf";
+function shelfFilePath(folder) {
+  return `${prefixOf(folder)}${SHELF_FILE_NAME}`;
+}
+function isShelfFile(path2, folder) {
+  return path2 === shelfFilePath(folder);
+}
+var SHELF_FILE_TEMPLATE = "```" + SHELF_BLOCK_LANG + "\n```\n";
 function locate(path2, folder) {
   const prefix = prefixOf(folder);
   if (!path2.startsWith(prefix)) return null;
@@ -50249,17 +50390,17 @@ function locate(path2, folder) {
   if (parts.length < 3) return null;
   return { section, book: parts[1], kind };
 }
-var num2 = (v2) => {
+var num3 = (v2) => {
   const n2 = typeof v2 === "number" ? v2 : typeof v2 === "string" && v2.trim() !== "" ? Number(v2) : NaN;
   return Number.isFinite(n2) ? n2 : null;
 };
 var str2 = (v2) => typeof v2 === "string" && v2.trim() !== "" ? v2.trim() : null;
 function unitFromFm(fm) {
   if (!fm) return null;
-  const index = num2(fm["rf-unit"]);
+  const index = num3(fm["rf-unit"]);
   const title = str2(fm["rf-unit-title"]);
   const color = str2(fm["rf-unit-color"]);
-  const inUnit = num2(fm["rf-chapter-in-unit"]);
+  const inUnit = num3(fm["rf-chapter-in-unit"]);
   if (index === null || title === null || color === null || inUnit === null) return null;
   return { index, title, color, inUnit };
 }
@@ -50268,7 +50409,7 @@ function coverFromFm(fm) {
   return c2 && /^https?:\/\//i.test(c2) ? c2 : null;
 }
 function episodeFromFm(fm) {
-  return num2(fm == null ? void 0 : fm["episode"]);
+  return num3(fm == null ? void 0 : fm["episode"]);
 }
 function vocabRows(counts2) {
   const max = Math.max(1, ...SHELF_LEVELS.map((l2) => counts2[l2]));
@@ -50285,6 +50426,7 @@ async function collectInputs(app, folder, progress, cache, paras) {
   const pending = [];
   const seen = /* @__PURE__ */ new Set();
   for (const f2 of app.vault.getMarkdownFiles()) {
+    if (isShelfFile(f2.path, folder)) continue;
     const loc = locate(f2.path, folder);
     if (!loc) continue;
     const fm = (_a2 = app.metadataCache.getFileCache(f2)) == null ? void 0 : _a2.frontmatter;
@@ -50316,15 +50458,17 @@ async function collectInputs(app, folder, progress, cache, paras) {
   return { inputs, pending };
 }
 
-// src/ui/shelf/ShelfView.ts
-var SHELF_VIEW_TYPE = "reading-feed-shelf";
+// src/ui/shelf/ShelfPanel.ts
 var P = "rf-shelf-";
 var tick = () => new Promise((r2) => setTimeout(r2, 0));
 var sleep = (ms) => new Promise((r2) => setTimeout(r2, ms));
-var ShelfView = class extends import_obsidian4.ItemView {
-  constructor(leaf, deps) {
-    super(leaf);
+var ShelfPanel = class extends import_obsidian4.MarkdownRenderChild {
+  /** `embedded` = drawn inside a note (flows with the page) instead of filling a tab. */
+  constructor(app, containerEl, deps, embedded = false) {
+    super(containerEl);
+    this.app = app;
     this.deps = deps;
+    this.embedded = embedded;
     this.sections = [];
     this.paras = /* @__PURE__ */ new Map();
     this.seq = 0;
@@ -50334,15 +50478,9 @@ var ShelfView = class extends import_obsidian4.ItemView {
     /** Key of the open vocab popover: book id, or `c|<path>` for a chapter. */
     this.pop = null;
     this.loaded = false;
-  }
-  getViewType() {
-    return SHELF_VIEW_TYPE;
-  }
-  getDisplayText() {
-    return "\u66F8\u67B6";
-  }
-  getIcon() {
-    return "library";
+    /** VT numerators per book id / note path; empty when VT data is unavailable. */
+    this.bookVt = /* @__PURE__ */ new Map();
+    this.noteVt = /* @__PURE__ */ new Map();
   }
   get st() {
     const s2 = this.deps.getSettings();
@@ -50352,10 +50490,11 @@ var ShelfView = class extends import_obsidian4.ItemView {
   save() {
     void this.deps.saveSettings();
   }
-  async onOpen() {
-    const root = this.contentEl;
+  onload() {
+    const root = this.containerEl;
     root.empty();
     root.addClass(`${P}root`);
+    if (this.embedded) root.addClass(`${P}embed`);
     this.scroller = root.createDiv(`${P}scroll`);
     this.corner = root.createEl("button", { cls: `${P}corner` });
     this.corner.addEventListener("click", () => {
@@ -50371,7 +50510,10 @@ var ShelfView = class extends import_obsidian4.ItemView {
       }
     });
     const later = (0, import_obsidian4.debounce)(() => void this.refresh(), 500, true);
-    const relevant = (path2) => underFolder(path2, this.deps.getSettings().folder);
+    const relevant = (path2) => {
+      const folder = this.deps.getSettings().folder;
+      return underFolder(path2, folder) && !isShelfFile(path2, folder);
+    };
     const { vault, metadataCache, workspace } = this.app;
     this.registerEvent(vault.on("modify", (f2) => relevant(f2.path) && later()));
     this.registerEvent(vault.on("create", (f2) => relevant(f2.path) && later()));
@@ -50387,10 +50529,10 @@ var ShelfView = class extends import_obsidian4.ItemView {
     }));
     this.registerEvent(metadataCache.on("changed", (f2) => relevant(f2.path) && later()));
     this.registerEvent(workspace.on("active-leaf-change", (leaf) => {
-      if (leaf === this.leaf) void this.refresh();
+      if (leaf == null ? void 0 : leaf.view.containerEl.contains(this.containerEl)) void this.refresh();
     }));
     this.render();
-    await this.refresh();
+    void this.refresh();
   }
   // ── data ────────────────────────────────────────────────────────────────────
   async collectAndBuild() {
@@ -50400,6 +50542,18 @@ var ShelfView = class extends import_obsidian4.ItemView {
     this.sections = buildShelf(inputs, this.st.sort);
     for (const sec of this.sections) {
       for (const b2 of sec.books) b2.vocab = unionCounts(b2.articles.map((a2) => a2.words));
+    }
+    this.bookVt.clear();
+    this.noteVt.clear();
+    const sets = await this.deps.vt.get();
+    if (sets) {
+      for (const sec of this.sections) {
+        for (const b2 of sec.books) {
+          const bv = vtCountsOfBook(b2.articles.map((a2) => a2.words), sets);
+          if (bv) this.bookVt.set(b2.id, bv);
+          for (const a2 of b2.articles) if (a2.words) this.noteVt.set(a2.path, vtCountsOf(a2.words, sets));
+        }
+      }
     }
     return pending;
   }
@@ -50483,6 +50637,7 @@ var ShelfView = class extends import_obsidian4.ItemView {
     }
   }
   renderBook(grid, b2) {
+    var _a2;
     const open = this.openBooks.has(b2.id);
     const cell = grid.createDiv({ cls: `${P}cell${open ? " wide" : ""}` });
     const card = cell.createDiv({ cls: `${P}card${b2.cover ? " has-img" : ""}` });
@@ -50517,7 +50672,7 @@ var ShelfView = class extends import_obsidian4.ItemView {
     } else {
       right.createSpan({ cls: `${P}lnk dis`, text: "\u5C1A\u672A\u958B\u59CB" });
     }
-    if (this.pop === b2.id) this.renderPop(card, "\u55AE\u5B57\uFF08B1\u2013C2\uFF09", "\u9019\u672C", b2.vocab, false);
+    if (this.pop === b2.id) this.renderPop(card, "\u55AE\u5B57\uFF08B1\u2013C2\uFF09", "\u9019\u672C", b2.vocab, (_a2 = this.bookVt.get(b2.id)) != null ? _a2 : null, false);
     if (open) this.renderBookBody(cell, b2);
   }
   renderBookBody(cell, b2) {
@@ -50576,6 +50731,7 @@ var ShelfView = class extends import_obsidian4.ItemView {
     });
   }
   renderChapter(parent, a2, showBook) {
+    var _a2, _b;
     const key = `c|${a2.path}`;
     const read = a2.started && a2.last > 0;
     const cc = parent.createDiv({ cls: `${P}cc${read ? "" : " new"}` });
@@ -50590,7 +50746,11 @@ var ShelfView = class extends import_obsidian4.ItemView {
     const pct = r1.createSpan(`${P}cc-pct`);
     if (a2.started) pct.setText(percentLabel(a2.pct));
     if (a2.done) pct.createSpan({ cls: `${P}cc-ok`, text: " \u2713" });
-    main.createDiv({ cls: `${P}cc-r2`, text: this.stampText(a2.last, a2.seconds, read) });
+    const r2 = main.createDiv({ cls: `${P}cc-r2`, text: this.stampText(a2.last, a2.seconds, read) });
+    const hearts = (_a2 = this.noteVt.get(a2.path)) == null ? void 0 : _a2.hearts;
+    if (a2.started && hearts !== void 0) {
+      r2.createSpan({ cls: `${P}cc-h`, text: `\u2665${hearts}`, attr: { title: "\u9019\u7AE0\u51FA\u73FE\u7684\u611B\u5FC3\u6216\u52FE\u7684\u5B57\uFF08B1\u2013C2\uFF09" } });
+    }
     if (showBook) main.createDiv({ cls: `${P}cc-r2`, text: `${a2.section} \u203A ${a2.book}` });
     const r3 = cc.createDiv(`${P}cc-r3`);
     const vb = r3.createEl("button", { cls: `${P}ib sm ${P}popbtn`, attr: { "aria-label": "\u9019\u7AE0\u7684\u55AE\u5B57\u7D1A\u5225" } });
@@ -50604,9 +50764,10 @@ var ShelfView = class extends import_obsidian4.ItemView {
     } else {
       r3.createSpan();
     }
-    if (this.pop === key) this.renderPop(cc, "\u9019\u7AE0\u55AE\u5B57\uFF08B1\u2013C2\uFF09", "\u9019\u7AE0", a2.words ? countsOf(a2.words) : null, true);
+    if (this.pop === key) this.renderPop(cc, "\u9019\u7AE0\u55AE\u5B57\uFF08B1\u2013C2\uFF09", "\u9019\u7AE0", a2.words ? countsOf(a2.words) : null, (_b = this.noteVt.get(a2.path)) != null ? _b : null, true);
   }
-  renderPop(parent, title, who, counts2, chapter) {
+  renderPop(parent, title, who, counts2, vt, chapter) {
+    var _a2, _b;
     const pop = parent.createDiv({ cls: `${P}pop${chapter ? " cpop" : ""}`, attr: { role: "dialog" } });
     pop.createDiv({ cls: `${P}pop-h`, text: title });
     if (!counts2) {
@@ -50614,14 +50775,23 @@ var ShelfView = class extends import_obsidian4.ItemView {
     } else {
       const grid = pop.createDiv(`${P}vocab`);
       for (const r2 of vocabRows(counts2)) {
-        const vc = grid.createDiv({ cls: `${P}vc`, attr: { title: `${r2.level}\uFF1A\u5171 ${r2.n} \u5B57` } });
+        const liked = (_a2 = vt == null ? void 0 : vt.liked[r2.level]) != null ? _a2 : 0;
+        const strong = (_b = vt == null ? void 0 : vt.strong[r2.level]) != null ? _b : 0;
+        const title2 = vt ? `${r2.level}\uFF1A\u611B\u5FC3\u6216\u52FE ${liked}\u3001\u7B54\u5C0D 5 \u6B21\u4EE5\u4E0A ${strong}\u3001\u5171 ${r2.n} \u5B57` : `${r2.level}\uFF1A\u5171 ${r2.n} \u5B57`;
+        const vc = grid.createDiv({ cls: `${P}vc`, attr: { title: title2 } });
         vc.createSpan({ cls: `${P}lv`, text: r2.level });
-        vc.createSpan({ cls: `${P}vn`, text: String(r2.n) });
+        vc.createSpan({ cls: `${P}vn`, text: vt ? `${liked}/${r2.n}` : String(r2.n) });
         const bar = vc.createDiv(`${P}vbar`);
-        bar.createEl("i").style.width = `${r2.pct}%`;
+        if (vt) {
+          const t2 = Math.max(1, r2.n);
+          bar.createEl("i", { cls: "l" }).style.width = `${liked / t2 * 100}%`;
+          bar.createEl("i", { cls: "s" }).style.width = `${strong / t2 * 100}%`;
+        } else {
+          bar.createEl("i").style.width = `${r2.pct}%`;
+        }
       }
     }
-    pop.createDiv({ cls: `${P}pop-n`, text: `${who}\u4E0D\u91CD\u8907\u5B57\u6578\uFF08\u96E3\u5EA6\u5206\u5E03\uFF09` });
+    pop.createDiv({ cls: `${P}pop-n`, text: vt ? `\u611B\u5FC3\u6216\u52FE / ${who}\u4E0D\u91CD\u8907\u5B57\u6578` : `${who}\u4E0D\u91CD\u8907\u5B57\u6578\uFF08\u96E3\u5EA6\u5206\u5E03\uFF09` });
     pop.createDiv({ cls: `${P}pop-n ${P}credit`, text: WORDLIST_CREDIT });
   }
   togglePop(key) {
@@ -50676,6 +50846,28 @@ var ShelfView = class extends import_obsidian4.ItemView {
   }
 };
 
+// src/ui/shelf/ShelfView.ts
+var import_obsidian5 = require("obsidian");
+var SHELF_VIEW_TYPE = "reading-feed-shelf";
+var ShelfView = class extends import_obsidian5.ItemView {
+  constructor(leaf, deps) {
+    super(leaf);
+    this.deps = deps;
+  }
+  getViewType() {
+    return SHELF_VIEW_TYPE;
+  }
+  getDisplayText() {
+    return "\u66F8\u67B6";
+  }
+  getIcon() {
+    return "library";
+  }
+  async onOpen() {
+    this.addChild(new ShelfPanel(this.app, this.contentEl, this.deps));
+  }
+};
+
 // src/ui/shelf/installShelf.ts
 function installShelf(plugin, getSettings, saveSettings) {
   const adapter = plugin.app.vault.adapter;
@@ -50686,15 +50878,49 @@ function installShelf(plugin, getSettings, saveSettings) {
   });
   const ready = cache.load().catch(() => void 0);
   plugin.register(() => void cache.flush());
-  plugin.registerView(SHELF_VIEW_TYPE, (leaf) => new ShelfView(leaf, { getSettings, saveSettings, cache, ready }));
-  const open = async () => {
-    var _a2;
-    const { workspace } = plugin.app;
-    let leaf = (_a2 = workspace.getLeavesOfType(SHELF_VIEW_TYPE)[0]) != null ? _a2 : null;
-    if (!leaf) {
-      leaf = workspace.getLeaf("tab");
-      await leaf.setViewState({ type: SHELF_VIEW_TYPE, active: true });
+  const vt = new VtSource(
+    {
+      stat: async (p2) => {
+        var _a2, _b;
+        return (_b = (_a2 = await adapter.stat(p2)) == null ? void 0 : _a2.mtime) != null ? _b : null;
+      },
+      read: (p2) => adapter.read(p2)
+    },
+    `${plugin.app.vault.configDir}/plugins/vocab-tracker`
+  );
+  const deps = { getSettings, saveSettings, cache, ready, vt };
+  plugin.registerView(SHELF_VIEW_TYPE, (leaf) => new ShelfView(leaf, deps));
+  plugin.registerMarkdownCodeBlockProcessor(SHELF_BLOCK_LANG, (_src, el, ctx) => {
+    ctx.addChild(new ShelfPanel(plugin.app, el, deps, true));
+  });
+  const ensureFile = async () => {
+    const { vault } = plugin.app;
+    const target = (0, import_obsidian6.normalizePath)(shelfFilePath(getSettings().folder));
+    const existing = vault.getFileByPath(target);
+    if (existing) return existing;
+    const dir = target.slice(0, Math.max(0, target.lastIndexOf("/")));
+    let acc = "";
+    for (const seg of dir.split("/").filter(Boolean)) {
+      acc = acc ? `${acc}/${seg}` : seg;
+      if (!vault.getAbstractFileByPath(acc)) await vault.createFolder(acc);
     }
+    return vault.create(target, SHELF_FILE_TEMPLATE);
+  };
+  const open = async () => {
+    const { workspace } = plugin.app;
+    const file = await ensureFile();
+    const opened = workspace.getLeavesOfType("markdown").find((l2) => {
+      var _a2;
+      return ((_a2 = l2.view.file) == null ? void 0 : _a2.path) === file.path;
+    });
+    if (opened) {
+      await workspace.revealLeaf(opened);
+      return;
+    }
+    const leaf = workspace.getLeaf("tab");
+    await leaf.openFile(file);
+    const st = leaf.getViewState();
+    await leaf.setViewState({ ...st, state: { ...st.state, mode: "preview" }, active: true });
     await workspace.revealLeaf(leaf);
   };
   plugin.addRibbonIcon("library", "\u958B\u555F\u66F8\u67B6", () => void open());
@@ -50702,7 +50928,7 @@ function installShelf(plugin, getSettings, saveSettings) {
 }
 
 // src/ui/story/installStory.ts
-var import_obsidian5 = require("obsidian");
+var import_obsidian7 = require("obsidian");
 
 // src/core/story/images.ts
 var isObj = (v2) => typeof v2 === "object" && v2 !== null && !Array.isArray(v2);
@@ -53190,10 +53416,10 @@ function installStory(plugin, http) {
     const episode = episodeOf(fm);
     if (episode === null) return;
     const file = app.vault.getAbstractFileByPath(ctx.sourcePath);
-    if (!(file instanceof import_obsidian5.TFile)) return;
+    if (!(file instanceof import_obsidian7.TFile)) return;
     const sec = ctx.getSectionInfo(el);
     if (!sec) return;
-    const life = new import_obsidian5.MarkdownRenderChild(el);
+    const life = new import_obsidian7.MarkdownRenderChild(el);
     const owned = [];
     let gone = false;
     life.onunload = () => {
@@ -53245,8 +53471,8 @@ function installStory(plugin, http) {
 }
 
 // src/ui/settings/SettingsTab.ts
-var import_obsidian6 = require("obsidian");
-var ReadingFeedSettingTab = class extends import_obsidian6.PluginSettingTab {
+var import_obsidian8 = require("obsidian");
+var ReadingFeedSettingTab = class extends import_obsidian8.PluginSettingTab {
   constructor(app, host) {
     super(app, host);
     this.host = host;
@@ -53255,13 +53481,13 @@ var ReadingFeedSettingTab = class extends import_obsidian6.PluginSettingTab {
     const { containerEl } = this;
     const s2 = this.host.settings;
     containerEl.empty();
-    new import_obsidian6.Setting(containerEl).setName("\u5B58\u653E\u8CC7\u6599\u593E").setDesc("\u8F09\u5165\u7684\u6587\u7AE0\u6703\u653E\u5728\u9019\u500B\u8CC7\u6599\u593E\u5E95\u4E0B\u7684 TED \u5B50\u8CC7\u6599\u593E\u3002").addText(
+    new import_obsidian8.Setting(containerEl).setName("\u5B58\u653E\u8CC7\u6599\u593E").setDesc("\u8F09\u5165\u7684\u6587\u7AE0\u6703\u653E\u5728\u9019\u500B\u8CC7\u6599\u593E\u5E95\u4E0B\u7684 TED \u5B50\u8CC7\u6599\u593E\u3002").addText(
       (t2) => t2.setValue(s2.folder).onChange(async (v2) => {
         s2.folder = v2.trim();
         await this.host.saveSettings();
       })
     );
-    const lib = new import_obsidian6.Setting(containerEl).setName("\u66F8\u5EAB\u7DB2\u5740\uFF08\u6211\u7684\u66F8\uFF09").setDesc(
+    const lib = new import_obsidian8.Setting(containerEl).setName("\u66F8\u5EAB\u7DB2\u5740\uFF08\u6211\u7684\u66F8\uFF09").setDesc(
       `\u4F60\u81EA\u5DF1\u7684\u79C1\u4EBA\u66F8\u5EAB\u7DB2\u5740\uFF08\u7D50\u5C3E\u662F /\uFF0C\u6216 \u2026/library.json\uFF09\u3002\u63D2\u4EF6\u53EA\u9023\u4F60\u586B\u7684\u9019\u500B\u7DB2\u5740\uFF0C\u672C\u8EAB\u4E0D\u63D0\u4F9B\u4EFB\u4F55\u66F8\u5EAB\uFF1B\u66F8\u6703\u4E0B\u8F09\u5230\u300C\u5B58\u653E\u8CC7\u6599\u593E/${BOOKS_SUBFOLDER}/\u66F8\u540D/\u300D\uFF0C\u6545\u4E8B\u4E0B\u8F09\u5230\u300C\u5B58\u653E\u8CC7\u6599\u593E/Stories/\u66F8\u540D/\u300D\u3002\u7DB2\u5740\u542B\u79C1\u5BC6\u91D1\u9470\uFF0C\u4E0D\u8981\u5206\u4EAB\u3002`
     );
     lib.addText((t2) => {
@@ -53274,34 +53500,34 @@ var ReadingFeedSettingTab = class extends import_obsidian6.PluginSettingTab {
         await this.host.saveSettings();
       });
     });
-    new import_obsidian6.Setting(containerEl).setName("\u9810\u8A2D\u901F\u5EA6").addDropdown((d2) => {
+    new import_obsidian8.Setting(containerEl).setName("\u9810\u8A2D\u901F\u5EA6").addDropdown((d2) => {
       for (const v2 of [0.75, 1, 1.25, 1.5]) d2.addOption(String(v2), `${v2}x`);
       d2.setValue(String(s2.defaultSpeed)).onChange(async (v2) => {
         s2.defaultSpeed = Number(v2);
         await this.host.saveSettings();
       });
     });
-    new import_obsidian6.Setting(containerEl).setName("\u25B6 \u9810\u8A2D\u884C\u70BA").addDropdown((d2) => {
+    new import_obsidian8.Setting(containerEl).setName("\u25B6 \u9810\u8A2D\u884C\u70BA").addDropdown((d2) => {
       d2.addOption("toEnd", "\u64AD\u5230\u7D50\u675F").addOption("paragraph", "\u53EA\u64AD\u9019\u6BB5");
       d2.setValue(s2.playMode).onChange(async (v2) => {
         s2.playMode = v2;
         await this.host.saveSettings();
       });
     });
-    new import_obsidian6.Setting(containerEl).setName("\u64AD\u5B8C\u4E00\u7BC7\u5F8C").setDesc("\u9396\u5B9A\u756B\u9762\u6642\u4E5F\u7167\u9019\u500B\u8A2D\u5B9A\u63A5\u8457\u64AD\u3002").addDropdown((d2) => {
+    new import_obsidian8.Setting(containerEl).setName("\u64AD\u5B8C\u4E00\u7BC7\u5F8C").setDesc("\u9396\u5B9A\u756B\u9762\u6642\u4E5F\u7167\u9019\u500B\u8A2D\u5B9A\u63A5\u8457\u64AD\u3002").addDropdown((d2) => {
       d2.addOption("next", "\u64AD\u4E0B\u4E00\u7BC7").addOption("loopAll", "\u64AD\u4E0B\u4E00\u7BC7\uFF0C\u6700\u5F8C\u4E00\u7BC7\u64AD\u5B8C\u56DE\u5230\u7B2C\u4E00\u7BC7").addOption("repeatOne", "\u91CD\u64AD\u9019\u7BC7").addOption("stop", "\u505C\u6B62");
       d2.setValue(s2.afterEnd).onChange(async (v2) => {
         s2.afterEnd = v2;
         await this.host.saveSettings();
       });
     });
-    new import_obsidian6.Setting(containerEl).setName("\u8DDF\u96A8\u6372\u52D5").addToggle(
+    new import_obsidian8.Setting(containerEl).setName("\u8DDF\u96A8\u6372\u52D5").addToggle(
       (t2) => t2.setValue(s2.followScroll).onChange(async (v2) => {
         s2.followScroll = v2;
         await this.host.saveSettings();
       })
     );
-    new import_obsidian6.Setting(containerEl).setName("\u958B\u555F rf \u7B46\u8A18\u6642\u81EA\u52D5\u5207\u5230\u95B1\u8B80\u6A21\u5F0F").addToggle(
+    new import_obsidian8.Setting(containerEl).setName("\u958B\u555F rf \u7B46\u8A18\u6642\u81EA\u52D5\u5207\u5230\u95B1\u8B80\u6A21\u5F0F").addToggle(
       (t2) => t2.setValue(s2.autoReadingMode).onChange(async (v2) => {
         s2.autoReadingMode = v2;
         await this.host.saveSettings();
@@ -53311,7 +53537,7 @@ var ReadingFeedSettingTab = class extends import_obsidian6.PluginSettingTab {
 };
 
 // src/ui/reading/installReading.ts
-var import_obsidian9 = require("obsidian");
+var import_obsidian11 = require("obsidian");
 
 // src/core/audio.ts
 function isHlsUrl(url) {
@@ -54718,8 +54944,8 @@ function unsafeGetArrayBuffer(view$1) {
   if (isArrayBufferLike(view$1)) return view$1;
   else return view$1.buffer;
 }
-function isArrayBufferView(obj) {
-  return obj && isArrayBufferLike(obj.buffer) && obj.byteLength !== void 0 && obj.byteOffset !== void 0;
+function isArrayBufferView(obj2) {
+  return obj2 && isArrayBufferLike(obj2.buffer) && obj2.byteLength !== void 0 && obj2.byteOffset !== void 0;
 }
 function utf8ArrayToStr(array, exitOnNull = false) {
   const byteLength = exitOnNull ? array.indexOf(0) : array.length;
@@ -55297,8 +55523,8 @@ function skipBERInteger(bytes, i2) {
 function toHex(x2) {
   return ("0" + x2.toString(16).toUpperCase()).slice(-2);
 }
-function addLeadingZero(num3) {
-  return (num3 < 10 ? "0" : "") + num3;
+function addLeadingZero(num4) {
+  return (num4 < 10 ? "0" : "") + num4;
 }
 function patchEncyptionData(initSegment, decryptdata) {
   if (!initSegment || !decryptdata) {
@@ -56235,13 +56461,13 @@ function videoCodecPreferenceValue(videoCodec) {
 }
 function codecsSetSelectionPreferenceValue(codecSet) {
   const limitedHevcSupport = userAgentHevcSupportIsInaccurate();
-  return codecSet.split(",").reduce((num3, fourCC) => {
+  return codecSet.split(",").reduce((num4, fourCC) => {
     const lowerPriority = limitedHevcSupport && isHEVC(fourCC);
     const preferenceValue = lowerPriority ? 9 : sampleEntryCodesISO.video[fourCC];
     if (preferenceValue) {
-      return (preferenceValue * 2 + num3) / (num3 ? 3 : 2);
+      return (preferenceValue * 2 + num4) / (num4 ? 3 : 2);
     }
-    return (sampleEntryCodesISO.audio[fourCC] + num3) / (num3 ? 2 : 1);
+    return (sampleEntryCodesISO.audio[fourCC] + num4) / (num4 ? 2 : 1);
   }, 0);
 }
 var CODEC_COMPATIBLE_NAMES = {};
@@ -74773,17 +74999,17 @@ function mergeConfig(defaultConfig, userConfig, logger2) {
   });
   return _objectSpread2(_objectSpread2({}, defaultsCopy), userConfig);
 }
-function deepCpy(obj) {
-  if (obj && typeof obj === "object") {
-    if (Array.isArray(obj)) {
-      return obj.map(deepCpy);
+function deepCpy(obj2) {
+  if (obj2 && typeof obj2 === "object") {
+    if (Array.isArray(obj2)) {
+      return obj2.map(deepCpy);
     }
-    return Object.keys(obj).reduce((result, key) => {
-      result[key] = deepCpy(obj[key]);
+    return Object.keys(obj2).reduce((result, key) => {
+      result[key] = deepCpy(obj2[key]);
       return result;
     }, {});
   }
-  return obj;
+  return obj2;
 }
 function enableStreamingMode(config, logger2) {
   const currentLoader = config.loader;
@@ -77308,7 +77534,7 @@ var attachHls = (audio, url, http) => {
 };
 
 // src/ui/reading/bar.ts
-var import_obsidian7 = require("obsidian");
+var import_obsidian9 = require("obsidian");
 
 // src/ui/reading/logic.ts
 function pubKey(v2) {
@@ -77382,13 +77608,13 @@ var R2 = 20;
 var DRAG_SLOP = 5;
 var cardOpen = false;
 function createBar(player, path2, a2) {
-  const el = createDiv({ cls: ["rf-dock", import_obsidian7.Platform.isMobile ? "rf-dock-mobile" : "rf-dock-desktop"] });
+  const el = createDiv({ cls: ["rf-dock", import_obsidian9.Platform.isMobile ? "rf-dock-mobile" : "rf-dock-desktop"] });
   const bubble = el.createEl("button", { cls: "rf-dock-bubble", attr: { "aria-label": "\u64AD\u653E\u5668" } });
-  (0, import_obsidian7.setIcon)(bubble, "headphones");
+  (0, import_obsidian9.setIcon)(bubble, "headphones");
   const card = el.createDiv("rf-dock-card");
   const btn = (parent, cls, icon, label, fn) => {
     const b2 = parent.createEl("button", { cls: ["rf-dock-btn", cls], attr: { "aria-label": label } });
-    (0, import_obsidian7.setIcon)(b2, icon);
+    (0, import_obsidian9.setIcon)(b2, icon);
     b2.addEventListener("click", (e3) => {
       e3.preventDefault();
       e3.stopPropagation();
@@ -77415,7 +77641,7 @@ function createBar(player, path2, a2) {
   const jump = extra.createEl("button", { cls: "rf-dock-text rf-dock-jump", text: "\u8DF3\u5230\u8A72\u7BC7 \u203A" });
   jump.addEventListener("click", () => a2.jump());
   more.addEventListener("click", (e3) => {
-    const m2 = new import_obsidian7.Menu();
+    const m2 = new import_obsidian9.Menu();
     m2.addItem((i2) => i2.setTitle("\u64AD\u653E\u6B77\u53F2\u2026").setIcon("history").onClick(() => a2.history()));
     m2.addSeparator();
     for (const s2 of SPEEDS) {
@@ -77441,7 +77667,7 @@ function createBar(player, path2, a2) {
       el.style.left = "";
       el.style.top = "";
     }
-    const side = cardSide(p2 != null ? p2 : import_obsidian7.Platform.isMobile ? { x: 1, y: 1 } : { x: 1, y: 0 });
+    const side = cardSide(p2 != null ? p2 : import_obsidian9.Platform.isMobile ? { x: 1, y: 1 } : { x: 1, y: 0 });
     el.toggleClass("rf-dock-card-left", side.left);
     el.toggleClass("rf-dock-card-up", side.up);
   };
@@ -77500,7 +77726,7 @@ function createBar(player, path2, a2) {
     const target = player.notePath !== null;
     const icon = player.playing ? "pause" : "play";
     if (icon !== lastIcon) {
-      (0, import_obsidian7.setIcon)(play, icon);
+      (0, import_obsidian9.setIcon)(play, icon);
       lastIcon = icon;
     }
     bubble.toggleClass("is-playing", player.playing);
@@ -77872,8 +78098,8 @@ var HistoryRecorder = class {
 };
 
 // src/ui/reading/historyModal.ts
-var import_obsidian8 = require("obsidian");
-var HistoryModal = class extends import_obsidian8.Modal {
+var import_obsidian10 = require("obsidian");
+var HistoryModal = class extends import_obsidian10.Modal {
   constructor(app, deps) {
     super(app);
     this.deps = deps;
@@ -77893,7 +78119,7 @@ var HistoryModal = class extends import_obsidian8.Modal {
       const box2 = root.createDiv({ cls: ["rf-history-folder", open ? "is-open" : ""] });
       const head = box2.createEl("button", { cls: "rf-history-folder-head" });
       const chev = head.createSpan("rf-history-chev");
-      (0, import_obsidian8.setIcon)(chev, "chevron-right");
+      (0, import_obsidian10.setIcon)(chev, "chevron-right");
       head.createSpan({ cls: "rf-history-folder-name", text: f2.label });
       head.createSpan({ cls: ["rf-history-when", isThisWeek(f2.last, now2) ? "is-week" : ""], text: whenLabel(f2.last, now2) });
       head.addEventListener("click", () => box2.toggleClass("is-open", !box2.hasClass("is-open")));
@@ -77941,7 +78167,7 @@ function createPlayer(plugin, http, getSettings) {
 function nowPlaying(app, player) {
   var _a2;
   const f2 = player.notePath === null ? null : app.vault.getAbstractFileByPath(player.notePath);
-  if (!(f2 instanceof import_obsidian9.TFile)) return null;
+  if (!(f2 instanceof import_obsidian11.TFile)) return null;
   const k = readRfKey((_a2 = app.metadataCache.getFileCache(f2)) == null ? void 0 : _a2.frontmatter);
   return k ? { key: loadedKey(k.source, k.id), playing: player.playing } : null;
 }
@@ -77965,7 +78191,7 @@ function installReading(plugin, player, getSettings, saveSettings, fetchImages) 
     if (path2 === null) return [];
     return app.workspace.getLeavesOfType("markdown").map((l2) => l2.view).filter((v2) => {
       var _a2;
-      return v2 instanceof import_obsidian9.MarkdownView && ((_a2 = v2.file) == null ? void 0 : _a2.path) === path2;
+      return v2 instanceof import_obsidian11.MarkdownView && ((_a2 = v2.file) == null ? void 0 : _a2.path) === path2;
     });
   }
   function unfoldSectionOf(view2, line) {
@@ -78035,7 +78261,7 @@ function installReading(plugin, player, getSettings, saveSettings, fetchImages) 
     var _a2, _b;
     const out2 = [];
     for (const c2 of (_b = (_a2 = file.parent) == null ? void 0 : _a2.children) != null ? _b : []) {
-      if (!(c2 instanceof import_obsidian9.TFile) || c2.extension !== "md") continue;
+      if (!(c2 instanceof import_obsidian11.TFile) || c2.extension !== "md") continue;
       const fm = rfFm(c2);
       if (fm && hasAudio(fm)) out2.push({ path: c2.path, name: c2.name, published: fm["published"] });
     }
@@ -78046,7 +78272,7 @@ function installReading(plugin, player, getSettings, saveSettings, fetchImages) 
     if (!file) return;
     const n2 = neighborNote(siblings(file), file.path, dir);
     const target = n2 && app.vault.getAbstractFileByPath(n2.path);
-    if (!(target instanceof import_obsidian9.TFile)) return;
+    if (!(target instanceof import_obsidian11.TFile)) return;
     startNote(target);
     void view2.leaf.openFile(target);
   }
@@ -78126,7 +78352,7 @@ function installReading(plugin, player, getSettings, saveSettings, fetchImages) 
   }
   function fileAt(path2) {
     const f2 = path2 === null ? null : app.vault.getAbstractFileByPath(path2);
-    return f2 instanceof import_obsidian9.TFile ? f2 : null;
+    return f2 instanceof import_obsidian11.TFile ? f2 : null;
   }
   function targetFile(view2) {
     var _a2;
@@ -78204,9 +78430,9 @@ function installReading(plugin, player, getSettings, saveSettings, fetchImages) 
           elsewhere: player.notePath !== null && player.notePath !== ((_d = view2.file) == null ? void 0 : _d.path)
         };
       },
-      getPos: () => getSettings().dockPos[import_obsidian9.Platform.isMobile ? "mobile" : "desktop"],
+      getPos: () => getSettings().dockPos[import_obsidian11.Platform.isMobile ? "mobile" : "desktop"],
       setPos: (p2) => {
-        getSettings().dockPos[import_obsidian9.Platform.isMobile ? "mobile" : "desktop"] = p2;
+        getSettings().dockPos[import_obsidian11.Platform.isMobile ? "mobile" : "desktop"] = p2;
         void (saveSettings == null ? void 0 : saveSettings());
         bars.forEach((b2) => b2.bar.update());
       }
@@ -78216,7 +78442,7 @@ function installReading(plugin, player, getSettings, saveSettings, fetchImages) 
     var _a2;
     const file = fileAt(path2);
     if (!file) {
-      new import_obsidian9.Notice("\u627E\u4E0D\u5230\u9019\u7BC7\u7B46\u8A18");
+      new import_obsidian11.Notice("\u627E\u4E0D\u5230\u9019\u7BC7\u7B46\u8A18");
       return;
     }
     const times = loadSync(file);
@@ -78305,7 +78531,7 @@ function installReading(plugin, player, getSettings, saveSettings, fetchImages) 
     const seen = /* @__PURE__ */ new Set();
     for (const leaf of app.workspace.getLeavesOfType("markdown")) {
       const view2 = leaf.view;
-      if (!(view2 instanceof import_obsidian9.MarkdownView)) continue;
+      if (!(view2 instanceof import_obsidian11.MarkdownView)) continue;
       const fm = rfFm(view2.file);
       view2.containerEl.toggleClass("rf-note", fm !== null);
       syncBanner(view2, fm);
@@ -78336,7 +78562,7 @@ function installReading(plugin, player, getSettings, saveSettings, fetchImages) 
   function tryAutoPreview(file) {
     var _a2;
     if (!file || !getSettings().autoReadingMode || !rfFm(file)) return;
-    const view2 = app.workspace.getActiveViewOfType(import_obsidian9.MarkdownView);
+    const view2 = app.workspace.getActiveViewOfType(import_obsidian11.MarkdownView);
     if (!view2 || ((_a2 = view2.file) == null ? void 0 : _a2.path) !== file.path || autoDone.get(view2.leaf) === file.path) return;
     autoDone.set(view2.leaf, file.path);
     if (view2.getMode() === "preview") return;
@@ -78412,7 +78638,7 @@ function installReading(plugin, player, getSettings, saveSettings, fetchImages) 
     var _a2;
     if (!readRfKey(ctx.frontmatter)) return;
     const file = app.vault.getAbstractFileByPath(ctx.sourcePath);
-    if (!(file instanceof import_obsidian9.TFile)) return;
+    if (!(file instanceof import_obsidian11.TFile)) return;
     const info = await getInfo(file, ctx.frontmatter);
     const sec = ctx.getSectionInfo(el);
     if (!info || !sec) return;
@@ -78509,7 +78735,7 @@ function installReading(plugin, player, getSettings, saveSettings, fetchImages) 
   });
   plugin.registerInterval(
     window.setInterval(() => {
-      const view2 = app.workspace.getActiveViewOfType(import_obsidian9.MarkdownView);
+      const view2 = app.workspace.getActiveViewOfType(import_obsidian11.MarkdownView);
       const viewing = view2 && view2.file && rfFm(view2.file) && view2.getMode() === "preview" && document.visibilityState === "visible" ? view2.file.path : null;
       tracker.tick(viewing, player.playing ? player.notePath : null);
     }, 1e3)
@@ -78556,7 +78782,7 @@ function installReading(plugin, player, getSettings, saveSettings, fetchImages) 
 }
 
 // main.ts
-var ReadingFeedPlugin = class extends import_obsidian10.Plugin {
+var ReadingFeedPlugin = class extends import_obsidian12.Plugin {
   constructor() {
     super(...arguments);
     this.settings = { ...DEFAULT_SETTINGS };
