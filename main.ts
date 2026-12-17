@@ -4,6 +4,8 @@ import { ObsidianHttp } from "./src/platform/ObsidianHttp";
 import { TedClient } from "./src/services/ted/TedClient";
 import { installBrowser } from "./src/ui/browser/installBrowser";
 import { installLibrary } from "./src/ui/library/installLibrary";
+import { installShelf } from "./src/ui/shelf/installShelf";
+import { installStory } from "./src/ui/story/installStory";
 import { LibraryClient } from "./src/services/library/LibraryClient";
 import { ReadingFeedSettingTab } from "./src/ui/settings/SettingsTab";
 import { createPlayer, installReading, nowPlaying } from "./src/ui/reading/installReading";
@@ -25,6 +27,8 @@ export default class ReadingFeedPlugin extends Plugin {
       },
     });
     installLibrary(this, new LibraryClient(http), () => this.settings, () => this.saveSettings());
+    installShelf(this, () => this.settings, () => this.saveSettings());
+    installStory(this, http);
     this.addSettingTab(new ReadingFeedSettingTab(this.app, this));
   }
 
@@ -36,6 +40,13 @@ export default class ReadingFeedPlugin extends Plugin {
     this.settings.noTranscript = [...this.settings.noTranscript];
     this.settings.dockPos = { ...DEFAULT_SETTINGS.dockPos, ...this.settings.dockPos };
     this.settings.history = { ...this.settings.history };
+    this.settings.progress = { ...this.settings.progress };
+    this.settings.shelf = {
+      ...DEFAULT_SETTINGS.shelf,
+      ...this.settings.shelf,
+      closedSections: [...(this.settings.shelf?.closedSections ?? [])],
+      closedDays: [...(this.settings.shelf?.closedDays ?? [])],
+    };
     const sync = this.settings.librarySync;
     this.settings.librarySync = { chapters: { ...sync?.chapters }, books: { ...sync?.books } };
   }

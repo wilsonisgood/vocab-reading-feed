@@ -33,7 +33,7 @@ export function touchRecord(rec: PlayRecord, now: number, idx: number, snippet: 
 }
 
 /** Follow a renamed note or folder (every note under `oldPath/`). True if anything moved. */
-export function renamePath(hist: Record<string, PlayRecord[]>, oldPath: string, newPath: string): boolean {
+export function renamePath<T>(hist: Record<string, T>, oldPath: string, newPath: string): boolean {
   let moved = false;
   for (const key of Object.keys(hist)) {
     let next: string | null = null;
@@ -48,7 +48,7 @@ export function renamePath(hist: Record<string, PlayRecord[]>, oldPath: string, 
 }
 
 /** Forget a deleted note or folder. True if anything was removed. */
-export function removePath(hist: Record<string, PlayRecord[]>, path: string): boolean {
+export function removePath<T>(hist: Record<string, T>, path: string): boolean {
   let removed = false;
   for (const key of Object.keys(hist)) {
     if (key === path || key.startsWith(`${path}/`)) {

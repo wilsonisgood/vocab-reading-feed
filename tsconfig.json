@@ -9,6 +9,7 @@
     "allowSyntheticDefaultImports": true,
     "importHelpers": true,
     "strict": true,
+    "skipLibCheck": true,
     "moduleResolution": "bundler",
     "resolveJsonModule": true
   },

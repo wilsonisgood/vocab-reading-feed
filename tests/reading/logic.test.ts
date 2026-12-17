@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { afterEndNote, bannerInfo, cardSide, clampDock, neighborNote, sortNotes, todayString } from "../../src/ui/reading/logic";
+import { badgePercent, fullyInside, afterEndNote, bannerInfo, cardSide, clampDock, neighborNote, sortNotes, todayString } from "../../src/ui/reading/logic";
 
 const n = (name: string, published: unknown) => ({ path: `d/${name}`, name, published });
 
@@ -92,5 +92,35 @@ describe("bannerInfo", () => {
     expect(bannerInfo({ cover: "" }, "f")).toBeNull();
     expect(bannerInfo({ cover: "javascript:alert(1)" }, "f")).toBeNull();
     expect(bannerInfo(null, "f")).toBeNull();
+  });
+});
+
+describe("fullyInside", () => {
+  const view = { left: 0, top: 100, right: 500, bottom: 600 };
+  const win = { left: 0, top: 0, right: 500, bottom: 800 };
+  it("whole paragraph inside both boxes", () => {
+    expect(fullyInside({ left: 10, top: 120, right: 400, bottom: 200 }, [view, win])).toBe(true);
+  });
+  it("cut by the scroller", () => {
+    expect(fullyInside({ left: 10, top: 90, right: 400, bottom: 200 }, [view, win])).toBe(false);
+  });
+  it("cut by the window", () => {
+    expect(fullyInside({ left: 10, top: 700, right: 400, bottom: 900 }, [{ ...view, bottom: 1000 }, win])).toBe(false);
+  });
+  it("1px tolerance, empty box never", () => {
+    expect(fullyInside({ left: 0, top: 99, right: 400, bottom: 200 }, [view])).toBe(true);
+    expect(fullyInside({ left: 0, top: 0, right: 0, bottom: 0 }, [view])).toBe(false);
+  });
+});
+
+describe("badgePercent", () => {
+  it("uses the current paragraph count", () => {
+    const p = { read: "0-1", total: 2, furthest: 1, seconds: 0, last: 0 };
+    expect(badgePercent(p, 4)).toBe(50);
+    expect(badgePercent(p, 2)).toBe(100);
+  });
+  it("0% without progress, null without paragraphs", () => {
+    expect(badgePercent(undefined, 5)).toBe(0);
+    expect(badgePercent(undefined, 0)).toBeNull();
   });
 });

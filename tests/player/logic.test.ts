@@ -71,3 +71,28 @@ describe("stepIndex", () => {
     expect(stepIndex(1, t, -1)).toBe(1);
   });
 });
+
+describe("untimed paragraphs (start null, METHOD §1.3)", () => {
+  const mixed = [
+    { line: 1, start: null },
+    { line: 3, start: 5 },
+    { line: 5, start: null },
+    { line: 7, start: 20 },
+  ];
+  it("findIndex never lands on an untimed paragraph", () => {
+    expect(findIndex(mixed, 0)).toBe(-1);
+    expect(findIndex(mixed, 5)).toBe(1);
+    expect(findIndex(mixed, 19)).toBe(1);
+    expect(findIndex(mixed, 25)).toBe(3);
+    expect(findIndex([{ line: 0, start: null }], 10)).toBe(-1);
+  });
+  it("stopTimeFor uses the next timed start", () => {
+    expect(stopTimeFor(mixed, 1)).toBe(20);
+    expect(stopTimeFor(mixed, 3)).toBeNull();
+  });
+  it("stepIndex skips untimed paragraphs", () => {
+    expect(stepIndex(1, mixed, 1)).toBe(3);
+    expect(stepIndex(3, mixed, -1)).toBe(1);
+    expect(stepIndex(-1, mixed, 1)).toBe(1);
+  });
+});

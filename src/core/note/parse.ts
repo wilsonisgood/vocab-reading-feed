@@ -1,11 +1,15 @@
 import type { ParagraphTime } from "../types";
 
-const TIMESTAMP = /%%rf:(\d+(?:\.\d+)?)%%\s*$/;
+const TIMESTAMP = /%%rf:(\d+(?:\.\d+)?|-)%%\s*$/;
 
-/** Start seconds from a line ending in `%%rf:<sec>%%`, else null (METHOD §1). */
-export function parseLineTimestamp(line: string): number | null {
+/**
+ * Marker at the end of a line (METHOD §1): seconds for `%%rf:<sec>%%`, null for `%%rf:-%%` (no time yet, §1.3),
+ * undefined when the line has no marker.
+ */
+export function parseLineTimestamp(line: string): number | null | undefined {
   const m = TIMESTAMP.exec(line);
-  return m ? Number(m[1]) : null;
+  if (!m) return undefined;
+  return m[1] === "-" ? null : Number(m[1]);
 }
 
 /** Nothing but parenthesised stage cues — "(Applause)", "(Laughter) (Music)" — once the marker is gone. */
@@ -16,7 +20,7 @@ export function isCueLine(line: string): boolean {
 }
 
 /**
- * Every timestamp in a note's raw text, with its 0-based line.
+ * Every paragraph marker in a note's raw text (timed or `%%rf:-%%`), with its 0-based line.
  * Skips the frontmatter and fenced code blocks (METHOD §1).
  */
 export function parseTimestamps(text: string): ParagraphTime[] {
@@ -45,7 +49,7 @@ export function parseTimestamps(text: string): ParagraphTime[] {
     }
     if (fence !== null) continue;
     const start = parseLineTimestamp(line);
-    if (start === null) continue;
+    if (start === undefined) continue;
     out.push(isCueLine(line) ? { line: i, start, cue: true } : { line: i, start });
   }
   return out;
