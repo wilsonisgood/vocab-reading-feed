@@ -42,10 +42,10 @@ var __toESM = (mod, isNodeMode, target) => (target = mod != null ? __create(__ge
 ));
 var __toCommonJS = (mod) => __copyProps(__defProp({}, "__esModule", { value: true }), mod);
 
-// node_modules/pixi.js/lib/extensions/Extensions.mjs
+// ../story-reading/node_modules/pixi.js/lib/extensions/Extensions.mjs
 var ExtensionType, normalizeExtension, normalizeExtensionPriority, extensions;
 var init_Extensions = __esm({
-  "node_modules/pixi.js/lib/extensions/Extensions.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/extensions/Extensions.mjs"() {
     "use strict";
     ExtensionType = /* @__PURE__ */ ((ExtensionType2) => {
       ExtensionType2["Application"] = "application";
@@ -323,9 +323,9 @@ var init_Extensions = __esm({
   }
 });
 
-// node_modules/eventemitter3/index.js
+// ../story-reading/node_modules/eventemitter3/index.js
 var require_eventemitter3 = __commonJS({
-  "node_modules/eventemitter3/index.js"(exports, module2) {
+  "../story-reading/node_modules/eventemitter3/index.js"(exports, module2) {
     "use strict";
     var has = Object.prototype.hasOwnProperty;
     var prefix = "~";
@@ -485,19 +485,19 @@ var require_eventemitter3 = __commonJS({
   }
 });
 
-// node_modules/eventemitter3/index.mjs
+// ../story-reading/node_modules/eventemitter3/index.mjs
 var import_index, eventemitter3_default;
 var init_eventemitter3 = __esm({
-  "node_modules/eventemitter3/index.mjs"() {
+  "../story-reading/node_modules/eventemitter3/index.mjs"() {
     import_index = __toESM(require_eventemitter3(), 1);
     eventemitter3_default = import_index.default;
   }
 });
 
-// node_modules/colord/index.mjs
+// ../story-reading/node_modules/colord/index.mjs
 var r, t, n, e, u, o, a, i, d, s, h, f, b, l, v, c, g, p, m, y, N, M, x, H, $, w, j, S, C, E, L, R, q, A, D;
 var init_colord = __esm({
-  "node_modules/colord/index.mjs"() {
+  "../story-reading/node_modules/colord/index.mjs"() {
     for (r = { grad: 0.9, turn: 360, rad: 360 / (2 * Math.PI) }, t = function(r2) {
       return "string" == typeof r2 ? r2.length > 0 : "number" == typeof r2;
     }, n = function(r2, t2, n2) {
@@ -671,10 +671,10 @@ var init_colord = __esm({
   }
 });
 
-// node_modules/colord/plugins/names.mjs
+// ../story-reading/node_modules/colord/plugins/names.mjs
 var e2;
 var init_names = __esm({
-  "node_modules/colord/plugins/names.mjs"() {
+  "../story-reading/node_modules/colord/plugins/names.mjs"() {
     e2 = function(e3, f2) {
       var a2 = { white: "#ffffff", bisque: "#ffe4c4", blue: "#0000ff", cadetblue: "#5f9ea0", chartreuse: "#7fff00", chocolate: "#d2691e", coral: "#ff7f50", antiquewhite: "#faebd7", aqua: "#00ffff", azure: "#f0ffff", whitesmoke: "#f5f5f5", papayawhip: "#ffefd5", plum: "#dda0dd", blanchedalmond: "#ffebcd", black: "#000000", gold: "#ffd700", goldenrod: "#daa520", gainsboro: "#dcdcdc", cornsilk: "#fff8dc", cornflowerblue: "#6495ed", burlywood: "#deb887", aquamarine: "#7fffd4", beige: "#f5f5dc", crimson: "#dc143c", cyan: "#00ffff", darkblue: "#00008b", darkcyan: "#008b8b", darkgoldenrod: "#b8860b", darkkhaki: "#bdb76b", darkgray: "#a9a9a9", darkgreen: "#006400", darkgrey: "#a9a9a9", peachpuff: "#ffdab9", darkmagenta: "#8b008b", darkred: "#8b0000", darkorchid: "#9932cc", darkorange: "#ff8c00", darkslateblue: "#483d8b", gray: "#808080", darkslategray: "#2f4f4f", darkslategrey: "#2f4f4f", deeppink: "#ff1493", deepskyblue: "#00bfff", wheat: "#f5deb3", firebrick: "#b22222", floralwhite: "#fffaf0", ghostwhite: "#f8f8ff", darkviolet: "#9400d3", magenta: "#ff00ff", green: "#008000", dodgerblue: "#1e90ff", grey: "#808080", honeydew: "#f0fff0", hotpink: "#ff69b4", blueviolet: "#8a2be2", forestgreen: "#228b22", lawngreen: "#7cfc00", indianred: "#cd5c5c", indigo: "#4b0082", fuchsia: "#ff00ff", brown: "#a52a2a", maroon: "#800000", mediumblue: "#0000cd", lightcoral: "#f08080", darkturquoise: "#00ced1", lightcyan: "#e0ffff", ivory: "#fffff0", lightyellow: "#ffffe0", lightsalmon: "#ffa07a", lightseagreen: "#20b2aa", linen: "#faf0e6", mediumaquamarine: "#66cdaa", lemonchiffon: "#fffacd", lime: "#00ff00", khaki: "#f0e68c", mediumseagreen: "#3cb371", limegreen: "#32cd32", mediumspringgreen: "#00fa9a", lightskyblue: "#87cefa", lightblue: "#add8e6", midnightblue: "#191970", lightpink: "#ffb6c1", mistyrose: "#ffe4e1", moccasin: "#ffe4b5", mintcream: "#f5fffa", lightslategray: "#778899", lightslategrey: "#778899", navajowhite: "#ffdead", navy: "#000080", mediumvioletred: "#c71585", powderblue: "#b0e0e6", palegoldenrod: "#eee8aa", oldlace: "#fdf5e6", paleturquoise: "#afeeee", mediumturquoise: "#48d1cc", mediumorchid: "#ba55d3", rebeccapurple: "#663399", lightsteelblue: "#b0c4de", mediumslateblue: "#7b68ee", thistle: "#d8bfd8", tan: "#d2b48c", orchid: "#da70d6", mediumpurple: "#9370db", purple: "#800080", pink: "#ffc0cb", skyblue: "#87ceeb", springgreen: "#00ff7f", palegreen: "#98fb98", red: "#ff0000", yellow: "#ffff00", slateblue: "#6a5acd", lavenderblush: "#fff0f5", peru: "#cd853f", palevioletred: "#db7093", violet: "#ee82ee", teal: "#008080", slategray: "#708090", slategrey: "#708090", aliceblue: "#f0f8ff", darkseagreen: "#8fbc8f", darkolivegreen: "#556b2f", greenyellow: "#adff2f", seagreen: "#2e8b57", seashell: "#fff5ee", tomato: "#ff6347", silver: "#c0c0c0", sienna: "#a0522d", lavender: "#e6e6fa", lightgreen: "#90ee90", orange: "#ffa500", orangered: "#ff4500", steelblue: "#4682b4", royalblue: "#4169e1", turquoise: "#40e0d0", yellowgreen: "#9acd32", salmon: "#fa8072", saddlebrown: "#8b4513", sandybrown: "#f4a460", rosybrown: "#bc8f8f", darksalmon: "#e9967a", lightgoldenrodyellow: "#fafad2", snow: "#fffafa", lightgrey: "#d3d3d3", lightgray: "#d3d3d3", dimgray: "#696969", dimgrey: "#696969", olivedrab: "#6b8e23", olive: "#808000" }, r2 = {};
       for (var d2 in a2) r2[a2[d2]] = d2;
@@ -701,10 +701,10 @@ var init_names = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/color/Color.mjs
+// ../story-reading/node_modules/pixi.js/lib/color/Color.mjs
 var _Color, Color;
 var init_Color = __esm({
-  "node_modules/pixi.js/lib/color/Color.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/color/Color.mjs"() {
     init_colord();
     init_names();
     D([e2]);
@@ -1486,10 +1486,10 @@ var init_Color = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/culling/cullingMixin.mjs
+// ../story-reading/node_modules/pixi.js/lib/culling/cullingMixin.mjs
 var cullingMixin;
 var init_cullingMixin = __esm({
-  "node_modules/pixi.js/lib/culling/cullingMixin.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/culling/cullingMixin.mjs"() {
     "use strict";
     cullingMixin = {
       cullArea: null,
@@ -1499,10 +1499,10 @@ var init_cullingMixin = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/maths/misc/const.mjs
+// ../story-reading/node_modules/pixi.js/lib/maths/misc/const.mjs
 var PI_2, RAD_TO_DEG, DEG_TO_RAD;
 var init_const = __esm({
-  "node_modules/pixi.js/lib/maths/misc/const.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/maths/misc/const.mjs"() {
     "use strict";
     PI_2 = Math.PI * 2;
     RAD_TO_DEG = 180 / Math.PI;
@@ -1510,10 +1510,10 @@ var init_const = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/maths/point/Point.mjs
+// ../story-reading/node_modules/pixi.js/lib/maths/point/Point.mjs
 var Point, tempPoint;
 var init_Point = __esm({
-  "node_modules/pixi.js/lib/maths/point/Point.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/maths/point/Point.mjs"() {
     "use strict";
     Point = class _Point {
       /**
@@ -1690,10 +1690,10 @@ var init_Point = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/maths/matrix/Matrix.mjs
+// ../story-reading/node_modules/pixi.js/lib/maths/matrix/Matrix.mjs
 var Matrix, tempMatrix, identityMatrix;
 var init_Matrix = __esm({
-  "node_modules/pixi.js/lib/maths/matrix/Matrix.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/maths/matrix/Matrix.mjs"() {
     init_const();
     init_Point();
     Matrix = class _Matrix {
@@ -2498,10 +2498,10 @@ var init_Matrix = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/maths/point/ObservablePoint.mjs
+// ../story-reading/node_modules/pixi.js/lib/maths/point/ObservablePoint.mjs
 var ObservablePoint;
 var init_ObservablePoint = __esm({
-  "node_modules/pixi.js/lib/maths/point/ObservablePoint.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/maths/point/ObservablePoint.mjs"() {
     "use strict";
     ObservablePoint = class _ObservablePoint {
       /**
@@ -2696,7 +2696,7 @@ var init_ObservablePoint = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/utils/data/uid.mjs
+// ../story-reading/node_modules/pixi.js/lib/utils/data/uid.mjs
 function uid(name = "default") {
   if (uidCache[name] === void 0) {
     uidCache[name] = -1;
@@ -2705,7 +2705,7 @@ function uid(name = "default") {
 }
 var uidCache;
 var init_uid = __esm({
-  "node_modules/pixi.js/lib/utils/data/uid.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/utils/data/uid.mjs"() {
     "use strict";
     uidCache = {
       default: -1
@@ -2713,10 +2713,10 @@ var init_uid = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/utils/logging/deprecation.mjs
+// ../story-reading/node_modules/pixi.js/lib/utils/logging/deprecation.mjs
 var warnings, v8_0_0, v8_3_4, v8_21_0, v8_22_0, deprecationState, deprecation;
 var init_deprecation = __esm({
-  "node_modules/pixi.js/lib/utils/logging/deprecation.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/utils/logging/deprecation.mjs"() {
     "use strict";
     warnings = /* @__PURE__ */ new Set();
     v8_0_0 = "8.0.0";
@@ -2774,7 +2774,7 @@ Deprecated since v${version2}`;
   }
 });
 
-// node_modules/pixi.js/lib/utils/logging/warn.mjs
+// ../story-reading/node_modules/pixi.js/lib/utils/logging/warn.mjs
 function warn(...args) {
   if (warnCount === maxWarnings) return;
   warnCount++;
@@ -2786,17 +2786,17 @@ function warn(...args) {
 }
 var warnCount, maxWarnings;
 var init_warn = __esm({
-  "node_modules/pixi.js/lib/utils/logging/warn.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/utils/logging/warn.mjs"() {
     "use strict";
     warnCount = 0;
     maxWarnings = 500;
   }
 });
 
-// node_modules/pixi.js/lib/utils/pool/GlobalResourceRegistry.mjs
+// ../story-reading/node_modules/pixi.js/lib/utils/pool/GlobalResourceRegistry.mjs
 var GlobalResourceRegistry;
 var init_GlobalResourceRegistry = __esm({
-  "node_modules/pixi.js/lib/utils/pool/GlobalResourceRegistry.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/utils/pool/GlobalResourceRegistry.mjs"() {
     "use strict";
     GlobalResourceRegistry = {
       /**
@@ -2848,10 +2848,10 @@ var init_GlobalResourceRegistry = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/utils/pool/Pool.mjs
+// ../story-reading/node_modules/pixi.js/lib/utils/pool/Pool.mjs
 var Pool;
 var init_Pool = __esm({
-  "node_modules/pixi.js/lib/utils/pool/Pool.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/utils/pool/Pool.mjs"() {
     "use strict";
     Pool = class {
       /**
@@ -2941,10 +2941,10 @@ var init_Pool = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/utils/pool/PoolGroup.mjs
+// ../story-reading/node_modules/pixi.js/lib/utils/pool/PoolGroup.mjs
 var PoolGroupClass, BigPool;
 var init_PoolGroup = __esm({
-  "node_modules/pixi.js/lib/utils/pool/PoolGroup.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/utils/pool/PoolGroup.mjs"() {
     init_GlobalResourceRegistry();
     init_Pool();
     PoolGroupClass = class {
@@ -3016,10 +3016,10 @@ var init_PoolGroup = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/scene/container/container-mixins/cacheAsTextureMixin.mjs
+// ../story-reading/node_modules/pixi.js/lib/scene/container/container-mixins/cacheAsTextureMixin.mjs
 var cacheAsTextureMixin;
 var init_cacheAsTextureMixin = __esm({
-  "node_modules/pixi.js/lib/scene/container/container-mixins/cacheAsTextureMixin.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/scene/container/container-mixins/cacheAsTextureMixin.mjs"() {
     init_deprecation();
     cacheAsTextureMixin = {
       get isCachedAsTexture() {
@@ -3049,7 +3049,7 @@ var init_cacheAsTextureMixin = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/utils/data/removeItems.mjs
+// ../story-reading/node_modules/pixi.js/lib/utils/data/removeItems.mjs
 function removeItems(arr, startIdx, removeCount) {
   const length2 = arr.length;
   let i2;
@@ -3064,15 +3064,15 @@ function removeItems(arr, startIdx, removeCount) {
   arr.length = len;
 }
 var init_removeItems = __esm({
-  "node_modules/pixi.js/lib/utils/data/removeItems.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/utils/data/removeItems.mjs"() {
     "use strict";
   }
 });
 
-// node_modules/pixi.js/lib/scene/container/container-mixins/childrenHelperMixin.mjs
+// ../story-reading/node_modules/pixi.js/lib/scene/container/container-mixins/childrenHelperMixin.mjs
 var childrenHelperMixin;
 var init_childrenHelperMixin = __esm({
-  "node_modules/pixi.js/lib/scene/container/container-mixins/childrenHelperMixin.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/scene/container/container-mixins/childrenHelperMixin.mjs"() {
     init_removeItems();
     init_deprecation();
     childrenHelperMixin = {
@@ -3226,10 +3226,10 @@ var init_childrenHelperMixin = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/scene/container/container-mixins/collectRenderablesMixin.mjs
+// ../story-reading/node_modules/pixi.js/lib/scene/container/container-mixins/collectRenderablesMixin.mjs
 var collectRenderablesMixin;
 var init_collectRenderablesMixin = __esm({
-  "node_modules/pixi.js/lib/scene/container/container-mixins/collectRenderablesMixin.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/scene/container/container-mixins/collectRenderablesMixin.mjs"() {
     "use strict";
     collectRenderablesMixin = {
       collectRenderables(instructionSet, renderer, currentLayer) {
@@ -3270,10 +3270,10 @@ var init_collectRenderablesMixin = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/filters/FilterEffect.mjs
+// ../story-reading/node_modules/pixi.js/lib/filters/FilterEffect.mjs
 var FilterEffect;
 var init_FilterEffect = __esm({
-  "node_modules/pixi.js/lib/filters/FilterEffect.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/filters/FilterEffect.mjs"() {
     "use strict";
     FilterEffect = class {
       constructor() {
@@ -3291,10 +3291,10 @@ var init_FilterEffect = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/mask/MaskEffectManager.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/mask/MaskEffectManager.mjs
 var MaskEffectManagerClass, MaskEffectManager;
 var init_MaskEffectManager = __esm({
-  "node_modules/pixi.js/lib/rendering/mask/MaskEffectManager.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/mask/MaskEffectManager.mjs"() {
     init_Extensions();
     init_PoolGroup();
     MaskEffectManagerClass = class {
@@ -3335,10 +3335,10 @@ var init_MaskEffectManager = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/scene/container/container-mixins/effectsMixin.mjs
+// ../story-reading/node_modules/pixi.js/lib/scene/container/container-mixins/effectsMixin.mjs
 var effectsMixin;
 var init_effectsMixin = __esm({
-  "node_modules/pixi.js/lib/scene/container/container-mixins/effectsMixin.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/scene/container/container-mixins/effectsMixin.mjs"() {
     init_FilterEffect();
     init_MaskEffectManager();
     effectsMixin = {
@@ -3431,10 +3431,10 @@ var init_effectsMixin = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/scene/container/container-mixins/findMixin.mjs
+// ../story-reading/node_modules/pixi.js/lib/scene/container/container-mixins/findMixin.mjs
 var findMixin;
 var init_findMixin = __esm({
-  "node_modules/pixi.js/lib/scene/container/container-mixins/findMixin.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/scene/container/container-mixins/findMixin.mjs"() {
     init_deprecation();
     findMixin = {
       label: null,
@@ -3485,10 +3485,10 @@ var init_findMixin = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/maths/shapes/Rectangle.mjs
+// ../story-reading/node_modules/pixi.js/lib/maths/shapes/Rectangle.mjs
 var tempPoints, Rectangle;
 var init_Rectangle = __esm({
-  "node_modules/pixi.js/lib/maths/shapes/Rectangle.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/maths/shapes/Rectangle.mjs"() {
     init_Point();
     tempPoints = [new Point(), new Point(), new Point(), new Point()];
     Rectangle = class _Rectangle {
@@ -4124,10 +4124,10 @@ var init_Rectangle = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/scene/container/bounds/Bounds.mjs
+// ../story-reading/node_modules/pixi.js/lib/scene/container/bounds/Bounds.mjs
 var defaultMatrix, Bounds;
 var init_Bounds = __esm({
-  "node_modules/pixi.js/lib/scene/container/bounds/Bounds.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/scene/container/bounds/Bounds.mjs"() {
     init_Matrix();
     init_Rectangle();
     defaultMatrix = new Matrix();
@@ -4882,10 +4882,10 @@ var init_Bounds = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/scene/container/bounds/utils/matrixAndBoundsPool.mjs
+// ../story-reading/node_modules/pixi.js/lib/scene/container/bounds/utils/matrixAndBoundsPool.mjs
 var matrixPool, boundsPool;
 var init_matrixAndBoundsPool = __esm({
-  "node_modules/pixi.js/lib/scene/container/bounds/utils/matrixAndBoundsPool.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/scene/container/bounds/utils/matrixAndBoundsPool.mjs"() {
     init_Matrix();
     init_PoolGroup();
     init_Bounds();
@@ -4894,10 +4894,10 @@ var init_matrixAndBoundsPool = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/scene/container/container-mixins/getFastGlobalBoundsMixin.mjs
+// ../story-reading/node_modules/pixi.js/lib/scene/container/container-mixins/getFastGlobalBoundsMixin.mjs
 var tempMatrix2, getFastGlobalBoundsMixin;
 var init_getFastGlobalBoundsMixin = __esm({
-  "node_modules/pixi.js/lib/scene/container/container-mixins/getFastGlobalBoundsMixin.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/scene/container/container-mixins/getFastGlobalBoundsMixin.mjs"() {
     init_Matrix();
     init_Bounds();
     init_matrixAndBoundsPool();
@@ -4968,7 +4968,7 @@ var init_getFastGlobalBoundsMixin = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/scene/container/bounds/getGlobalBounds.mjs
+// ../story-reading/node_modules/pixi.js/lib/scene/container/bounds/getGlobalBounds.mjs
 function getGlobalBounds(target, skipUpdateTransform, bounds) {
   bounds.clear();
   let parentTransform;
@@ -5041,13 +5041,13 @@ function updateTransformBackwards(target, parentTransform) {
   return parentTransform;
 }
 var init_getGlobalBounds = __esm({
-  "node_modules/pixi.js/lib/scene/container/bounds/getGlobalBounds.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/scene/container/bounds/getGlobalBounds.mjs"() {
     init_Matrix();
     init_matrixAndBoundsPool();
   }
 });
 
-// node_modules/pixi.js/lib/scene/container/utils/multiplyHexColors.mjs
+// ../story-reading/node_modules/pixi.js/lib/scene/container/utils/multiplyHexColors.mjs
 function multiplyHexColors(color1, color2) {
   if (color1 === 16777215 || !color2) return color2;
   if (color2 === 16777215 || !color1) return color1;
@@ -5063,12 +5063,12 @@ function multiplyHexColors(color1, color2) {
   return (r3 << 16) + (g3 << 8) + b3;
 }
 var init_multiplyHexColors = __esm({
-  "node_modules/pixi.js/lib/scene/container/utils/multiplyHexColors.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/scene/container/utils/multiplyHexColors.mjs"() {
     "use strict";
   }
 });
 
-// node_modules/pixi.js/lib/scene/container/utils/multiplyColors.mjs
+// ../story-reading/node_modules/pixi.js/lib/scene/container/utils/multiplyColors.mjs
 function multiplyColors(localBGRColor, parentBGRColor) {
   if (localBGRColor === WHITE_BGR) {
     return parentBGRColor;
@@ -5080,19 +5080,19 @@ function multiplyColors(localBGRColor, parentBGRColor) {
 }
 var WHITE_BGR;
 var init_multiplyColors = __esm({
-  "node_modules/pixi.js/lib/scene/container/utils/multiplyColors.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/scene/container/utils/multiplyColors.mjs"() {
     init_multiplyHexColors();
     WHITE_BGR = 16777215;
   }
 });
 
-// node_modules/pixi.js/lib/scene/container/container-mixins/getGlobalMixin.mjs
+// ../story-reading/node_modules/pixi.js/lib/scene/container/container-mixins/getGlobalMixin.mjs
 function bgr2rgb(color) {
   return ((color & 255) << 16) + (color & 65280) + (color >> 16 & 255);
 }
 var getGlobalMixin;
 var init_getGlobalMixin = __esm({
-  "node_modules/pixi.js/lib/scene/container/container-mixins/getGlobalMixin.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/scene/container/container-mixins/getGlobalMixin.mjs"() {
     init_Matrix();
     init_getGlobalBounds();
     init_matrixAndBoundsPool();
@@ -5150,7 +5150,7 @@ var init_getGlobalMixin = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/scene/container/bounds/getLocalBounds.mjs
+// ../story-reading/node_modules/pixi.js/lib/scene/container/bounds/getLocalBounds.mjs
 function getLocalBounds(target, bounds, relativeMatrix) {
   bounds.clear();
   relativeMatrix || (relativeMatrix = Matrix.IDENTITY);
@@ -5200,13 +5200,13 @@ function _getLocalBounds(target, bounds, parentTransform, rootContainer, isRoot)
   matrixPool.return(relativeTransform);
 }
 var init_getLocalBounds = __esm({
-  "node_modules/pixi.js/lib/scene/container/bounds/getLocalBounds.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/scene/container/bounds/getLocalBounds.mjs"() {
     init_Matrix();
     init_matrixAndBoundsPool();
   }
 });
 
-// node_modules/pixi.js/lib/scene/container/utils/checkChildrenDidChange.mjs
+// ../story-reading/node_modules/pixi.js/lib/scene/container/utils/checkChildrenDidChange.mjs
 function checkChildrenDidChange(container, previousData) {
   const children = container.children;
   for (let i2 = 0; i2 < children.length; i2++) {
@@ -5227,15 +5227,15 @@ function checkChildrenDidChange(container, previousData) {
   return previousData.didChange;
 }
 var init_checkChildrenDidChange = __esm({
-  "node_modules/pixi.js/lib/scene/container/utils/checkChildrenDidChange.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/scene/container/utils/checkChildrenDidChange.mjs"() {
     "use strict";
   }
 });
 
-// node_modules/pixi.js/lib/scene/container/container-mixins/measureMixin.mjs
+// ../story-reading/node_modules/pixi.js/lib/scene/container/container-mixins/measureMixin.mjs
 var tempMatrix3, measureMixin;
 var init_measureMixin = __esm({
-  "node_modules/pixi.js/lib/scene/container/container-mixins/measureMixin.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/scene/container/container-mixins/measureMixin.mjs"() {
     init_Matrix();
     init_Bounds();
     init_getGlobalBounds();
@@ -5290,10 +5290,10 @@ var init_measureMixin = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/scene/container/container-mixins/onRenderMixin.mjs
+// ../story-reading/node_modules/pixi.js/lib/scene/container/container-mixins/onRenderMixin.mjs
 var onRenderMixin;
 var init_onRenderMixin = __esm({
-  "node_modules/pixi.js/lib/scene/container/container-mixins/onRenderMixin.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/scene/container/container-mixins/onRenderMixin.mjs"() {
     "use strict";
     onRenderMixin = {
       _onRender: null,
@@ -5318,13 +5318,13 @@ var init_onRenderMixin = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/scene/container/container-mixins/sortMixin.mjs
+// ../story-reading/node_modules/pixi.js/lib/scene/container/container-mixins/sortMixin.mjs
 function sortChildren(a2, b2) {
   return a2._zIndex - b2._zIndex;
 }
 var sortMixin;
 var init_sortMixin = __esm({
-  "node_modules/pixi.js/lib/scene/container/container-mixins/sortMixin.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/scene/container/container-mixins/sortMixin.mjs"() {
     "use strict";
     sortMixin = {
       _zIndex: 0,
@@ -5356,10 +5356,10 @@ var init_sortMixin = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/scene/container/container-mixins/toLocalGlobalMixin.mjs
+// ../story-reading/node_modules/pixi.js/lib/scene/container/container-mixins/toLocalGlobalMixin.mjs
 var toLocalGlobalMixin;
 var init_toLocalGlobalMixin = __esm({
-  "node_modules/pixi.js/lib/scene/container/container-mixins/toLocalGlobalMixin.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/scene/container/container-mixins/toLocalGlobalMixin.mjs"() {
     init_Point();
     init_matrixAndBoundsPool();
     toLocalGlobalMixin = {
@@ -5391,10 +5391,10 @@ var init_toLocalGlobalMixin = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/shared/instructions/InstructionSet.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/instructions/InstructionSet.mjs
 var InstructionSet;
 var init_InstructionSet = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/shared/instructions/InstructionSet.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/instructions/InstructionSet.mjs"() {
     init_uid();
     InstructionSet = class {
       constructor() {
@@ -5444,7 +5444,7 @@ var init_InstructionSet = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/maths/misc/pow2.mjs
+// ../story-reading/node_modules/pixi.js/lib/maths/misc/pow2.mjs
 function nextPow2(v2) {
   v2 += v2 === 0 ? 1 : 0;
   --v2;
@@ -5459,12 +5459,12 @@ function isPow2(v2) {
   return !(v2 & v2 - 1) && !!v2;
 }
 var init_pow2 = __esm({
-  "node_modules/pixi.js/lib/maths/misc/pow2.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/maths/misc/pow2.mjs"() {
     "use strict";
   }
 });
 
-// node_modules/pixi.js/lib/scene/container/utils/definedProps.mjs
+// ../story-reading/node_modules/pixi.js/lib/scene/container/utils/definedProps.mjs
 function definedProps(obj) {
   const result = {};
   for (const key in obj) {
@@ -5475,12 +5475,12 @@ function definedProps(obj) {
   return result;
 }
 var init_definedProps = __esm({
-  "node_modules/pixi.js/lib/scene/container/utils/definedProps.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/scene/container/utils/definedProps.mjs"() {
     "use strict";
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/shared/texture/TextureStyle.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/texture/TextureStyle.mjs
 function createResourceIdFromString(value) {
   const id = idHash[value];
   if (id === void 0) {
@@ -5490,7 +5490,7 @@ function createResourceIdFromString(value) {
 }
 var idHash, _TextureStyle, TextureStyle;
 var init_TextureStyle = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/shared/texture/TextureStyle.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/texture/TextureStyle.mjs"() {
     init_eventemitter3();
     init_uid();
     init_deprecation();
@@ -5583,7 +5583,7 @@ var init_TextureStyle = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/shared/texture/sources/TextureSource.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/texture/sources/TextureSource.mjs
 function resolveViewDimension(options) {
   if (options.viewDimension) return options.viewDimension;
   if (options.depth) return "3d";
@@ -5613,7 +5613,7 @@ function validateTextureShape(options, viewDimension, dimension) {
 }
 var _TextureSource, TextureSource;
 var init_TextureSource = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/shared/texture/sources/TextureSource.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/texture/sources/TextureSource.mjs"() {
     init_eventemitter3();
     init_pow2();
     init_definedProps();
@@ -5917,7 +5917,7 @@ var init_TextureSource = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/maths/matrix/groupD8.mjs
+// ../story-reading/node_modules/pixi.js/lib/maths/matrix/groupD8.mjs
 function init() {
   for (let i2 = 0; i2 < 16; i2++) {
     const row = [];
@@ -5943,7 +5943,7 @@ function init() {
 }
 var ux, uy, vx, vy, rotationCayley, rotationMatrices, signum, groupD8;
 var init_groupD8 = __esm({
-  "node_modules/pixi.js/lib/maths/matrix/groupD8.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/maths/matrix/groupD8.mjs"() {
     init_Matrix();
     ux = [1, 1, 0, -1, -1, -1, 0, 1, 1, 1, 0, -1, -1, -1, 0, 1];
     uy = [0, 1, 1, 1, 0, -1, -1, -1, 0, 1, 1, 1, 0, -1, -1, -1];
@@ -6236,30 +6236,30 @@ var init_groupD8 = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/utils/misc/NOOP.mjs
+// ../story-reading/node_modules/pixi.js/lib/utils/misc/NOOP.mjs
 var NOOP;
 var init_NOOP = __esm({
-  "node_modules/pixi.js/lib/utils/misc/NOOP.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/utils/misc/NOOP.mjs"() {
     "use strict";
     NOOP = () => {
     };
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/shared/texture/utils/isIntegerFormat.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/texture/utils/isIntegerFormat.mjs
 function isIntegerFormat(format) {
   return format.endsWith("int");
 }
 var init_isIntegerFormat = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/shared/texture/utils/isIntegerFormat.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/texture/utils/isIntegerFormat.mjs"() {
     "use strict";
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/shared/texture/sources/BufferImageSource.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/texture/sources/BufferImageSource.mjs
 var BufferImageSource;
 var init_BufferImageSource = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/shared/texture/sources/BufferImageSource.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/texture/sources/BufferImageSource.mjs"() {
     init_Extensions();
     init_isIntegerFormat();
     init_TextureSource();
@@ -6344,10 +6344,10 @@ var init_BufferImageSource = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/shared/texture/TextureMatrix.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/texture/TextureMatrix.mjs
 var tempMat, TextureMatrix;
 var init_TextureMatrix = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/shared/texture/TextureMatrix.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/texture/TextureMatrix.mjs"() {
     init_Matrix();
     tempMat = new Matrix();
     TextureMatrix = class {
@@ -6446,10 +6446,10 @@ var init_TextureMatrix = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/shared/texture/Texture.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/texture/Texture.mjs
 var Texture;
 var init_Texture = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/shared/texture/Texture.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/texture/Texture.mjs"() {
     init_eventemitter3();
     init_groupD8();
     init_Rectangle();
@@ -6622,13 +6622,13 @@ var init_Texture = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/shared/texture/utils/ScreenSizeRegistry.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/texture/utils/ScreenSizeRegistry.mjs
 function sortedUnique(sizes) {
   return sizes.filter((size, i2) => sizes.indexOf(size) === i2).sort((a2, b2) => a2 - b2);
 }
 var ScreenSizeRegistry;
 var init_ScreenSizeRegistry = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/shared/texture/utils/ScreenSizeRegistry.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/texture/utils/ScreenSizeRegistry.mjs"() {
     "use strict";
     ScreenSizeRegistry = class {
       constructor() {
@@ -6740,7 +6740,7 @@ var init_ScreenSizeRegistry = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/shared/texture/TexturePool.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/texture/TexturePool.mjs
 function formatId(format) {
   const id = formatIds[format];
   if (id !== void 0) return id;
@@ -6753,7 +6753,7 @@ function bucketKey(width, height, antialias, autoGenerateMipmaps, format, scaleM
 }
 var count, maxKeyDimension, scaleBit, formatBit, formatIds, nextFormatId, TexturePoolClass, TexturePool;
 var init_TexturePool = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/shared/texture/TexturePool.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/texture/TexturePool.mjs"() {
     init_eventemitter3();
     init_pow2();
     init_deprecation();
@@ -7077,10 +7077,10 @@ var init_TexturePool = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/scene/container/RenderGroup.mjs
+// ../story-reading/node_modules/pixi.js/lib/scene/container/RenderGroup.mjs
 var RenderGroup;
 var init_RenderGroup = __esm({
-  "node_modules/pixi.js/lib/scene/container/RenderGroup.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/scene/container/RenderGroup.mjs"() {
     init_Matrix();
     init_InstructionSet();
     init_TexturePool();
@@ -7341,7 +7341,7 @@ var init_RenderGroup = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/scene/container/utils/assignWithIgnore.mjs
+// ../story-reading/node_modules/pixi.js/lib/scene/container/utils/assignWithIgnore.mjs
 function assignWithIgnore(target, options, ignore = {}) {
   for (const key in options) {
     if (!ignore[key] && options[key] !== void 0) {
@@ -7350,15 +7350,15 @@ function assignWithIgnore(target, options, ignore = {}) {
   }
 }
 var init_assignWithIgnore = __esm({
-  "node_modules/pixi.js/lib/scene/container/utils/assignWithIgnore.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/scene/container/utils/assignWithIgnore.mjs"() {
     "use strict";
   }
 });
 
-// node_modules/pixi.js/lib/scene/container/Container.mjs
+// ../story-reading/node_modules/pixi.js/lib/scene/container/Container.mjs
 var defaultSkew, defaultPivot, defaultScale, defaultOrigin, UPDATE_COLOR, UPDATE_BLEND, UPDATE_VISIBLE, Container;
 var init_Container = __esm({
-  "node_modules/pixi.js/lib/scene/container/Container.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/scene/container/Container.mjs"() {
     init_eventemitter3();
     init_Color();
     init_cullingMixin();
@@ -8343,10 +8343,10 @@ var init_Container = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/ticker/const.mjs
+// ../story-reading/node_modules/pixi.js/lib/ticker/const.mjs
 var UPDATE_PRIORITY;
 var init_const2 = __esm({
-  "node_modules/pixi.js/lib/ticker/const.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/ticker/const.mjs"() {
     "use strict";
     UPDATE_PRIORITY = /* @__PURE__ */ ((UPDATE_PRIORITY2) => {
       UPDATE_PRIORITY2[UPDATE_PRIORITY2["INTERACTION"] = 50] = "INTERACTION";
@@ -8359,10 +8359,10 @@ var init_const2 = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/ticker/TickerListener.mjs
+// ../story-reading/node_modules/pixi.js/lib/ticker/TickerListener.mjs
 var TickerListener;
 var init_TickerListener = __esm({
-  "node_modules/pixi.js/lib/ticker/TickerListener.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/ticker/TickerListener.mjs"() {
     "use strict";
     TickerListener = class {
       /**
@@ -8450,10 +8450,10 @@ var init_TickerListener = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/ticker/Ticker.mjs
+// ../story-reading/node_modules/pixi.js/lib/ticker/Ticker.mjs
 var _Ticker, Ticker;
 var init_Ticker = __esm({
-  "node_modules/pixi.js/lib/ticker/Ticker.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/ticker/Ticker.mjs"() {
     init_const2();
     init_TickerListener();
     _Ticker = class _Ticker2 {
@@ -8971,10 +8971,10 @@ var init_Ticker = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/dom/CanvasObserver.mjs
+// ../story-reading/node_modules/pixi.js/lib/dom/CanvasObserver.mjs
 var CanvasObserver;
 var init_CanvasObserver = __esm({
-  "node_modules/pixi.js/lib/dom/CanvasObserver.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/dom/CanvasObserver.mjs"() {
     init_const2();
     init_Ticker();
     CanvasObserver = class {
@@ -9064,10 +9064,10 @@ var init_CanvasObserver = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/events/FederatedEvent.mjs
+// ../story-reading/node_modules/pixi.js/lib/events/FederatedEvent.mjs
 var FederatedEvent;
 var init_FederatedEvent = __esm({
-  "node_modules/pixi.js/lib/events/FederatedEvent.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/events/FederatedEvent.mjs"() {
     init_Point();
     FederatedEvent = class _FederatedEvent {
       /**
@@ -9223,7 +9223,7 @@ var init_FederatedEvent = __esm({
   }
 });
 
-// node_modules/ismobilejs/esm/isMobile.js
+// ../story-reading/node_modules/ismobilejs/esm/isMobile.js
 function createMatch(userAgent) {
   return function(regex) {
     return regex.test(userAgent);
@@ -9302,7 +9302,7 @@ function isMobile(param) {
 }
 var appleIphone, appleIpod, appleTablet, appleUniversal, androidPhone, androidTablet, amazonPhone, amazonTablet, windowsPhone, windowsTablet, otherBlackBerry, otherBlackBerry10, otherOpera, otherChrome, otherFirefox, isAppleTabletOnIos13;
 var init_isMobile = __esm({
-  "node_modules/ismobilejs/esm/isMobile.js"() {
+  "../story-reading/node_modules/ismobilejs/esm/isMobile.js"() {
     appleIphone = /iPhone/i;
     appleIpod = /iPod/i;
     appleTablet = /iPad/i;
@@ -9324,28 +9324,28 @@ var init_isMobile = __esm({
   }
 });
 
-// node_modules/ismobilejs/esm/index.js
+// ../story-reading/node_modules/ismobilejs/esm/index.js
 var init_esm = __esm({
-  "node_modules/ismobilejs/esm/index.js"() {
+  "../story-reading/node_modules/ismobilejs/esm/index.js"() {
     init_isMobile();
     init_isMobile();
   }
 });
 
-// node_modules/pixi.js/lib/utils/browser/isMobile.mjs
+// ../story-reading/node_modules/pixi.js/lib/utils/browser/isMobile.mjs
 var _a, isMobileCall, isMobile2;
 var init_isMobile2 = __esm({
-  "node_modules/pixi.js/lib/utils/browser/isMobile.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/utils/browser/isMobile.mjs"() {
     init_esm();
     isMobileCall = (_a = isMobile.default) != null ? _a : isMobile;
     isMobile2 = isMobileCall(globalThis.navigator);
   }
 });
 
-// node_modules/pixi.js/lib/accessibility/AccessibilitySystem.mjs
+// ../story-reading/node_modules/pixi.js/lib/accessibility/AccessibilitySystem.mjs
 var KEY_CODE_TAB, DIV_TOUCH_SIZE, DIV_TOUCH_POS_X, DIV_TOUCH_POS_Y, DIV_TOUCH_ZINDEX, DIV_HOOK_SIZE, DIV_HOOK_POS_X, DIV_HOOK_POS_Y, DIV_HOOK_ZINDEX, _AccessibilitySystem, AccessibilitySystem;
 var init_AccessibilitySystem = __esm({
-  "node_modules/pixi.js/lib/accessibility/AccessibilitySystem.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/accessibility/AccessibilitySystem.mjs"() {
     init_CanvasObserver();
     init_FederatedEvent();
     init_Extensions();
@@ -9896,10 +9896,10 @@ var init_AccessibilitySystem = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/accessibility/accessibilityTarget.mjs
+// ../story-reading/node_modules/pixi.js/lib/accessibility/accessibilityTarget.mjs
 var accessibilityTarget;
 var init_accessibilityTarget = __esm({
-  "node_modules/pixi.js/lib/accessibility/accessibilityTarget.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/accessibility/accessibilityTarget.mjs"() {
     "use strict";
     accessibilityTarget = {
       accessible: false,
@@ -9917,9 +9917,9 @@ var init_accessibilityTarget = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/accessibility/init.mjs
+// ../story-reading/node_modules/pixi.js/lib/accessibility/init.mjs
 var init_init = __esm({
-  "node_modules/pixi.js/lib/accessibility/init.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/accessibility/init.mjs"() {
     init_Extensions();
     init_Container();
     init_AccessibilitySystem();
@@ -9929,10 +9929,10 @@ var init_init = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/dom/DOMPipe.mjs
+// ../story-reading/node_modules/pixi.js/lib/dom/DOMPipe.mjs
 var DOMPipe;
 var init_DOMPipe = __esm({
-  "node_modules/pixi.js/lib/dom/DOMPipe.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/dom/DOMPipe.mjs"() {
     init_Extensions();
     init_CanvasObserver();
     DOMPipe = class {
@@ -10039,10 +10039,10 @@ var init_DOMPipe = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/scene/view/ViewContainer.mjs
+// ../story-reading/node_modules/pixi.js/lib/scene/view/ViewContainer.mjs
 var ViewContainer;
 var init_ViewContainer = __esm({
-  "node_modules/pixi.js/lib/scene/view/ViewContainer.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/scene/view/ViewContainer.mjs"() {
     init_Bounds();
     init_Container();
     ViewContainer = class extends Container {
@@ -10167,19 +10167,19 @@ var init_ViewContainer = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/dom/init.mjs
+// ../story-reading/node_modules/pixi.js/lib/dom/init.mjs
 var init_init2 = __esm({
-  "node_modules/pixi.js/lib/dom/init.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/dom/init.mjs"() {
     init_Extensions();
     init_DOMPipe();
     extensions.add(DOMPipe);
   }
 });
 
-// node_modules/pixi.js/lib/events/EventTicker.mjs
+// ../story-reading/node_modules/pixi.js/lib/events/EventTicker.mjs
 var EventsTickerClass, EventsTicker;
 var init_EventTicker = __esm({
-  "node_modules/pixi.js/lib/events/EventTicker.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/events/EventTicker.mjs"() {
     init_const2();
     init_Ticker();
     EventsTickerClass = class {
@@ -10283,10 +10283,10 @@ var init_EventTicker = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/events/FederatedMouseEvent.mjs
+// ../story-reading/node_modules/pixi.js/lib/events/FederatedMouseEvent.mjs
 var FederatedMouseEvent;
 var init_FederatedMouseEvent = __esm({
-  "node_modules/pixi.js/lib/events/FederatedMouseEvent.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/events/FederatedMouseEvent.mjs"() {
     init_Point();
     init_FederatedEvent();
     FederatedMouseEvent = class extends FederatedEvent {
@@ -10424,10 +10424,10 @@ var init_FederatedMouseEvent = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/events/FederatedPointerEvent.mjs
+// ../story-reading/node_modules/pixi.js/lib/events/FederatedPointerEvent.mjs
 var FederatedPointerEvent;
 var init_FederatedPointerEvent = __esm({
-  "node_modules/pixi.js/lib/events/FederatedPointerEvent.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/events/FederatedPointerEvent.mjs"() {
     init_FederatedMouseEvent();
     FederatedPointerEvent = class extends FederatedMouseEvent {
       constructor() {
@@ -10458,10 +10458,10 @@ var init_FederatedPointerEvent = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/events/FederatedWheelEvent.mjs
+// ../story-reading/node_modules/pixi.js/lib/events/FederatedWheelEvent.mjs
 var FederatedWheelEvent;
 var init_FederatedWheelEvent = __esm({
-  "node_modules/pixi.js/lib/events/FederatedWheelEvent.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/events/FederatedWheelEvent.mjs"() {
     init_FederatedMouseEvent();
     FederatedWheelEvent = class extends FederatedMouseEvent {
       constructor() {
@@ -10477,10 +10477,10 @@ var init_FederatedWheelEvent = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/events/EventBoundary.mjs
+// ../story-reading/node_modules/pixi.js/lib/events/EventBoundary.mjs
 var PROPAGATION_LIMIT, tempHitLocation, tempLocalMapping, handlerKeys, captureKeys, EventBoundary;
 var init_EventBoundary = __esm({
-  "node_modules/pixi.js/lib/events/EventBoundary.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/events/EventBoundary.mjs"() {
     init_eventemitter3();
     init_Point();
     init_warn();
@@ -11400,10 +11400,10 @@ var init_EventBoundary = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/events/EventSystem.mjs
+// ../story-reading/node_modules/pixi.js/lib/events/EventSystem.mjs
 var MOUSE_POINTER_ID, TOUCH_TO_POINTER, _EventSystem, EventSystem;
 var init_EventSystem = __esm({
-  "node_modules/pixi.js/lib/events/EventSystem.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/events/EventSystem.mjs"() {
     init_Extensions();
     init_EventBoundary();
     init_EventTicker();
@@ -11990,10 +11990,10 @@ var init_EventSystem = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/events/FederatedEventTarget.mjs
+// ../story-reading/node_modules/pixi.js/lib/events/FederatedEventTarget.mjs
 var FederatedContainer;
 var init_FederatedEventTarget = __esm({
-  "node_modules/pixi.js/lib/events/FederatedEventTarget.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/events/FederatedEventTarget.mjs"() {
     init_EventSystem();
     init_FederatedEvent();
     FederatedContainer = {
@@ -12090,9 +12090,9 @@ var init_FederatedEventTarget = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/events/init.mjs
+// ../story-reading/node_modules/pixi.js/lib/events/init.mjs
 var init_init3 = __esm({
-  "node_modules/pixi.js/lib/events/init.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/events/init.mjs"() {
     init_Extensions();
     init_Container();
     init_EventSystem();
@@ -12102,10 +12102,10 @@ var init_init3 = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/assets/loader/parsers/LoaderParser.mjs
+// ../story-reading/node_modules/pixi.js/lib/assets/loader/parsers/LoaderParser.mjs
 var LoaderParserPriority;
 var init_LoaderParser = __esm({
-  "node_modules/pixi.js/lib/assets/loader/parsers/LoaderParser.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/assets/loader/parsers/LoaderParser.mjs"() {
     "use strict";
     LoaderParserPriority = /* @__PURE__ */ ((LoaderParserPriority2) => {
       LoaderParserPriority2[LoaderParserPriority2["Low"] = 0] = "Low";
@@ -12116,10 +12116,10 @@ var init_LoaderParser = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/environment-browser/BrowserAdapter.mjs
+// ../story-reading/node_modules/pixi.js/lib/environment-browser/BrowserAdapter.mjs
 var BrowserAdapter;
 var init_BrowserAdapter = __esm({
-  "node_modules/pixi.js/lib/environment-browser/BrowserAdapter.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/environment-browser/BrowserAdapter.mjs"() {
     "use strict";
     BrowserAdapter = {
       createCanvas: (width, height) => {
@@ -12146,10 +12146,10 @@ var init_BrowserAdapter = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/environment/adapter.mjs
+// ../story-reading/node_modules/pixi.js/lib/environment/adapter.mjs
 var currentAdapter, DOMAdapter;
 var init_adapter = __esm({
-  "node_modules/pixi.js/lib/environment/adapter.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/environment/adapter.mjs"() {
     init_BrowserAdapter();
     currentAdapter = BrowserAdapter;
     DOMAdapter = {
@@ -12171,7 +12171,7 @@ var init_adapter = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/utils/path.mjs
+// ../story-reading/node_modules/pixi.js/lib/utils/path.mjs
 function assertPath(path2) {
   if (typeof path2 !== "string") {
     throw new TypeError(`Path must be a string. Received ${JSON.stringify(path2)}`);
@@ -12255,7 +12255,7 @@ function normalizeStringPosix(path2, allowAboveRoot) {
 }
 var path;
 var init_path = __esm({
-  "node_modules/pixi.js/lib/utils/path.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/utils/path.mjs"() {
     init_adapter();
     path = {
       /**
@@ -12747,10 +12747,10 @@ var init_path = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/assets/utils/convertToList.mjs
+// ../story-reading/node_modules/pixi.js/lib/assets/utils/convertToList.mjs
 var convertToList;
 var init_convertToList = __esm({
-  "node_modules/pixi.js/lib/assets/utils/convertToList.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/assets/utils/convertToList.mjs"() {
     "use strict";
     convertToList = (input, transform, forceTransform = false) => {
       if (!Array.isArray(input)) {
@@ -12769,7 +12769,7 @@ var init_convertToList = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/assets/utils/createStringVariations.mjs
+// ../story-reading/node_modules/pixi.js/lib/assets/utils/createStringVariations.mjs
 function processX(base, ids, depth, result, tags) {
   const id = ids[depth];
   for (let i2 = 0; i2 < id.length; i2++) {
@@ -12798,27 +12798,27 @@ function createStringVariations(string) {
   return tags;
 }
 var init_createStringVariations = __esm({
-  "node_modules/pixi.js/lib/assets/utils/createStringVariations.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/assets/utils/createStringVariations.mjs"() {
     "use strict";
   }
 });
 
-// node_modules/pixi.js/lib/assets/utils/isSingleItem.mjs
+// ../story-reading/node_modules/pixi.js/lib/assets/utils/isSingleItem.mjs
 var isSingleItem;
 var init_isSingleItem = __esm({
-  "node_modules/pixi.js/lib/assets/utils/isSingleItem.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/assets/utils/isSingleItem.mjs"() {
     "use strict";
     isSingleItem = (item) => !Array.isArray(item);
   }
 });
 
-// node_modules/pixi.js/lib/assets/resolver/Resolver.mjs
+// ../story-reading/node_modules/pixi.js/lib/assets/resolver/Resolver.mjs
 function getUrlExtension(url) {
   return url.split(".").pop().split("?").shift().split("#").shift();
 }
 var Resolver;
 var init_Resolver = __esm({
-  "node_modules/pixi.js/lib/assets/resolver/Resolver.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/assets/resolver/Resolver.mjs"() {
     init_warn();
     init_path();
     init_convertToList();
@@ -13371,10 +13371,10 @@ var init_Resolver = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/assets/utils/copySearchParams.mjs
+// ../story-reading/node_modules/pixi.js/lib/assets/utils/copySearchParams.mjs
 var copySearchParams;
 var init_copySearchParams = __esm({
-  "node_modules/pixi.js/lib/assets/utils/copySearchParams.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/assets/utils/copySearchParams.mjs"() {
     "use strict";
     copySearchParams = (targetUrl, sourceUrl) => {
       const searchParams = sourceUrl.split("?")[1];
@@ -13386,10 +13386,10 @@ var init_copySearchParams = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/spritesheet/Spritesheet.mjs
+// ../story-reading/node_modules/pixi.js/lib/spritesheet/Spritesheet.mjs
 var _Spritesheet, Spritesheet;
 var init_Spritesheet = __esm({
-  "node_modules/pixi.js/lib/spritesheet/Spritesheet.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/spritesheet/Spritesheet.mjs"() {
     init_Rectangle();
     init_TextureSource();
     init_Texture();
@@ -13571,7 +13571,7 @@ var init_Spritesheet = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/spritesheet/spritesheetAsset.mjs
+// ../story-reading/node_modules/pixi.js/lib/spritesheet/spritesheetAsset.mjs
 function getCacheableAssets(keys, asset, ignoreMultiPack) {
   const out2 = {};
   keys.forEach((key) => {
@@ -13591,7 +13591,7 @@ function getCacheableAssets(keys, asset, ignoreMultiPack) {
 }
 var validImages, spritesheetAsset;
 var init_spritesheetAsset = __esm({
-  "node_modules/pixi.js/lib/spritesheet/spritesheetAsset.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/spritesheet/spritesheetAsset.mjs"() {
     init_LoaderParser();
     init_Resolver();
     init_copySearchParams();
@@ -13732,16 +13732,16 @@ var init_spritesheetAsset = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/spritesheet/init.mjs
+// ../story-reading/node_modules/pixi.js/lib/spritesheet/init.mjs
 var init_init4 = __esm({
-  "node_modules/pixi.js/lib/spritesheet/init.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/spritesheet/init.mjs"() {
     init_Extensions();
     init_spritesheetAsset();
     extensions.add(spritesheetAsset);
   }
 });
 
-// node_modules/pixi.js/lib/utils/data/updateQuadBounds.mjs
+// ../story-reading/node_modules/pixi.js/lib/utils/data/updateQuadBounds.mjs
 function updateQuadBounds(bounds, anchor, texture) {
   const { width, height } = texture.orig;
   const trim = texture.trim;
@@ -13760,15 +13760,15 @@ function updateQuadBounds(bounds, anchor, texture) {
   }
 }
 var init_updateQuadBounds = __esm({
-  "node_modules/pixi.js/lib/utils/data/updateQuadBounds.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/utils/data/updateQuadBounds.mjs"() {
     "use strict";
   }
 });
 
-// node_modules/pixi.js/lib/scene/sprite/Sprite.mjs
+// ../story-reading/node_modules/pixi.js/lib/scene/sprite/Sprite.mjs
 var Sprite;
 var init_Sprite = __esm({
-  "node_modules/pixi.js/lib/scene/sprite/Sprite.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/scene/sprite/Sprite.mjs"() {
     init_ObservablePoint();
     init_Texture();
     init_updateQuadBounds();
@@ -14100,7 +14100,7 @@ var init_Sprite = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/mask/utils/addMaskBounds.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/mask/utils/addMaskBounds.mjs
 function addMaskBounds(mask, bounds, skipUpdateTransform) {
   const boundsToMask = tempBounds;
   mask.measurable = true;
@@ -14110,14 +14110,14 @@ function addMaskBounds(mask, bounds, skipUpdateTransform) {
 }
 var tempBounds;
 var init_addMaskBounds = __esm({
-  "node_modules/pixi.js/lib/rendering/mask/utils/addMaskBounds.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/mask/utils/addMaskBounds.mjs"() {
     init_Bounds();
     init_getGlobalBounds();
     tempBounds = new Bounds();
   }
 });
 
-// node_modules/pixi.js/lib/rendering/mask/utils/addMaskLocalBounds.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/mask/utils/addMaskLocalBounds.mjs
 function addMaskLocalBounds(mask, bounds, localRoot) {
   const boundsToMask = boundsPool.get();
   mask.measurable = true;
@@ -14142,17 +14142,17 @@ function getMatrixRelativeToParent(target, root, matrix) {
   return matrix;
 }
 var init_addMaskLocalBounds = __esm({
-  "node_modules/pixi.js/lib/rendering/mask/utils/addMaskLocalBounds.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/mask/utils/addMaskLocalBounds.mjs"() {
     init_getLocalBounds();
     init_matrixAndBoundsPool();
     init_warn();
   }
 });
 
-// node_modules/pixi.js/lib/rendering/mask/alpha/AlphaMask.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/mask/alpha/AlphaMask.mjs
 var AlphaMask;
 var init_AlphaMask = __esm({
-  "node_modules/pixi.js/lib/rendering/mask/alpha/AlphaMask.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/mask/alpha/AlphaMask.mjs"() {
     init_Extensions();
     init_Sprite();
     init_addMaskBounds();
@@ -14202,10 +14202,10 @@ var init_AlphaMask = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/mask/color/ColorMask.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/mask/color/ColorMask.mjs
 var ColorMask;
 var init_ColorMask = __esm({
-  "node_modules/pixi.js/lib/rendering/mask/color/ColorMask.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/mask/color/ColorMask.mjs"() {
     init_Extensions();
     ColorMask = class {
       constructor(options) {
@@ -14228,10 +14228,10 @@ var init_ColorMask = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/mask/stencil/StencilMask.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/mask/stencil/StencilMask.mjs
 var StencilMask;
 var init_StencilMask = __esm({
-  "node_modules/pixi.js/lib/rendering/mask/stencil/StencilMask.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/mask/stencil/StencilMask.mjs"() {
     init_Extensions();
     init_Container();
     init_addMaskBounds();
@@ -14276,10 +14276,10 @@ var init_StencilMask = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/shared/texture/sources/CanvasSource.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/texture/sources/CanvasSource.mjs
 var CanvasSource;
 var init_CanvasSource = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/shared/texture/sources/CanvasSource.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/texture/sources/CanvasSource.mjs"() {
     init_adapter();
     init_Extensions();
     init_TextureSource();
@@ -14339,10 +14339,10 @@ var init_CanvasSource = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/shared/texture/sources/ImageSource.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/texture/sources/ImageSource.mjs
 var ImageSource;
 var init_ImageSource = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/shared/texture/sources/ImageSource.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/texture/sources/ImageSource.mjs"() {
     init_Extensions();
     init_TextureSource();
     ImageSource = class extends TextureSource {
@@ -14359,7 +14359,7 @@ var init_ImageSource = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/utils/browser/detectVideoAlphaMode.mjs
+// ../story-reading/node_modules/pixi.js/lib/utils/browser/detectVideoAlphaMode.mjs
 async function detectVideoAlphaMode() {
   promise != null ? promise : promise = (async () => {
     var _a2;
@@ -14406,15 +14406,15 @@ async function detectVideoAlphaMode() {
 }
 var promise;
 var init_detectVideoAlphaMode = __esm({
-  "node_modules/pixi.js/lib/utils/browser/detectVideoAlphaMode.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/utils/browser/detectVideoAlphaMode.mjs"() {
     init_adapter();
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/shared/texture/sources/VideoSource.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/texture/sources/VideoSource.mjs
 var _VideoSource, VideoSource;
 var init_VideoSource = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/shared/texture/sources/VideoSource.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/texture/sources/VideoSource.mjs"() {
     init_Extensions();
     init_Ticker();
     init_detectVideoAlphaMode();
@@ -14740,10 +14740,10 @@ var init_VideoSource = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/assets/cache/Cache.mjs
+// ../story-reading/node_modules/pixi.js/lib/assets/cache/Cache.mjs
 var CacheClass, Cache;
 var init_Cache = __esm({
-  "node_modules/pixi.js/lib/assets/cache/Cache.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/assets/cache/Cache.mjs"() {
     init_warn();
     init_convertToList();
     CacheClass = class {
@@ -14844,7 +14844,7 @@ var init_Cache = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/shared/texture/utils/textureFrom.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/texture/utils/textureFrom.mjs
 function textureSourceFrom(options = {}) {
   const hasResource = options && options.resource;
   const res = hasResource ? options.resource : options;
@@ -14885,7 +14885,7 @@ function textureFrom(id, skipCache = false) {
 }
 var sources;
 var init_textureFrom = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/shared/texture/utils/textureFrom.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/texture/utils/textureFrom.mjs"() {
     init_Cache();
     init_Extensions();
     init_TextureSource();
@@ -14897,9 +14897,9 @@ var init_textureFrom = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/init.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/init.mjs
 var init_init5 = __esm({
-  "node_modules/pixi.js/lib/rendering/init.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/init.mjs"() {
     init_Extensions();
     init_AlphaMask();
     init_ColorMask();
@@ -14921,7 +14921,7 @@ var init_init5 = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/canvas/utils/canUseNewCanvasBlendModes.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/canvas/utils/canUseNewCanvasBlendModes.mjs
 function createColoredCanvas(color) {
   const canvas = DOMAdapter.get().createCanvas(6, 1);
   const context2 = canvas.getContext("2d");
@@ -14955,15 +14955,15 @@ function canUseNewCanvasBlendModes() {
 }
 var canUseNewCanvasBlendModesValue;
 var init_canUseNewCanvasBlendModes = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/canvas/utils/canUseNewCanvasBlendModes.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/canvas/utils/canUseNewCanvasBlendModes.mjs"() {
     init_adapter();
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/canvas/utils/canvasUtils.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/canvas/utils/canvasUtils.mjs
 var canvasUtils;
 var init_canvasUtils = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/canvas/utils/canvasUtils.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/canvas/utils/canvasUtils.mjs"() {
     init_Color();
     init_adapter();
     init_groupD8();
@@ -15303,13 +15303,13 @@ var init_canvasUtils = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/shared/texture/CanvasPool.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/texture/CanvasPool.mjs
 function bucketKey2(width, height) {
   return (width << 17) + (height << 2);
 }
 var maxKeyDimension2, CanvasPoolClass, CanvasPool;
 var init_CanvasPool = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/shared/texture/CanvasPool.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/texture/CanvasPool.mjs"() {
     init_adapter();
     init_pow2();
     init_deprecation();
@@ -15457,7 +15457,7 @@ var init_CanvasPool = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/maths/misc/getOrientationOfPoints.mjs
+// ../story-reading/node_modules/pixi.js/lib/maths/misc/getOrientationOfPoints.mjs
 function getOrientationOfPoints(points) {
   const m2 = points.length;
   if (m2 < 6) {
@@ -15477,12 +15477,12 @@ function getOrientationOfPoints(points) {
   return 1;
 }
 var init_getOrientationOfPoints = __esm({
-  "node_modules/pixi.js/lib/maths/misc/getOrientationOfPoints.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/maths/misc/getOrientationOfPoints.mjs"() {
     "use strict";
   }
 });
 
-// node_modules/pixi.js/lib/maths/misc/squaredDistanceToLineSegment.mjs
+// ../story-reading/node_modules/pixi.js/lib/maths/misc/squaredDistanceToLineSegment.mjs
 function squaredDistanceToLineSegment(x2, y2, x1, y1, x22, y22) {
   const a2 = x2 - x1;
   const b2 = y2 - y1;
@@ -15511,12 +15511,12 @@ function squaredDistanceToLineSegment(x2, y2, x1, y1, x22, y22) {
   return dx * dx + dy * dy;
 }
 var init_squaredDistanceToLineSegment = __esm({
-  "node_modules/pixi.js/lib/maths/misc/squaredDistanceToLineSegment.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/maths/misc/squaredDistanceToLineSegment.mjs"() {
     "use strict";
   }
 });
 
-// node_modules/pixi.js/lib/maths/point/pointInTriangle.mjs
+// ../story-reading/node_modules/pixi.js/lib/maths/point/pointInTriangle.mjs
 function pointInTriangle(px, py, x1, y1, x2, y2, x3, y3) {
   const v2x = x3 - x1;
   const v2y = y3 - y1;
@@ -15535,15 +15535,15 @@ function pointInTriangle(px, py, x1, y1, x2, y2, x3, y3) {
   return u2 >= 0 && v2 >= 0 && u2 + v2 < 1;
 }
 var init_pointInTriangle = __esm({
-  "node_modules/pixi.js/lib/maths/point/pointInTriangle.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/maths/point/pointInTriangle.mjs"() {
     "use strict";
   }
 });
 
-// node_modules/pixi.js/lib/maths/shapes/Circle.mjs
+// ../story-reading/node_modules/pixi.js/lib/maths/shapes/Circle.mjs
 var Circle;
 var init_Circle = __esm({
-  "node_modules/pixi.js/lib/maths/shapes/Circle.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/maths/shapes/Circle.mjs"() {
     init_Rectangle();
     Circle = class _Circle {
       /**
@@ -15715,10 +15715,10 @@ var init_Circle = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/maths/shapes/Ellipse.mjs
+// ../story-reading/node_modules/pixi.js/lib/maths/shapes/Ellipse.mjs
 var Ellipse;
 var init_Ellipse = __esm({
-  "node_modules/pixi.js/lib/maths/shapes/Ellipse.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/maths/shapes/Ellipse.mjs"() {
     init_Rectangle();
     Ellipse = class _Ellipse {
       /**
@@ -15909,10 +15909,10 @@ var init_Ellipse = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/maths/shapes/Polygon.mjs
+// ../story-reading/node_modules/pixi.js/lib/maths/shapes/Polygon.mjs
 var tempRect, tempRect2, Polygon;
 var init_Polygon = __esm({
-  "node_modules/pixi.js/lib/maths/shapes/Polygon.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/maths/shapes/Polygon.mjs"() {
     init_deprecation();
     init_getOrientationOfPoints();
     init_squaredDistanceToLineSegment();
@@ -16269,10 +16269,10 @@ var init_Polygon = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/maths/shapes/RoundedRectangle.mjs
+// ../story-reading/node_modules/pixi.js/lib/maths/shapes/RoundedRectangle.mjs
 var isCornerWithinStroke, RoundedRectangle;
 var init_RoundedRectangle = __esm({
-  "node_modules/pixi.js/lib/maths/shapes/RoundedRectangle.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/maths/shapes/RoundedRectangle.mjs"() {
     init_Rectangle();
     isCornerWithinStroke = (pX, pY, cornerX, cornerY, radius, strokeWidthInner, strokeWidthOuter) => {
       const dx = pX - cornerX;
@@ -16532,7 +16532,7 @@ var init_RoundedRectangle = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/scene/container/bounds/getRenderableBounds.mjs
+// ../story-reading/node_modules/pixi.js/lib/scene/container/bounds/getRenderableBounds.mjs
 function getGlobalRenderableBounds(renderables, bounds) {
   var _a2;
   bounds.clear();
@@ -16557,13 +16557,13 @@ function getGlobalRenderableBounds(renderables, bounds) {
 }
 var tempProjectionMatrix;
 var init_getRenderableBounds = __esm({
-  "node_modules/pixi.js/lib/scene/container/bounds/getRenderableBounds.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/scene/container/bounds/getRenderableBounds.mjs"() {
     init_Matrix();
     tempProjectionMatrix = new Matrix();
   }
 });
 
-// node_modules/pixi.js/lib/scene/text/utils/getPo2TextureFromSource.mjs
+// ../story-reading/node_modules/pixi.js/lib/scene/text/utils/getPo2TextureFromSource.mjs
 function getPo2TextureFromSource(image, width, height, resolution, autoGenerateMipmaps = false, scaleMode) {
   const bounds = tempBounds2;
   bounds.minX = 0;
@@ -16588,20 +16588,20 @@ function getPo2TextureFromSource(image, width, height, resolution, autoGenerateM
 }
 var tempBounds2;
 var init_getPo2TextureFromSource = __esm({
-  "node_modules/pixi.js/lib/scene/text/utils/getPo2TextureFromSource.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/scene/text/utils/getPo2TextureFromSource.mjs"() {
     init_TexturePool();
     init_Bounds();
     tempBounds2 = new Bounds();
   }
 });
 
-// node_modules/pixi.js/lib/filters/CanvasFilterSystem.mjs
+// ../story-reading/node_modules/pixi.js/lib/filters/CanvasFilterSystem.mjs
 function isCanvasFilterCapable(filter) {
   return typeof filter.getCanvasFilterString === "function";
 }
 var CanvasFilterFrame, CanvasFilterSystem;
 var init_CanvasFilterSystem = __esm({
-  "node_modules/pixi.js/lib/filters/CanvasFilterSystem.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/filters/CanvasFilterSystem.mjs"() {
     init_Extensions();
     init_canvasUtils();
     init_CanvasPool();
@@ -16854,10 +16854,10 @@ var init_CanvasFilterSystem = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/filters/FilterPipe.mjs
+// ../story-reading/node_modules/pixi.js/lib/filters/FilterPipe.mjs
 var FilterPipe;
 var init_FilterPipe = __esm({
-  "node_modules/pixi.js/lib/filters/FilterPipe.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/filters/FilterPipe.mjs"() {
     init_Extensions();
     FilterPipe = class {
       constructor(renderer) {
@@ -16904,7 +16904,7 @@ var init_FilterPipe = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/shared/utils/createIdFromString.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/utils/createIdFromString.mjs
 function createIdFromString(value, groupId) {
   let id = idHash2[value];
   if (id === void 0) {
@@ -16917,24 +16917,24 @@ function createIdFromString(value, groupId) {
 }
 var idCounts, idHash2;
 var init_createIdFromString = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/shared/utils/createIdFromString.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/utils/createIdFromString.mjs"() {
     "use strict";
     idCounts = /* @__PURE__ */ Object.create(null);
     idHash2 = /* @__PURE__ */ Object.create(null);
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/shared/shader/utils/stripShaderComments.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/shader/utils/stripShaderComments.mjs
 function stripShaderComments(source3) {
   return source3.replace(/\/\*[\s\S]*?\*\/|\/\/.*$/gm, "");
 }
 var init_stripShaderComments = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/shared/shader/utils/stripShaderComments.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/shader/utils/stripShaderComments.mjs"() {
     "use strict";
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/gl/shader/program/extractFragmentOutputMaskFromGlProgram.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/shader/program/extractFragmentOutputMaskFromGlProgram.mjs
 function extractFragmentOutputMaskFromGlProgram(fragment3) {
   if (!fragment3.includes("#version 300 es")) return fragment3.includes("gl_FragData") ? null : 1;
   const clean = stripShaderComments(fragment3);
@@ -16951,7 +16951,7 @@ function extractFragmentOutputMaskFromGlProgram(fragment3) {
 }
 var OUTPUT_REGEX;
 var init_extractFragmentOutputMaskFromGlProgram = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/gl/shader/program/extractFragmentOutputMaskFromGlProgram.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/shader/program/extractFragmentOutputMaskFromGlProgram.mjs"() {
     init_stripShaderComments();
     OUTPUT_REGEX = new RegExp(
       "(?:layout\\s*\\(\\s*location\\s*=\\s*(\\d+)\\s*\\)\\s*)?\\bout\\s+(?:(?:highp|mediump|lowp)\\s+)?\\w+\\s+\\w+\\s*(?:\\[\\s*(\\d+)\\s*\\])?\\s*;",
@@ -16961,7 +16961,7 @@ var init_extractFragmentOutputMaskFromGlProgram = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/gl/shader/program/getTestContext.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/shader/program/getTestContext.mjs
 function getTestContext() {
   if (!context || (context == null ? void 0 : context.isContextLost())) {
     const canvas = DOMAdapter.get().createCanvas();
@@ -16971,12 +16971,12 @@ function getTestContext() {
 }
 var context;
 var init_getTestContext = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/gl/shader/program/getTestContext.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/shader/program/getTestContext.mjs"() {
     init_adapter();
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/gl/shader/program/getMaxFragmentPrecision.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/shader/program/getMaxFragmentPrecision.mjs
 function getMaxFragmentPrecision() {
   if (!maxFragmentPrecision) {
     maxFragmentPrecision = "mediump";
@@ -16992,12 +16992,12 @@ function getMaxFragmentPrecision() {
 }
 var maxFragmentPrecision;
 var init_getMaxFragmentPrecision = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/gl/shader/program/getMaxFragmentPrecision.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/shader/program/getMaxFragmentPrecision.mjs"() {
     init_getTestContext();
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/gl/shader/program/preprocessors/addProgramDefines.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/shader/program/preprocessors/addProgramDefines.mjs
 function addProgramDefines(src, isES300, isFragment) {
   if (isES300) return src;
   if (isFragment) {
@@ -17022,12 +17022,12 @@ function addProgramDefines(src, isES300, isFragment) {
         `;
 }
 var init_addProgramDefines = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/gl/shader/program/preprocessors/addProgramDefines.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/shader/program/preprocessors/addProgramDefines.mjs"() {
     "use strict";
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/gl/shader/program/preprocessors/ensurePrecision.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/shader/program/preprocessors/ensurePrecision.mjs
 function ensurePrecision(src, options, isFragment) {
   const maxSupportedPrecision = isFragment ? options.maxSupportedFragmentPrecision : options.maxSupportedVertexPrecision;
   if (src.substring(0, 9) !== "precision") {
@@ -17058,7 +17058,7 @@ function ensureSamplerPrecision(src, dataPrecision) {
 }
 var unqualifiedSamplerPattern, declaredSamplerPattern, defaultSamplerPrecisions;
 var init_ensurePrecision = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/gl/shader/program/preprocessors/ensurePrecision.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/shader/program/preprocessors/ensurePrecision.mjs"() {
     "use strict";
     unqualifiedSamplerPattern = /\buniform\s+([iu]?sampler\w+)/g;
     declaredSamplerPattern = /\bprecision\s+\w+\s+([iu]?sampler\w+)\s*;/g;
@@ -17069,19 +17069,19 @@ var init_ensurePrecision = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/gl/shader/program/preprocessors/insertVersion.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/shader/program/preprocessors/insertVersion.mjs
 function insertVersion(src, isES300) {
   if (!isES300) return src;
   return `#version 300 es
 ${src}`;
 }
 var init_insertVersion = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/gl/shader/program/preprocessors/insertVersion.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/shader/program/preprocessors/insertVersion.mjs"() {
     "use strict";
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/gl/shader/program/preprocessors/setProgramName.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/shader/program/preprocessors/setProgramName.mjs
 function setProgramName(src, { name = `pixi-program` }, isFragment = true) {
   name = name.replace(/\s+/g, "-");
   name += isFragment ? "-fragment" : "-vertex";
@@ -17099,28 +17099,28 @@ ${src}`;
 }
 var fragmentNameCache, VertexNameCache;
 var init_setProgramName = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/gl/shader/program/preprocessors/setProgramName.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/shader/program/preprocessors/setProgramName.mjs"() {
     "use strict";
     fragmentNameCache = {};
     VertexNameCache = {};
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/gl/shader/program/preprocessors/stripVersion.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/shader/program/preprocessors/stripVersion.mjs
 function stripVersion(src, isES300) {
   if (!isES300) return src;
   return src.replace("#version 300 es", "");
 }
 var init_stripVersion = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/gl/shader/program/preprocessors/stripVersion.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/shader/program/preprocessors/stripVersion.mjs"() {
     "use strict";
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/gl/shader/GlProgram.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/shader/GlProgram.mjs
 var processes, programCache, _GlProgram, GlProgram;
 var init_GlProgram = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/gl/shader/GlProgram.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/shader/GlProgram.mjs"() {
     init_createIdFromString();
     init_extractFragmentOutputMaskFromGlProgram();
     init_getMaxFragmentPrecision();
@@ -17222,14 +17222,14 @@ var init_GlProgram = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/shared/geometry/utils/getAttributeInfoFromFormat.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/geometry/utils/getAttributeInfoFromFormat.mjs
 function getAttributeInfoFromFormat(format) {
   var _a2;
   return (_a2 = attributeFormatData[format]) != null ? _a2 : attributeFormatData.float32;
 }
 var attributeFormatData;
 var init_getAttributeInfoFromFormat = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/shared/geometry/utils/getAttributeInfoFromFormat.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/geometry/utils/getAttributeInfoFromFormat.mjs"() {
     "use strict";
     attributeFormatData = {
       uint8x2: { size: 2, stride: 2, normalised: false },
@@ -17266,7 +17266,7 @@ var init_getAttributeInfoFromFormat = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/gpu/shader/utils/extractAttributesFromGpuProgram.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/gpu/shader/utils/extractAttributesFromGpuProgram.mjs
 function parseLocations(str3, results) {
   var _a2;
   let match;
@@ -17311,7 +17311,7 @@ function extractAttributesFromGpuProgram({ source: source3, entryPoint }) {
 }
 var WGSL_TO_VERTEX_TYPES, LOCATION_REGEX;
 var init_extractAttributesFromGpuProgram = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/gpu/shader/utils/extractAttributesFromGpuProgram.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/gpu/shader/utils/extractAttributesFromGpuProgram.mjs"() {
     init_getAttributeInfoFromFormat();
     init_stripShaderComments();
     WGSL_TO_VERTEX_TYPES = {
@@ -17345,7 +17345,7 @@ var init_extractAttributesFromGpuProgram = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/gpu/shader/utils/extractFragmentOutputMaskFromGpuProgram.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/gpu/shader/utils/extractFragmentOutputMaskFromGpuProgram.mjs
 function locationMask(declarations) {
   let mask = 0;
   let match;
@@ -17380,13 +17380,13 @@ function extractFragmentOutputMaskFromGpuProgram({ source: source3, entryPoint }
 }
 var LOCATION_REGEX2;
 var init_extractFragmentOutputMaskFromGpuProgram = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/gpu/shader/utils/extractFragmentOutputMaskFromGpuProgram.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/gpu/shader/utils/extractFragmentOutputMaskFromGpuProgram.mjs"() {
     init_stripShaderComments();
     LOCATION_REGEX2 = /@location\(\s*(\d+)\s*\)/g;
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/gpu/shader/utils/extractStructAndGroups.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/gpu/shader/utils/extractStructAndGroups.mjs
 function extractStructAndGroups(wgsl) {
   var _a2, _b, _c;
   const linePattern = /(^|[^/])@(group|binding)\(\d+\)[^;]+;/g;
@@ -17444,15 +17444,15 @@ function extractStructAndGroups(wgsl) {
   };
 }
 var init_extractStructAndGroups = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/gpu/shader/utils/extractStructAndGroups.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/gpu/shader/utils/extractStructAndGroups.mjs"() {
     "use strict";
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/shared/shader/const.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/shader/const.mjs
 var ShaderStage;
 var init_const3 = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/shared/shader/const.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/shader/const.mjs"() {
     "use strict";
     ShaderStage = /* @__PURE__ */ ((ShaderStage2) => {
       ShaderStage2[ShaderStage2["VERTEX"] = 1] = "VERTEX";
@@ -17463,7 +17463,7 @@ var init_const3 = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/gpu/shader/utils/generateGpuLayoutGroups.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/gpu/shader/utils/generateGpuLayoutGroups.mjs
 function getTextureSampleType(type) {
   if (type.endsWith("<u32>")) {
     return "uint";
@@ -17580,12 +17580,12 @@ function generateGpuLayoutGroups({ groups }) {
   return layout;
 }
 var init_generateGpuLayoutGroups = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/gpu/shader/utils/generateGpuLayoutGroups.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/gpu/shader/utils/generateGpuLayoutGroups.mjs"() {
     init_const3();
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/gpu/shader/utils/generateLayoutHash.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/gpu/shader/utils/generateLayoutHash.mjs
 function generateLayoutHash({ groups }) {
   const layout = [];
   for (let i2 = 0; i2 < groups.length; i2++) {
@@ -17598,12 +17598,12 @@ function generateLayoutHash({ groups }) {
   return layout;
 }
 var init_generateLayoutHash = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/gpu/shader/utils/generateLayoutHash.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/gpu/shader/utils/generateLayoutHash.mjs"() {
     "use strict";
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/gpu/shader/utils/removeStructAndGroupDuplicates.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/gpu/shader/utils/removeStructAndGroupDuplicates.mjs
 function removeStructAndGroupDuplicates(vertexStructsAndGroups, fragmentStructsAndGroups) {
   const structNameSet = /* @__PURE__ */ new Set();
   const dupeGroupKeySet = /* @__PURE__ */ new Set();
@@ -17625,15 +17625,15 @@ function removeStructAndGroupDuplicates(vertexStructsAndGroups, fragmentStructsA
   return { structs, groups };
 }
 var init_removeStructAndGroupDuplicates = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/gpu/shader/utils/removeStructAndGroupDuplicates.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/gpu/shader/utils/removeStructAndGroupDuplicates.mjs"() {
     "use strict";
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/gpu/shader/GpuProgram.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/gpu/shader/GpuProgram.mjs
 var programCache2, GpuProgram;
 var init_GpuProgram = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/gpu/shader/GpuProgram.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/gpu/shader/GpuProgram.mjs"() {
     init_createIdFromString();
     init_extractAttributesFromGpuProgram();
     init_extractFragmentOutputMaskFromGpuProgram();
@@ -17720,7 +17720,7 @@ var init_GpuProgram = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/gpu/shader/BindGroup.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/gpu/shader/BindGroup.mjs
 function mixLow(binding, id) {
   let h2 = Math.imul(id + 2654435769, 2246822507) ^ Math.imul(binding + 1, 3266489909);
   h2 ^= h2 >>> 16;
@@ -17739,7 +17739,7 @@ function mixHigh(binding, id) {
 }
 var BindGroup;
 var init_BindGroup = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/gpu/shader/BindGroup.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/gpu/shader/BindGroup.mjs"() {
     init_warn();
     BindGroup = class {
       /**
@@ -17914,10 +17914,10 @@ var init_BindGroup = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/types.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/types.mjs
 var RendererType;
 var init_types = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/types.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/types.mjs"() {
     "use strict";
     RendererType = /* @__PURE__ */ ((RendererType2) => {
       RendererType2[RendererType2["WEBGL"] = 1] = "WEBGL";
@@ -17929,10 +17929,10 @@ var init_types = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/shared/shader/ShaderOverrides.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/shader/ShaderOverrides.mjs
 var ShaderOverrides;
 var init_ShaderOverrides = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/shared/shader/ShaderOverrides.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/shader/ShaderOverrides.mjs"() {
     init_createIdFromString();
     ShaderOverrides = class _ShaderOverrides {
       /**
@@ -17959,10 +17959,10 @@ var init_ShaderOverrides = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/shared/shader/types.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/shader/types.mjs
 var UNIFORM_TYPES_VALUES, UNIFORM_TYPES_MAP;
 var init_types2 = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/shared/shader/types.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/shader/types.mjs"() {
     "use strict";
     UNIFORM_TYPES_VALUES = [
       "f32",
@@ -17994,7 +17994,7 @@ var init_types2 = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/shared/shader/utils/getDefaultUniformValue.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/shader/utils/getDefaultUniformValue.mjs
 function getDefaultUniformValue(type, size) {
   switch (type) {
     case "f32":
@@ -18047,15 +18047,15 @@ function getDefaultUniformValue(type, size) {
   return null;
 }
 var init_getDefaultUniformValue = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/shared/shader/utils/getDefaultUniformValue.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/shader/utils/getDefaultUniformValue.mjs"() {
     "use strict";
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/shared/shader/UniformGroup.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/shader/UniformGroup.mjs
 var _UniformGroup, UniformGroup;
 var init_UniformGroup = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/shared/shader/UniformGroup.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/shader/UniformGroup.mjs"() {
     init_eventemitter3();
     init_uid();
     init_createIdFromString();
@@ -18155,10 +18155,10 @@ var init_UniformGroup = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/shared/shader/Shader.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/shader/Shader.mjs
 var Shader;
 var init_Shader = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/shared/shader/Shader.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/shader/Shader.mjs"() {
     init_eventemitter3();
     init_uid();
     init_warn();
@@ -18347,10 +18347,10 @@ var init_Shader = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/shared/state/State.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/state/State.mjs
 var blendModeIds, STATE_BITS, BLEND, OFFSET, CULLING, DEPTH_TEST, WINDING, DEPTH_MASK, _State, State;
 var init_State = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/shared/state/State.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/state/State.mjs"() {
     "use strict";
     blendModeIds = {
       normal: 0,
@@ -18513,10 +18513,10 @@ var init_State = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/filters/Filter.mjs
+// ../story-reading/node_modules/pixi.js/lib/filters/Filter.mjs
 var _Filter, Filter;
 var init_Filter = __esm({
-  "node_modules/pixi.js/lib/filters/Filter.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/filters/Filter.mjs"() {
     init_GlProgram();
     init_GpuProgram();
     init_Shader();
@@ -18600,34 +18600,34 @@ var init_Filter = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/filters/defaults/defaultFilter.vert.mjs
+// ../story-reading/node_modules/pixi.js/lib/filters/defaults/defaultFilter.vert.mjs
 var vertex;
 var init_defaultFilter_vert = __esm({
-  "node_modules/pixi.js/lib/filters/defaults/defaultFilter.vert.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/filters/defaults/defaultFilter.vert.mjs"() {
     vertex = "in vec2 aPosition;\nout vec2 vTextureCoord;\n\nuniform vec4 uInputSize;\nuniform vec4 uOutputFrame;\nuniform vec4 uOutputTexture;\n\nvec4 filterVertexPosition( void )\n{\n    vec2 position = aPosition * uOutputFrame.zw + uOutputFrame.xy;\n    \n    position.x = position.x * (2.0 / uOutputTexture.x) - 1.0;\n    position.y = position.y * (2.0*uOutputTexture.z / uOutputTexture.y) - uOutputTexture.z;\n\n    return vec4(position, 0.0, 1.0);\n}\n\nvec2 filterTextureCoord( void )\n{\n    return aPosition * (uOutputFrame.zw * uInputSize.zw);\n}\n\nvoid main(void)\n{\n    gl_Position = filterVertexPosition();\n    vTextureCoord = filterTextureCoord();\n}\n";
   }
 });
 
-// node_modules/pixi.js/lib/filters/defaults/passthrough/passthrough.frag.mjs
+// ../story-reading/node_modules/pixi.js/lib/filters/defaults/passthrough/passthrough.frag.mjs
 var fragment;
 var init_passthrough_frag = __esm({
-  "node_modules/pixi.js/lib/filters/defaults/passthrough/passthrough.frag.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/filters/defaults/passthrough/passthrough.frag.mjs"() {
     fragment = "in vec2 vTextureCoord;\nout vec4 finalColor;\nuniform sampler2D uTexture;\nvoid main() {\n    finalColor = texture(uTexture, vTextureCoord);\n}\n";
   }
 });
 
-// node_modules/pixi.js/lib/filters/defaults/passthrough/passthrough.wgsl.mjs
+// ../story-reading/node_modules/pixi.js/lib/filters/defaults/passthrough/passthrough.wgsl.mjs
 var source;
 var init_passthrough_wgsl = __esm({
-  "node_modules/pixi.js/lib/filters/defaults/passthrough/passthrough.wgsl.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/filters/defaults/passthrough/passthrough.wgsl.mjs"() {
     source = "struct GlobalFilterUniforms {\n  uInputSize: vec4<f32>,\n  uInputPixel: vec4<f32>,\n  uInputClamp: vec4<f32>,\n  uOutputFrame: vec4<f32>,\n  uGlobalFrame: vec4<f32>,\n  uOutputTexture: vec4<f32>,\n};\n\n@group(0) @binding(0) var <uniform> gfu: GlobalFilterUniforms;\n@group(0) @binding(1) var uTexture: texture_2d<f32>;\n@group(0) @binding(2) var uSampler: sampler;\n\nstruct VSOutput {\n  @builtin(position) position: vec4<f32>,\n  @location(0) uv: vec2<f32>\n};\n\nfn filterVertexPosition(aPosition: vec2<f32>) -> vec4<f32>\n{\n    var position = aPosition * gfu.uOutputFrame.zw + gfu.uOutputFrame.xy;\n\n    position.x = position.x * (2.0 / gfu.uOutputTexture.x) - 1.0;\n    position.y = position.y * (2.0 * gfu.uOutputTexture.z / gfu.uOutputTexture.y) - gfu.uOutputTexture.z;\n\n    return vec4(position, 0.0, 1.0);\n}\n\nfn filterTextureCoord(aPosition: vec2<f32>) -> vec2<f32>\n{\n    return aPosition * (gfu.uOutputFrame.zw * gfu.uInputSize.zw);\n}\n\n@vertex\nfn mainVertex(\n  @location(0) aPosition: vec2<f32>,\n) -> VSOutput {\n  return VSOutput(\n   filterVertexPosition(aPosition),\n   filterTextureCoord(aPosition)\n  );\n}\n\n@fragment\nfn mainFragment(\n  @location(0) uv: vec2<f32>,\n) -> @location(0) vec4<f32> {\n    return textureSample(uTexture, uSampler, uv);\n}\n";
   }
 });
 
-// node_modules/pixi.js/lib/filters/defaults/passthrough/PassthroughFilter.mjs
+// ../story-reading/node_modules/pixi.js/lib/filters/defaults/passthrough/PassthroughFilter.mjs
 var PassthroughFilter;
 var init_PassthroughFilter = __esm({
-  "node_modules/pixi.js/lib/filters/defaults/passthrough/PassthroughFilter.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/filters/defaults/passthrough/PassthroughFilter.mjs"() {
     init_GlProgram();
     init_GpuProgram();
     init_Filter();
@@ -18655,10 +18655,10 @@ var init_PassthroughFilter = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/shared/buffer/const.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/buffer/const.mjs
 var BufferUsage;
 var init_const4 = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/shared/buffer/const.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/buffer/const.mjs"() {
     "use strict";
     BufferUsage = /* @__PURE__ */ ((BufferUsage2) => {
       BufferUsage2[BufferUsage2["MAP_READ"] = 1] = "MAP_READ";
@@ -18677,10 +18677,10 @@ var init_const4 = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/shared/buffer/Buffer.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/buffer/Buffer.mjs
 var Buffer2;
 var init_Buffer = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/shared/buffer/Buffer.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/buffer/Buffer.mjs"() {
     init_eventemitter3();
     init_uid();
     init_const4();
@@ -18812,7 +18812,7 @@ var init_Buffer = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/shared/geometry/utils/ensureIsBuffer.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/geometry/utils/ensureIsBuffer.mjs
 function ensureIsBuffer(buffer, index) {
   if (!(buffer instanceof Buffer2)) {
     let usage = index ? BufferUsage.INDEX : BufferUsage.VERTEX;
@@ -18834,13 +18834,13 @@ function ensureIsBuffer(buffer, index) {
   return buffer;
 }
 var init_ensureIsBuffer = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/shared/geometry/utils/ensureIsBuffer.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/geometry/utils/ensureIsBuffer.mjs"() {
     init_Buffer();
     init_const4();
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/shared/geometry/utils/getGeometryBounds.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/geometry/utils/getGeometryBounds.mjs
 function getGeometryBounds(geometry, attributeId, bounds) {
   const attribute = geometry.getAttribute(attributeId);
   if (!attribute) {
@@ -18873,12 +18873,12 @@ function getGeometryBounds(geometry, attributeId, bounds) {
   return bounds;
 }
 var init_getGeometryBounds = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/shared/geometry/utils/getGeometryBounds.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/geometry/utils/getGeometryBounds.mjs"() {
     "use strict";
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/shared/geometry/Geometry.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/geometry/Geometry.mjs
 function ensureIsAttribute(attribute) {
   if (attribute instanceof Buffer2 || Array.isArray(attribute) || attribute.BYTES_PER_ELEMENT) {
     attribute = {
@@ -18890,7 +18890,7 @@ function ensureIsAttribute(attribute) {
 }
 var Geometry;
 var init_Geometry = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/shared/geometry/Geometry.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/geometry/Geometry.mjs"() {
     init_eventemitter3();
     init_Bounds();
     init_uid();
@@ -19048,10 +19048,10 @@ var init_Geometry = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/filters/FilterSystem.mjs
+// ../story-reading/node_modules/pixi.js/lib/filters/FilterSystem.mjs
 var quadGeometry, FilterData, FilterSystem;
 var init_FilterSystem = __esm({
-  "node_modules/pixi.js/lib/filters/FilterSystem.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/filters/FilterSystem.mjs"() {
     init_Extensions();
     init_PassthroughFilter();
     init_Matrix();
@@ -19627,9 +19627,9 @@ var init_FilterSystem = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/filters/init.mjs
+// ../story-reading/node_modules/pixi.js/lib/filters/init.mjs
 var init_init6 = __esm({
-  "node_modules/pixi.js/lib/filters/init.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/filters/init.mjs"() {
     init_Extensions();
     init_CanvasFilterSystem();
     init_FilterPipe();
@@ -19639,10 +19639,10 @@ var init_init6 = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/environment-browser/browserAll.mjs
+// ../story-reading/node_modules/pixi.js/lib/environment-browser/browserAll.mjs
 var browserAll_exports = {};
 var init_browserAll = __esm({
-  "node_modules/pixi.js/lib/environment-browser/browserAll.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/environment-browser/browserAll.mjs"() {
     init_init();
     init_init2();
     init_init3();
@@ -19652,17 +19652,17 @@ var init_browserAll = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/environment-webworker/webworkerAll.mjs
+// ../story-reading/node_modules/pixi.js/lib/environment-webworker/webworkerAll.mjs
 var webworkerAll_exports = {};
 var init_webworkerAll = __esm({
-  "node_modules/pixi.js/lib/environment-webworker/webworkerAll.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/environment-webworker/webworkerAll.mjs"() {
     init_init4();
     init_init5();
     init_init6();
   }
 });
 
-// node_modules/pixi.js/lib/environment/autoDetectEnvironment.mjs
+// ../story-reading/node_modules/pixi.js/lib/environment/autoDetectEnvironment.mjs
 async function loadEnvironmentExtensions(skip) {
   if (skip) return;
   for (let i2 = 0; i2 < environments.length; i2++) {
@@ -19675,14 +19675,14 @@ async function loadEnvironmentExtensions(skip) {
 }
 var environments;
 var init_autoDetectEnvironment = __esm({
-  "node_modules/pixi.js/lib/environment/autoDetectEnvironment.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/environment/autoDetectEnvironment.mjs"() {
     init_Extensions();
     environments = [];
     extensions.handleByNamedList(ExtensionType.Environment, environments);
   }
 });
 
-// node_modules/pixi.js/lib/utils/browser/unsafeEvalSupported.mjs
+// ../story-reading/node_modules/pixi.js/lib/utils/browser/unsafeEvalSupported.mjs
 function unsafeEvalSupported() {
   if (typeof unsafeEval === "boolean") {
     return unsafeEval;
@@ -19697,12 +19697,12 @@ function unsafeEvalSupported() {
 }
 var unsafeEval;
 var init_unsafeEvalSupported = __esm({
-  "node_modules/pixi.js/lib/utils/browser/unsafeEvalSupported.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/utils/browser/unsafeEvalSupported.mjs"() {
     "use strict";
   }
 });
 
-// node_modules/earcut/src/earcut.js
+// ../story-reading/node_modules/earcut/src/earcut.js
 function earcut(data, holeIndices, dim = 2) {
   const hasHoles = holeIndices && holeIndices.length;
   const outerLen = hasHoles ? holeIndices[0] * dim : data.length;
@@ -20223,7 +20223,7 @@ function signedArea(data, start, end, dim) {
 }
 var steiners, splitStack, filteredOut, indexActive, K, blockBBox, numBlocks, blockHead, blockStop, sortArr, sortBuf, zArr, zBuf, counts;
 var init_earcut = __esm({
-  "node_modules/earcut/src/earcut.js"() {
+  "../story-reading/node_modules/earcut/src/earcut.js"() {
     steiners = /* @__PURE__ */ new Set();
     splitStack = [];
     filteredOut = false;
@@ -20241,20 +20241,20 @@ var init_earcut = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/utils/utils.mjs
+// ../story-reading/node_modules/pixi.js/lib/utils/utils.mjs
 var earcut2;
 var init_utils = __esm({
-  "node_modules/pixi.js/lib/utils/utils.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/utils/utils.mjs"() {
     init_earcut();
     init_eventemitter3();
     earcut2 = earcut.default || earcut;
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/gl/const.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/const.mjs
 var CLEAR;
 var init_const5 = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/gl/const.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/const.mjs"() {
     "use strict";
     CLEAR = /* @__PURE__ */ ((CLEAR2) => {
       CLEAR2[CLEAR2["NONE"] = 0] = "NONE";
@@ -20270,10 +20270,10 @@ var init_const5 = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/shared/system/SystemRunner.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/system/SystemRunner.mjs
 var SystemRunner;
 var init_SystemRunner = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/shared/system/SystemRunner.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/system/SystemRunner.mjs"() {
     "use strict";
     SystemRunner = class {
       /**
@@ -20368,10 +20368,10 @@ var init_SystemRunner = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/shared/system/AbstractRenderer.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/system/AbstractRenderer.mjs
 var defaultRunners, _AbstractRenderer, AbstractRenderer;
 var init_AbstractRenderer = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/shared/system/AbstractRenderer.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/system/AbstractRenderer.mjs"() {
     init_Color();
     init_autoDetectEnvironment();
     init_Container();
@@ -20721,7 +20721,7 @@ var init_AbstractRenderer = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/high-shader/compiler/utils/addBits.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/high-shader/compiler/utils/addBits.mjs
 function addBits(srcParts, parts, name) {
   if (srcParts) {
     for (const i2 in srcParts) {
@@ -20743,12 +20743,12 @@ function addBits(srcParts, parts, name) {
   }
 }
 var init_addBits = __esm({
-  "node_modules/pixi.js/lib/rendering/high-shader/compiler/utils/addBits.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/high-shader/compiler/utils/addBits.mjs"() {
     init_warn();
   }
 });
 
-// node_modules/pixi.js/lib/rendering/high-shader/compiler/utils/compileHooks.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/high-shader/compiler/utils/compileHooks.mjs
 function compileHooks(programSrc) {
   var _a2, _b;
   const parts = {};
@@ -20760,13 +20760,13 @@ function compileHooks(programSrc) {
 }
 var findHooksRx;
 var init_compileHooks = __esm({
-  "node_modules/pixi.js/lib/rendering/high-shader/compiler/utils/compileHooks.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/high-shader/compiler/utils/compileHooks.mjs"() {
     "use strict";
     findHooksRx = /\{\{(.*?)\}\}/g;
   }
 });
 
-// node_modules/pixi.js/lib/rendering/high-shader/compiler/utils/compileInputs.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/high-shader/compiler/utils/compileInputs.mjs
 function extractInputs(fragmentSource, out2) {
   let match;
   const regex = /@in\s+([^;]+);/g;
@@ -20794,12 +20794,12 @@ ${finalString}
   return cleanedString;
 }
 var init_compileInputs = __esm({
-  "node_modules/pixi.js/lib/rendering/high-shader/compiler/utils/compileInputs.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/high-shader/compiler/utils/compileInputs.mjs"() {
     "use strict";
   }
 });
 
-// node_modules/pixi.js/lib/rendering/high-shader/compiler/utils/compileOutputs.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/high-shader/compiler/utils/compileOutputs.mjs
 function extractOutputs(fragmentSource, out2) {
   let match;
   const regex = /@out\s+([^;]+);/g;
@@ -20847,12 +20847,12 @@ ${mainEnd}
   return compiledCode;
 }
 var init_compileOutputs = __esm({
-  "node_modules/pixi.js/lib/rendering/high-shader/compiler/utils/compileOutputs.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/high-shader/compiler/utils/compileOutputs.mjs"() {
     "use strict";
   }
 });
 
-// node_modules/pixi.js/lib/rendering/high-shader/compiler/utils/injectBits.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/high-shader/compiler/utils/injectBits.mjs
 function injectBits(templateSrc, fragmentParts) {
   let out2 = templateSrc;
   for (const i2 in fragmentParts) {
@@ -20869,12 +20869,12 @@ ${parts.join("\n")}
   return out2;
 }
 var init_injectBits = __esm({
-  "node_modules/pixi.js/lib/rendering/high-shader/compiler/utils/injectBits.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/high-shader/compiler/utils/injectBits.mjs"() {
     "use strict";
   }
 });
 
-// node_modules/pixi.js/lib/rendering/high-shader/compiler/compileHighShader.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/high-shader/compiler/compileHighShader.mjs
 function compileHighShader({
   template,
   bits
@@ -20927,7 +20927,7 @@ function compileBits(vertex3, fragment3, bits) {
 }
 var cacheMap, bitCacheMap, CACHE_UID;
 var init_compileHighShader = __esm({
-  "node_modules/pixi.js/lib/rendering/high-shader/compiler/compileHighShader.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/high-shader/compiler/compileHighShader.mjs"() {
     init_addBits();
     init_compileHooks();
     init_compileInputs();
@@ -20939,10 +20939,10 @@ var init_compileHighShader = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/high-shader/defaultProgramTemplate.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/high-shader/defaultProgramTemplate.mjs
 var vertexGPUTemplate, fragmentGPUTemplate, vertexGlTemplate, fragmentGlTemplate;
 var init_defaultProgramTemplate = __esm({
-  "node_modules/pixi.js/lib/rendering/high-shader/defaultProgramTemplate.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/high-shader/defaultProgramTemplate.mjs"() {
     "use strict";
     vertexGPUTemplate = /* wgsl */
     `
@@ -21079,10 +21079,10 @@ var init_defaultProgramTemplate = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/high-shader/shader-bits/globalUniformsBit.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/high-shader/shader-bits/globalUniformsBit.mjs
 var globalUniformsBit, globalUniformsBitGl;
 var init_globalUniformsBit = __esm({
-  "node_modules/pixi.js/lib/rendering/high-shader/shader-bits/globalUniformsBit.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/high-shader/shader-bits/globalUniformsBit.mjs"() {
     "use strict";
     globalUniformsBit = {
       name: "global-uniforms-bit",
@@ -21119,7 +21119,7 @@ var init_globalUniformsBit = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/high-shader/compileHighShaderToProgram.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/high-shader/compileHighShaderToProgram.mjs
 function compileHighShaderGpuProgram({ bits, name }) {
   const source3 = compileHighShader({
     template: {
@@ -21159,7 +21159,7 @@ function compileHighShaderGlProgram({ bits, name }) {
   });
 }
 var init_compileHighShaderToProgram = __esm({
-  "node_modules/pixi.js/lib/rendering/high-shader/compileHighShaderToProgram.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/high-shader/compileHighShaderToProgram.mjs"() {
     init_GlProgram();
     init_GpuProgram();
     init_compileHighShader();
@@ -21168,10 +21168,10 @@ var init_compileHighShaderToProgram = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/high-shader/shader-bits/colorBit.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/high-shader/shader-bits/colorBit.mjs
 var colorBit, colorBitGl;
 var init_colorBit = __esm({
-  "node_modules/pixi.js/lib/rendering/high-shader/shader-bits/colorBit.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/high-shader/shader-bits/colorBit.mjs"() {
     "use strict";
     colorBit = {
       name: "color-bit",
@@ -21210,7 +21210,7 @@ var init_colorBit = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/high-shader/shader-bits/generateTextureBatchBit.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/high-shader/shader-bits/generateTextureBatchBit.mjs
 function generateBindingSrc(maxTextures) {
   const src = [];
   if (maxTextures === 1) {
@@ -21333,17 +21333,17 @@ function generateTextureBatchBitGl(maxTextures) {
 }
 var textureBatchBitGpuCache, textureBatchBitGlCache;
 var init_generateTextureBatchBit = __esm({
-  "node_modules/pixi.js/lib/rendering/high-shader/shader-bits/generateTextureBatchBit.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/high-shader/shader-bits/generateTextureBatchBit.mjs"() {
     "use strict";
     textureBatchBitGpuCache = {};
     textureBatchBitGlCache = {};
   }
 });
 
-// node_modules/pixi.js/lib/rendering/high-shader/shader-bits/localUniformBit.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/high-shader/shader-bits/localUniformBit.mjs
 var localUniformBit, localUniformBitGroup2, localUniformBitGl;
 var init_localUniformBit = __esm({
-  "node_modules/pixi.js/lib/rendering/high-shader/shader-bits/localUniformBit.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/high-shader/shader-bits/localUniformBit.mjs"() {
     "use strict";
     localUniformBit = {
       name: "local-uniform-bit",
@@ -21420,10 +21420,10 @@ var init_localUniformBit = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/high-shader/shader-bits/roundPixelsBit.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/high-shader/shader-bits/roundPixelsBit.mjs
 var roundPixelsBit, roundPixelsBitGl;
 var init_roundPixelsBit = __esm({
-  "node_modules/pixi.js/lib/rendering/high-shader/shader-bits/roundPixelsBit.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/high-shader/shader-bits/roundPixelsBit.mjs"() {
     "use strict";
     roundPixelsBit = {
       name: "round-pixels-bit",
@@ -21456,7 +21456,7 @@ var init_roundPixelsBit = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/batcher/gpu/getTextureBatchBindGroup.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/batcher/gpu/getTextureBatchBindGroup.mjs
 function getTextureBatchBindGroup(textures, size, maxTextures) {
   let uid3 = 2166136261;
   for (let i2 = 0; i2 < size; i2++) {
@@ -21480,17 +21480,17 @@ function generateTextureBatchBindGroup(textures, size, key, maxTextures) {
 }
 var cachedGroups;
 var init_getTextureBatchBindGroup = __esm({
-  "node_modules/pixi.js/lib/rendering/batcher/gpu/getTextureBatchBindGroup.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/batcher/gpu/getTextureBatchBindGroup.mjs"() {
     init_BindGroup();
     init_Texture();
     cachedGroups = {};
   }
 });
 
-// node_modules/pixi.js/lib/scene/graphics/gpu/AbstractGpuGraphicsAdaptor.mjs
+// ../story-reading/node_modules/pixi.js/lib/scene/graphics/gpu/AbstractGpuGraphicsAdaptor.mjs
 var AbstractGpuGraphicsAdaptor;
 var init_AbstractGpuGraphicsAdaptor = __esm({
-  "node_modules/pixi.js/lib/scene/graphics/gpu/AbstractGpuGraphicsAdaptor.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/scene/graphics/gpu/AbstractGpuGraphicsAdaptor.mjs"() {
     init_getTextureBatchBindGroup();
     AbstractGpuGraphicsAdaptor = class {
       constructor() {
@@ -21567,10 +21567,10 @@ var init_AbstractGpuGraphicsAdaptor = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/scene/graphics/gpu/GpuGraphicsAdaptor.mjs
+// ../story-reading/node_modules/pixi.js/lib/scene/graphics/gpu/GpuGraphicsAdaptor.mjs
 var GpuGraphicsAdaptor;
 var init_GpuGraphicsAdaptor = __esm({
-  "node_modules/pixi.js/lib/scene/graphics/gpu/GpuGraphicsAdaptor.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/scene/graphics/gpu/GpuGraphicsAdaptor.mjs"() {
     init_Extensions();
     init_Matrix();
     init_compileHighShaderToProgram();
@@ -21619,10 +21619,10 @@ var init_GpuGraphicsAdaptor = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/high-shader/shader-bits/textureBit.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/high-shader/shader-bits/textureBit.mjs
 var textureBit, textureBitGl;
 var init_textureBit = __esm({
-  "node_modules/pixi.js/lib/rendering/high-shader/shader-bits/textureBit.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/high-shader/shader-bits/textureBit.mjs"() {
     "use strict";
     textureBit = {
       name: "texture-bit",
@@ -21699,10 +21699,10 @@ var init_textureBit = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/scene/mesh/gpu/GpuMeshAdapter.mjs
+// ../story-reading/node_modules/pixi.js/lib/scene/mesh/gpu/GpuMeshAdapter.mjs
 var GpuMeshAdapter;
 var init_GpuMeshAdapter = __esm({
-  "node_modules/pixi.js/lib/scene/mesh/gpu/GpuMeshAdapter.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/scene/mesh/gpu/GpuMeshAdapter.mjs"() {
     init_Extensions();
     init_Matrix();
     init_compileHighShaderToProgram();
@@ -21771,10 +21771,10 @@ var init_GpuMeshAdapter = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/batcher/gpu/GpuBatchAdaptor.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/batcher/gpu/GpuBatchAdaptor.mjs
 var tempState, GpuBatchAdaptor;
 var init_GpuBatchAdaptor = __esm({
-  "node_modules/pixi.js/lib/rendering/batcher/gpu/GpuBatchAdaptor.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/batcher/gpu/GpuBatchAdaptor.mjs"() {
     init_Extensions();
     init_State();
     init_getTextureBatchBindGroup();
@@ -21839,10 +21839,10 @@ var init_GpuBatchAdaptor = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/scene/container/CustomRenderPipe.mjs
+// ../story-reading/node_modules/pixi.js/lib/scene/container/CustomRenderPipe.mjs
 var CustomRenderPipe;
 var init_CustomRenderPipe = __esm({
-  "node_modules/pixi.js/lib/scene/container/CustomRenderPipe.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/scene/container/CustomRenderPipe.mjs"() {
     init_Extensions();
     CustomRenderPipe = class {
       constructor(renderer) {
@@ -21878,10 +21878,10 @@ var init_CustomRenderPipe = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/scene/sprite/BatchableSprite.mjs
+// ../story-reading/node_modules/pixi.js/lib/scene/sprite/BatchableSprite.mjs
 var BatchableSprite;
 var init_BatchableSprite = __esm({
-  "node_modules/pixi.js/lib/scene/sprite/BatchableSprite.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/scene/sprite/BatchableSprite.mjs"() {
     "use strict";
     BatchableSprite = class {
       constructor() {
@@ -21915,7 +21915,7 @@ var init_BatchableSprite = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/scene/container/utils/executeInstructions.mjs
+// ../story-reading/node_modules/pixi.js/lib/scene/container/utils/executeInstructions.mjs
 function executeInstructions(renderGroup, renderer) {
   const instructionSet = renderGroup.instructionSet;
   const instructions = instructionSet.instructions;
@@ -21925,15 +21925,15 @@ function executeInstructions(renderGroup, renderer) {
   }
 }
 var init_executeInstructions = __esm({
-  "node_modules/pixi.js/lib/scene/container/utils/executeInstructions.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/scene/container/utils/executeInstructions.mjs"() {
     "use strict";
   }
 });
 
-// node_modules/pixi.js/lib/scene/container/RenderGroupPipe.mjs
+// ../story-reading/node_modules/pixi.js/lib/scene/container/RenderGroupPipe.mjs
 var RenderGroupPipe;
 var init_RenderGroupPipe = __esm({
-  "node_modules/pixi.js/lib/scene/container/RenderGroupPipe.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/scene/container/RenderGroupPipe.mjs"() {
     init_Extensions();
     init_Matrix();
     init_PoolGroup();
@@ -22032,7 +22032,7 @@ var init_RenderGroupPipe = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/scene/container/utils/clearList.mjs
+// ../story-reading/node_modules/pixi.js/lib/scene/container/utils/clearList.mjs
 function clearList(list, index) {
   index || (index = 0);
   for (let j2 = index; j2 < list.length; j2++) {
@@ -22044,12 +22044,12 @@ function clearList(list, index) {
   }
 }
 var init_clearList = __esm({
-  "node_modules/pixi.js/lib/scene/container/utils/clearList.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/scene/container/utils/clearList.mjs"() {
     "use strict";
   }
 });
 
-// node_modules/pixi.js/lib/scene/container/utils/updateRenderGroupTransforms.mjs
+// ../story-reading/node_modules/pixi.js/lib/scene/container/utils/updateRenderGroupTransforms.mjs
 function updateRenderGroupTransforms(renderGroup, updateChildRenderGroups = false) {
   updateRenderGroupTransform(renderGroup);
   const childrenToUpdate = renderGroup.childrenToUpdate;
@@ -22154,7 +22154,7 @@ function updateColorBlendVisibility(container, parent, updateFlags) {
 }
 var tempContainer, UPDATE_BLEND_COLOR_VISIBLE;
 var init_updateRenderGroupTransforms = __esm({
-  "node_modules/pixi.js/lib/scene/container/utils/updateRenderGroupTransforms.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/scene/container/utils/updateRenderGroupTransforms.mjs"() {
     init_Container();
     init_clearList();
     init_multiplyColors();
@@ -22163,7 +22163,7 @@ var init_updateRenderGroupTransforms = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/scene/container/utils/validateRenderables.mjs
+// ../story-reading/node_modules/pixi.js/lib/scene/container/utils/validateRenderables.mjs
 function validateRenderables(renderGroup, renderPipes4) {
   const { list } = renderGroup.childrenRenderablesToUpdate;
   let rebuildRequired = false;
@@ -22180,15 +22180,15 @@ function validateRenderables(renderGroup, renderPipes4) {
   return rebuildRequired;
 }
 var init_validateRenderables = __esm({
-  "node_modules/pixi.js/lib/scene/container/utils/validateRenderables.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/scene/container/utils/validateRenderables.mjs"() {
     "use strict";
   }
 });
 
-// node_modules/pixi.js/lib/scene/container/RenderGroupSystem.mjs
+// ../story-reading/node_modules/pixi.js/lib/scene/container/RenderGroupSystem.mjs
 var tempMatrix4, RenderGroupSystem;
 var init_RenderGroupSystem = __esm({
-  "node_modules/pixi.js/lib/scene/container/RenderGroupSystem.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/scene/container/RenderGroupSystem.mjs"() {
     init_Extensions();
     init_Matrix();
     init_TexturePool();
@@ -22339,10 +22339,10 @@ var init_RenderGroupSystem = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/scene/sprite/SpritePipe.mjs
+// ../story-reading/node_modules/pixi.js/lib/scene/sprite/SpritePipe.mjs
 var SpritePipe;
 var init_SpritePipe = __esm({
-  "node_modules/pixi.js/lib/scene/sprite/SpritePipe.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/scene/sprite/SpritePipe.mjs"() {
     init_Extensions();
     init_BatchableSprite();
     SpritePipe = class {
@@ -22398,19 +22398,19 @@ var init_SpritePipe = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/utils/const.mjs
+// ../story-reading/node_modules/pixi.js/lib/utils/const.mjs
 var VERSION;
 var init_const6 = __esm({
-  "node_modules/pixi.js/lib/utils/const.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/utils/const.mjs"() {
     init_eventemitter3();
     VERSION = "8.23.0";
   }
 });
 
-// node_modules/pixi.js/lib/utils/global/globalHooks.mjs
+// ../story-reading/node_modules/pixi.js/lib/utils/global/globalHooks.mjs
 var ApplicationInitHook, RendererInitHook;
 var init_globalHooks = __esm({
-  "node_modules/pixi.js/lib/utils/global/globalHooks.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/utils/global/globalHooks.mjs"() {
     init_Extensions();
     init_const6();
     ApplicationInitHook = class {
@@ -22445,10 +22445,10 @@ var init_globalHooks = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/utils/data/ViewableBuffer.mjs
+// ../story-reading/node_modules/pixi.js/lib/utils/data/ViewableBuffer.mjs
 var ViewableBuffer;
 var init_ViewableBuffer = __esm({
-  "node_modules/pixi.js/lib/utils/data/ViewableBuffer.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/utils/data/ViewableBuffer.mjs"() {
     "use strict";
     ViewableBuffer = class {
       constructor(sizeOrBuffer) {
@@ -22553,7 +22553,7 @@ var init_ViewableBuffer = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/shared/buffer/utils/fastCopy.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/buffer/utils/fastCopy.mjs
 function fastCopy(sourceBuffer, destinationBuffer, sourceOffset, byteLength) {
   sourceOffset != null ? sourceOffset : sourceOffset = 0;
   byteLength != null ? byteLength : byteLength = Math.min(sourceBuffer.byteLength - sourceOffset, destinationBuffer.byteLength);
@@ -22568,15 +22568,15 @@ function fastCopy(sourceBuffer, destinationBuffer, sourceOffset, byteLength) {
   }
 }
 var init_fastCopy = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/shared/buffer/utils/fastCopy.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/buffer/utils/fastCopy.mjs"() {
     "use strict";
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/shared/state/const.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/state/const.mjs
 var BLEND_TO_NPM, STENCIL_MODES;
 var init_const7 = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/shared/state/const.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/state/const.mjs"() {
     "use strict";
     BLEND_TO_NPM = {
       normal: "normal-npm",
@@ -22595,7 +22595,7 @@ var init_const7 = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/shared/state/getAdjustedBlendModeBlend.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/state/getAdjustedBlendModeBlend.mjs
 function getAdjustedBlendModeBlend(blendMode, textureSource) {
   if (textureSource.alphaMode === "no-premultiply-alpha") {
     return BLEND_TO_NPM[blendMode] || blendMode;
@@ -22603,12 +22603,12 @@ function getAdjustedBlendModeBlend(blendMode, textureSource) {
   return blendMode;
 }
 var init_getAdjustedBlendModeBlend = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/shared/state/getAdjustedBlendModeBlend.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/state/getAdjustedBlendModeBlend.mjs"() {
     init_const7();
   }
 });
 
-// node_modules/pixi.js/lib/rendering/batcher/gl/utils/checkMaxIfStatementsInShader.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/batcher/gl/utils/checkMaxIfStatementsInShader.mjs
 function generateIfTestSrc(maxIfs) {
   let src = "";
   for (let i2 = 0; i2 < maxIfs; ++i2) {
@@ -22644,7 +22644,7 @@ function checkMaxIfStatementsInShader(maxIfs, gl) {
 }
 var fragTemplate;
 var init_checkMaxIfStatementsInShader = __esm({
-  "node_modules/pixi.js/lib/rendering/batcher/gl/utils/checkMaxIfStatementsInShader.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/batcher/gl/utils/checkMaxIfStatementsInShader.mjs"() {
     "use strict";
     fragTemplate = [
       "precision mediump float;",
@@ -22657,7 +22657,7 @@ var init_checkMaxIfStatementsInShader = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/batcher/gl/utils/maxRecommendedTextures.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/batcher/gl/utils/maxRecommendedTextures.mjs
 function getMaxTexturesPerBatch() {
   var _a2;
   if (maxTexturesPerBatchCache) return maxTexturesPerBatchCache;
@@ -22672,17 +22672,17 @@ function getMaxTexturesPerBatch() {
 }
 var maxTexturesPerBatchCache;
 var init_maxRecommendedTextures = __esm({
-  "node_modules/pixi.js/lib/rendering/batcher/gl/utils/maxRecommendedTextures.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/batcher/gl/utils/maxRecommendedTextures.mjs"() {
     init_getTestContext();
     init_checkMaxIfStatementsInShader();
     maxTexturesPerBatchCache = null;
   }
 });
 
-// node_modules/pixi.js/lib/rendering/batcher/shared/BatchTextureArray.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/batcher/shared/BatchTextureArray.mjs
 var BatchTextureArray;
 var init_BatchTextureArray = __esm({
-  "node_modules/pixi.js/lib/rendering/batcher/shared/BatchTextureArray.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/batcher/shared/BatchTextureArray.mjs"() {
     "use strict";
     BatchTextureArray = class {
       constructor() {
@@ -22703,7 +22703,7 @@ var init_BatchTextureArray = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/batcher/shared/Batcher.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/batcher/shared/Batcher.mjs
 function getBatchFromPool() {
   return batchPoolIndex > 0 ? batchPool[--batchPoolIndex] : new Batch();
 }
@@ -22713,7 +22713,7 @@ function returnBatchToPool(batch) {
 }
 var Batch, batchPool, batchPoolIndex, BATCH_TICK, _Batcher, Batcher;
 var init_Batcher = __esm({
-  "node_modules/pixi.js/lib/rendering/batcher/shared/Batcher.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/batcher/shared/Batcher.mjs"() {
     init_uid();
     init_ViewableBuffer();
     init_deprecation();
@@ -23075,10 +23075,10 @@ var init_Batcher = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/batcher/shared/BatchGeometry.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/batcher/shared/BatchGeometry.mjs
 var placeHolderBufferData, placeHolderIndexData, BatchGeometry;
 var init_BatchGeometry = __esm({
-  "node_modules/pixi.js/lib/rendering/batcher/shared/BatchGeometry.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/batcher/shared/BatchGeometry.mjs"() {
     init_Buffer();
     init_const4();
     init_Geometry();
@@ -23135,7 +23135,7 @@ var init_BatchGeometry = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/gl/shader/getBatchSamplersUniformGroup.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/shader/getBatchSamplersUniformGroup.mjs
 function getBatchSamplersUniformGroup(maxTextures) {
   let batchSamplersUniformGroup = batchSamplersUniformGroupHash[maxTextures];
   if (batchSamplersUniformGroup) return batchSamplersUniformGroup;
@@ -23150,16 +23150,16 @@ function getBatchSamplersUniformGroup(maxTextures) {
 }
 var batchSamplersUniformGroupHash;
 var init_getBatchSamplersUniformGroup = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/gl/shader/getBatchSamplersUniformGroup.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/shader/getBatchSamplersUniformGroup.mjs"() {
     init_UniformGroup();
     batchSamplersUniformGroupHash = {};
   }
 });
 
-// node_modules/pixi.js/lib/rendering/batcher/shared/DefaultShader.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/batcher/shared/DefaultShader.mjs
 var DefaultShader;
 var init_DefaultShader = __esm({
-  "node_modules/pixi.js/lib/rendering/batcher/shared/DefaultShader.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/batcher/shared/DefaultShader.mjs"() {
     init_compileHighShaderToProgram();
     init_colorBit();
     init_generateTextureBatchBit();
@@ -23197,10 +23197,10 @@ var init_DefaultShader = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/batcher/shared/DefaultBatcher.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/batcher/shared/DefaultBatcher.mjs
 var defaultShader, _DefaultBatcher, DefaultBatcher;
 var init_DefaultBatcher = __esm({
-  "node_modules/pixi.js/lib/rendering/batcher/shared/DefaultBatcher.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/batcher/shared/DefaultBatcher.mjs"() {
     init_Extensions();
     init_Batcher();
     init_BatchGeometry();
@@ -23323,10 +23323,10 @@ var init_DefaultBatcher = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/batcher/shared/BatcherPipe.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/batcher/shared/BatcherPipe.mjs
 var _BatcherPipe, BatcherPipe;
 var init_BatcherPipe = __esm({
-  "node_modules/pixi.js/lib/rendering/batcher/shared/BatcherPipe.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/batcher/shared/BatcherPipe.mjs"() {
     init_Extensions();
     init_State();
     init_DefaultBatcher();
@@ -23445,34 +23445,34 @@ var init_BatcherPipe = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/filters/mask/mask.frag.mjs
+// ../story-reading/node_modules/pixi.js/lib/filters/mask/mask.frag.mjs
 var fragment2;
 var init_mask_frag = __esm({
-  "node_modules/pixi.js/lib/filters/mask/mask.frag.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/filters/mask/mask.frag.mjs"() {
     fragment2 = "in vec2 vMaskCoord;\nin vec2 vTextureCoord;\n\nuniform sampler2D uTexture;\nuniform sampler2D uMaskTexture;\n\nuniform float uAlpha;\nuniform vec4 uMaskClamp;\nuniform float uInverse;\nuniform float uChannel;\n\nout vec4 finalColor;\n\nvoid main(void)\n{\n    float clip = step(3.5,\n        step(uMaskClamp.x, vMaskCoord.x) +\n        step(uMaskClamp.y, vMaskCoord.y) +\n        step(vMaskCoord.x, uMaskClamp.z) +\n        step(vMaskCoord.y, uMaskClamp.w));\n\n    // TODO look into why this is needed\n    float npmAlpha = uAlpha;\n    vec4 original = texture(uTexture, vTextureCoord);\n    vec4 masky = texture(uMaskTexture, vMaskCoord);\n\n    float a;\n    if (uChannel == 1.0) {\n        a = masky.a * npmAlpha * clip;\n    } else {\n        float alphaMul = 1.0 - npmAlpha * (1.0 - masky.a);\n        a = alphaMul * masky.r * npmAlpha * clip;\n    }\n\n    if (uInverse == 1.0) {\n        a = 1.0 - a;\n    }\n\n    finalColor = original * a;\n}\n";
   }
 });
 
-// node_modules/pixi.js/lib/filters/mask/mask.vert.mjs
+// ../story-reading/node_modules/pixi.js/lib/filters/mask/mask.vert.mjs
 var vertex2;
 var init_mask_vert = __esm({
-  "node_modules/pixi.js/lib/filters/mask/mask.vert.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/filters/mask/mask.vert.mjs"() {
     vertex2 = "in vec2 aPosition;\n\nout vec2 vTextureCoord;\nout vec2 vMaskCoord;\n\n\nuniform vec4 uInputSize;\nuniform vec4 uOutputFrame;\nuniform vec4 uOutputTexture;\nuniform mat3 uFilterMatrix;\n\nvec4 filterVertexPosition(  vec2 aPosition )\n{\n    vec2 position = aPosition * uOutputFrame.zw + uOutputFrame.xy;\n       \n    position.x = position.x * (2.0 / uOutputTexture.x) - 1.0;\n    position.y = position.y * (2.0*uOutputTexture.z / uOutputTexture.y) - uOutputTexture.z;\n\n    return vec4(position, 0.0, 1.0);\n}\n\nvec2 filterTextureCoord(  vec2 aPosition )\n{\n    return aPosition * (uOutputFrame.zw * uInputSize.zw);\n}\n\nvec2 getFilterCoord( vec2 aPosition )\n{\n    return  ( uFilterMatrix * vec3( filterTextureCoord(aPosition), 1.0)  ).xy;\n}   \n\nvoid main(void)\n{\n    gl_Position = filterVertexPosition(aPosition);\n    vTextureCoord = filterTextureCoord(aPosition);\n    vMaskCoord = getFilterCoord(aPosition);\n}\n";
   }
 });
 
-// node_modules/pixi.js/lib/filters/mask/mask.wgsl.mjs
+// ../story-reading/node_modules/pixi.js/lib/filters/mask/mask.wgsl.mjs
 var source2;
 var init_mask_wgsl = __esm({
-  "node_modules/pixi.js/lib/filters/mask/mask.wgsl.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/filters/mask/mask.wgsl.mjs"() {
     source2 = "struct GlobalFilterUniforms {\n  uInputSize:vec4<f32>,\n  uInputPixel:vec4<f32>,\n  uInputClamp:vec4<f32>,\n  uOutputFrame:vec4<f32>,\n  uGlobalFrame:vec4<f32>,\n  uOutputTexture:vec4<f32>,\n};\n\nstruct MaskUniforms {\n  uFilterMatrix:mat3x3<f32>,\n  uMaskClamp:vec4<f32>,\n  uAlpha:f32,\n  uInverse:f32,\n  uChannel:f32,\n};\n\n@group(0) @binding(0) var<uniform> gfu: GlobalFilterUniforms;\n@group(0) @binding(1) var uTexture: texture_2d<f32>;\n@group(0) @binding(2) var uSampler : sampler;\n\n@group(1) @binding(0) var<uniform> filterUniforms : MaskUniforms;\n@group(1) @binding(1) var uMaskTexture: texture_2d<f32>;\n\nstruct VSOutput {\n    @builtin(position) position: vec4<f32>,\n    @location(0) uv : vec2<f32>,\n    @location(1) filterUv : vec2<f32>,\n};\n\nfn filterVertexPosition(aPosition:vec2<f32>) -> vec4<f32>\n{\n    var position = aPosition * gfu.uOutputFrame.zw + gfu.uOutputFrame.xy;\n\n    position.x = position.x * (2.0 / gfu.uOutputTexture.x) - 1.0;\n    position.y = position.y * (2.0*gfu.uOutputTexture.z / gfu.uOutputTexture.y) - gfu.uOutputTexture.z;\n\n    return vec4(position, 0.0, 1.0);\n}\n\nfn filterTextureCoord( aPosition:vec2<f32> ) -> vec2<f32>\n{\n    return aPosition * (gfu.uOutputFrame.zw * gfu.uInputSize.zw);\n}\n\nfn globalTextureCoord( aPosition:vec2<f32> ) -> vec2<f32>\n{\n  return  (aPosition.xy / gfu.uGlobalFrame.zw) + (gfu.uGlobalFrame.xy / gfu.uGlobalFrame.zw);\n}\n\nfn getFilterCoord(aPosition:vec2<f32> ) -> vec2<f32>\n{\n  return ( filterUniforms.uFilterMatrix * vec3( filterTextureCoord(aPosition), 1.0)  ).xy;\n}\n\nfn getSize() -> vec2<f32>\n{\n  return gfu.uGlobalFrame.zw;\n}\n\n@vertex\nfn mainVertex(\n  @location(0) aPosition : vec2<f32>,\n) -> VSOutput {\n  return VSOutput(\n   filterVertexPosition(aPosition),\n   filterTextureCoord(aPosition),\n   getFilterCoord(aPosition)\n  );\n}\n\n@fragment\nfn mainFragment(\n  @location(0) uv: vec2<f32>,\n  @location(1) filterUv: vec2<f32>,\n  @builtin(position) position: vec4<f32>\n) -> @location(0) vec4<f32> {\n\n    var maskClamp = filterUniforms.uMaskClamp;\n    var uAlpha = filterUniforms.uAlpha;\n\n    var clip = step(3.5,\n      step(maskClamp.x, filterUv.x) +\n      step(maskClamp.y, filterUv.y) +\n      step(filterUv.x, maskClamp.z) +\n      step(filterUv.y, maskClamp.w));\n\n    var mask = textureSample(uMaskTexture, uSampler, filterUv);\n    var source = textureSample(uTexture, uSampler, uv);\n\n    var a: f32;\n    if (filterUniforms.uChannel == 1.0) {\n        a = mask.a * uAlpha * clip;\n    } else {\n        var alphaMul = 1.0 - uAlpha * (1.0 - mask.a);\n        a = alphaMul * mask.r * uAlpha * clip;\n    }\n\n    if (filterUniforms.uInverse == 1.0) {\n        a = 1.0 - a;\n    }\n\n    return source * a;\n}\n";
   }
 });
 
-// node_modules/pixi.js/lib/filters/mask/MaskFilter.mjs
+// ../story-reading/node_modules/pixi.js/lib/filters/mask/MaskFilter.mjs
 var MaskFilter;
 var init_MaskFilter = __esm({
-  "node_modules/pixi.js/lib/filters/mask/MaskFilter.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/filters/mask/MaskFilter.mjs"() {
     init_Matrix();
     init_GlProgram();
     init_GpuProgram();
@@ -23580,10 +23580,10 @@ var init_MaskFilter = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/mask/alpha/AlphaMaskPipe.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/mask/alpha/AlphaMaskPipe.mjs
 var tempBounds3, AlphaMaskEffect, AlphaMaskPipe;
 var init_AlphaMaskPipe = __esm({
-  "node_modules/pixi.js/lib/rendering/mask/alpha/AlphaMaskPipe.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/mask/alpha/AlphaMaskPipe.mjs"() {
     init_Extensions();
     init_FilterEffect();
     init_MaskFilter();
@@ -23779,10 +23779,10 @@ var init_AlphaMaskPipe = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/mask/color/ColorMaskPipe.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/mask/color/ColorMaskPipe.mjs
 var ColorMaskPipe;
 var init_ColorMaskPipe = __esm({
-  "node_modules/pixi.js/lib/rendering/mask/color/ColorMaskPipe.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/mask/color/ColorMaskPipe.mjs"() {
     init_Extensions();
     ColorMaskPipe = class {
       constructor(renderer) {
@@ -23846,10 +23846,10 @@ var init_ColorMaskPipe = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/mask/stencil/StencilMaskPipe.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/mask/stencil/StencilMaskPipe.mjs
 var StencilMaskPipe;
 var init_StencilMaskPipe = __esm({
-  "node_modules/pixi.js/lib/rendering/mask/stencil/StencilMaskPipe.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/mask/stencil/StencilMaskPipe.mjs"() {
     init_Extensions();
     init_const5();
     init_const7();
@@ -23969,10 +23969,10 @@ var init_StencilMaskPipe = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/shared/background/BackgroundSystem.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/background/BackgroundSystem.mjs
 var _BackgroundSystem, BackgroundSystem;
 var init_BackgroundSystem = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/shared/background/BackgroundSystem.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/background/BackgroundSystem.mjs"() {
     init_Color();
     init_Extensions();
     init_warn();
@@ -24055,10 +24055,10 @@ var init_BackgroundSystem = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/shared/blendModes/BlendModePipe.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/blendModes/BlendModePipe.mjs
 var BLEND_MODE_FILTERS, BlendModePipe;
 var init_BlendModePipe = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/shared/blendModes/BlendModePipe.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/blendModes/BlendModePipe.mjs"() {
     init_Extensions();
     init_FilterEffect();
     init_RenderGroup();
@@ -24203,7 +24203,7 @@ var init_BlendModePipe = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/shared/extract/ExtractSystem.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/extract/ExtractSystem.mjs
 function assertReadable(texture, generated = false) {
   const format = texture.source.format;
   if (!format.endsWith("float") && !isIntegerFormat(format) && !format.startsWith("depth") && format !== "stencil8") {
@@ -24216,7 +24216,7 @@ function assertReadable(texture, generated = false) {
 }
 var imageTypes, _ExtractSystem, ExtractSystem;
 var init_ExtractSystem = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/shared/extract/ExtractSystem.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/extract/ExtractSystem.mjs"() {
     init_adapter();
     init_Extensions();
     init_Container();
@@ -24600,10 +24600,10 @@ var init_ExtractSystem = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/shared/texture/RenderTexture.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/texture/RenderTexture.mjs
 var RenderTexture;
 var init_RenderTexture = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/shared/texture/RenderTexture.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/texture/RenderTexture.mjs"() {
     init_TextureSource();
     init_Texture();
     RenderTexture = class _RenderTexture extends Texture {
@@ -24639,10 +24639,10 @@ var init_RenderTexture = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/shared/extract/GenerateTextureSystem.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/extract/GenerateTextureSystem.mjs
 var tempRect3, tempBounds4, noColor, GenerateTextureSystem;
 var init_GenerateTextureSystem = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/shared/extract/GenerateTextureSystem.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/extract/GenerateTextureSystem.mjs"() {
     init_Color();
     init_Extensions();
     init_Matrix();
@@ -24753,7 +24753,7 @@ var init_GenerateTextureSystem = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/utils/data/clean.mjs
+// ../story-reading/node_modules/pixi.js/lib/utils/data/clean.mjs
 function cleanHash(hash3) {
   let clean = false;
   for (const i2 in hash3) {
@@ -24785,15 +24785,15 @@ function cleanArray(arr) {
   return arr;
 }
 var init_clean = __esm({
-  "node_modules/pixi.js/lib/utils/data/clean.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/utils/data/clean.mjs"() {
     "use strict";
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/shared/GCSystem.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/GCSystem.mjs
 var _GCSystem, GCSystem;
 var init_GCSystem = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/shared/GCSystem.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/GCSystem.mjs"() {
     init_Extensions();
     init_clean();
     _GCSystem = class _GCSystem2 {
@@ -25115,7 +25115,7 @@ var init_GCSystem = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/scene/graphics/gpu/colorToUniform.mjs
+// ../story-reading/node_modules/pixi.js/lib/scene/graphics/gpu/colorToUniform.mjs
 function color32BitToUniform(abgr, out2, offset) {
   const alpha = (abgr >> 24 & 255) / 255;
   out2[offset++] = (abgr & 255) / 255 * alpha;
@@ -25124,15 +25124,15 @@ function color32BitToUniform(abgr, out2, offset) {
   out2[offset++] = alpha;
 }
 var init_colorToUniform = __esm({
-  "node_modules/pixi.js/lib/scene/graphics/gpu/colorToUniform.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/scene/graphics/gpu/colorToUniform.mjs"() {
     "use strict";
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/shared/renderTarget/GlobalUniformSystem.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/renderTarget/GlobalUniformSystem.mjs
 var GlobalUniformSystem;
 var init_GlobalUniformSystem = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/shared/renderTarget/GlobalUniformSystem.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/renderTarget/GlobalUniformSystem.mjs"() {
     init_Extensions();
     init_Matrix();
     init_Point();
@@ -25264,10 +25264,10 @@ var init_GlobalUniformSystem = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/shared/SchedulerSystem.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/SchedulerSystem.mjs
 var uid2, SchedulerSystem;
 var init_SchedulerSystem = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/shared/SchedulerSystem.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/SchedulerSystem.mjs"() {
     init_Extensions();
     init_Ticker();
     uid2 = 1;
@@ -25353,7 +25353,7 @@ var init_SchedulerSystem = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/utils/sayHello.mjs
+// ../story-reading/node_modules/pixi.js/lib/utils/sayHello.mjs
 function sayHello(type) {
   if (saidHello) {
     return;
@@ -25378,17 +25378,17 @@ function sayHello(type) {
 }
 var saidHello;
 var init_sayHello = __esm({
-  "node_modules/pixi.js/lib/utils/sayHello.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/utils/sayHello.mjs"() {
     init_adapter();
     init_const6();
     saidHello = false;
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/shared/startup/HelloSystem.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/startup/HelloSystem.mjs
 var HelloSystem;
 var init_HelloSystem = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/shared/startup/HelloSystem.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/startup/HelloSystem.mjs"() {
     init_Extensions();
     init_sayHello();
     init_types();
@@ -25426,10 +25426,10 @@ var init_HelloSystem = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/shared/texture/RenderableGCSystem.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/texture/RenderableGCSystem.mjs
 var _RenderableGCSystem, RenderableGCSystem;
 var init_RenderableGCSystem = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/shared/texture/RenderableGCSystem.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/texture/RenderableGCSystem.mjs"() {
     init_Extensions();
     init_deprecation();
     _RenderableGCSystem = class _RenderableGCSystem2 {
@@ -25526,10 +25526,10 @@ var init_RenderableGCSystem = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/shared/texture/TextureGCSystem.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/texture/TextureGCSystem.mjs
 var _TextureGCSystem, TextureGCSystem;
 var init_TextureGCSystem = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/shared/texture/TextureGCSystem.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/texture/TextureGCSystem.mjs"() {
     init_Extensions();
     init_deprecation();
     _TextureGCSystem = class _TextureGCSystem2 {
@@ -25651,10 +25651,10 @@ var init_TextureGCSystem = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/shared/renderTarget/RenderTarget.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/renderTarget/RenderTarget.mjs
 var _RenderTarget, RenderTarget;
 var init_RenderTarget = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/shared/renderTarget/RenderTarget.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/renderTarget/RenderTarget.mjs"() {
     init_eventemitter3();
     init_uid();
     init_TextureSource();
@@ -25891,7 +25891,7 @@ var init_RenderTarget = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/shared/texture/utils/getCanvasTexture.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/texture/utils/getCanvasTexture.mjs
 function getCanvasTexture(canvas, options) {
   if (!canvasCache.has(canvas)) {
     const texture = new Texture({
@@ -25913,7 +25913,7 @@ function getCanvasTexture(canvas, options) {
 }
 var canvasCache;
 var init_getCanvasTexture = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/shared/texture/utils/getCanvasTexture.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/texture/utils/getCanvasTexture.mjs"() {
     init_GlobalResourceRegistry();
     init_CanvasSource();
     init_Texture();
@@ -25922,10 +25922,10 @@ var init_getCanvasTexture = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/shared/view/ViewSystem.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/view/ViewSystem.mjs
 var _ViewSystem, ViewSystem;
 var init_ViewSystem = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/shared/view/ViewSystem.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/view/ViewSystem.mjs"() {
     init_adapter();
     init_Extensions();
     init_Rectangle();
@@ -26069,10 +26069,10 @@ var init_ViewSystem = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/shared/system/SharedSystems.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/system/SharedSystems.mjs
 var SharedSystems, SharedRenderPipes;
 var init_SharedSystems = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/shared/system/SharedSystems.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/system/SharedSystems.mjs"() {
     init_CustomRenderPipe();
     init_RenderGroupPipe();
     init_RenderGroupSystem();
@@ -26120,10 +26120,10 @@ var init_SharedSystems = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/gpu/BindGroupSystem.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/gpu/BindGroupSystem.mjs
 var nextCacheId, GpuBindGroupEntry, BindGroupSystem;
 var init_BindGroupSystem = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/gpu/BindGroupSystem.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/gpu/BindGroupSystem.mjs"() {
     init_Extensions();
     nextCacheId = 0;
     GpuBindGroupEntry = class {
@@ -26259,10 +26259,10 @@ var init_BindGroupSystem = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/utils/data/GCManagedHash.mjs
+// ../story-reading/node_modules/pixi.js/lib/utils/data/GCManagedHash.mjs
 var GCManagedHash;
 var init_GCManagedHash = __esm({
-  "node_modules/pixi.js/lib/utils/data/GCManagedHash.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/utils/data/GCManagedHash.mjs"() {
     "use strict";
     GCManagedHash = class {
       constructor(options) {
@@ -26309,10 +26309,10 @@ var init_GCManagedHash = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/gpu/buffer/GpuBufferSystem.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/gpu/buffer/GpuBufferSystem.mjs
 var GpuBufferData, GpuBufferSystem;
 var init_GpuBufferSystem = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/gpu/buffer/GpuBufferSystem.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/gpu/buffer/GpuBufferSystem.mjs"() {
     init_Extensions();
     init_GCManagedHash();
     init_fastCopy();
@@ -26407,10 +26407,10 @@ var init_GpuBufferSystem = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/gpu/GpuColorMaskSystem.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/gpu/GpuColorMaskSystem.mjs
 var GpuColorMaskSystem;
 var init_GpuColorMaskSystem = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/gpu/GpuColorMaskSystem.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/gpu/GpuColorMaskSystem.mjs"() {
     init_Extensions();
     GpuColorMaskSystem = class {
       constructor(renderer) {
@@ -26436,7 +26436,7 @@ var init_GpuColorMaskSystem = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/utils/browser/isWebKit.mjs
+// ../story-reading/node_modules/pixi.js/lib/utils/browser/isWebKit.mjs
 function isWebKit(range) {
   var _a2;
   const { userAgent } = DOMAdapter.get().getNavigator();
@@ -26458,15 +26458,15 @@ function compareVersions(a2, b2) {
   return 0;
 }
 var init_isWebKit = __esm({
-  "node_modules/pixi.js/lib/utils/browser/isWebKit.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/utils/browser/isWebKit.mjs"() {
     init_adapter();
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/gpu/GpuDeviceSystem.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/gpu/GpuDeviceSystem.mjs
 var tileBasedVendors, GpuDeviceSystem;
 var init_GpuDeviceSystem = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/gpu/GpuDeviceSystem.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/gpu/GpuDeviceSystem.mjs"() {
     init_adapter();
     init_Extensions();
     init_isWebKit();
@@ -26582,10 +26582,10 @@ var init_GpuDeviceSystem = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/gpu/RenderBundle.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/gpu/RenderBundle.mjs
 var RenderBundle;
 var init_RenderBundle = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/gpu/RenderBundle.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/gpu/RenderBundle.mjs"() {
     "use strict";
     RenderBundle = class {
       /**
@@ -26604,10 +26604,10 @@ var init_RenderBundle = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/gpu/GpuEncoderSystem.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/gpu/GpuEncoderSystem.mjs
 var GpuEncoderSystem;
 var init_GpuEncoderSystem = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/gpu/GpuEncoderSystem.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/gpu/GpuEncoderSystem.mjs"() {
     init_Extensions();
     init_warn();
     init_RenderBundle();
@@ -26918,10 +26918,10 @@ var init_GpuEncoderSystem = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/gpu/GpuLimitsSystem.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/gpu/GpuLimitsSystem.mjs
 var GpuLimitsSystem;
 var init_GpuLimitsSystem = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/gpu/GpuLimitsSystem.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/gpu/GpuLimitsSystem.mjs"() {
     init_Extensions();
     GpuLimitsSystem = class {
       constructor(renderer) {
@@ -26967,10 +26967,10 @@ var init_GpuLimitsSystem = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/gpu/GpuStencilSystem.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/gpu/GpuStencilSystem.mjs
 var GpuStencilSystem;
 var init_GpuStencilSystem = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/gpu/GpuStencilSystem.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/gpu/GpuStencilSystem.mjs"() {
     init_Extensions();
     GpuStencilSystem = class {
       constructor(renderer) {
@@ -27011,10 +27011,10 @@ var init_GpuStencilSystem = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/shared/shader/UboSystem.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/shader/UboSystem.mjs
 var UboSystem;
 var init_UboSystem = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/shared/shader/UboSystem.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/shader/UboSystem.mjs"() {
     init_unsafeEvalSupported();
     init_Buffer();
     init_const4();
@@ -27090,7 +27090,7 @@ var init_UboSystem = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/gpu/shader/utils/createUboElementsWGSL.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/gpu/shader/utils/createUboElementsWGSL.mjs
 function createUboElementsWGSL(uniformData) {
   const uboElements = uniformData.map((data) => ({
     data,
@@ -27118,7 +27118,7 @@ function createUboElementsWGSL(uniformData) {
 }
 var WGSL_ALIGN_SIZE_DATA;
 var init_createUboElementsWGSL = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/gpu/shader/utils/createUboElementsWGSL.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/gpu/shader/utils/createUboElementsWGSL.mjs"() {
     "use strict";
     WGSL_ALIGN_SIZE_DATA = {
       i32: { align: 4, size: 4 },
@@ -27159,10 +27159,10 @@ var init_createUboElementsWGSL = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/shared/shader/utils/uniformParsers.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/shader/utils/uniformParsers.mjs
 var uniformParsers;
 var init_uniformParsers = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/shared/shader/utils/uniformParsers.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/shader/utils/uniformParsers.mjs"() {
     "use strict";
     uniformParsers = [
       // uploading pixi matrix object to mat3
@@ -27278,7 +27278,7 @@ var init_uniformParsers = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/shared/shader/utils/compileBufferSync.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/shader/utils/compileBufferSync.mjs
 function compileBufferSync(uboElements, singleSettersMap, arrayGenerationFunction) {
   const funcFragments = [`
         var v = null;
@@ -27336,12 +27336,12 @@ function compileBufferSync(uboElements, singleSettersMap, arrayGenerationFunctio
   );
 }
 var init_compileBufferSync = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/shared/shader/utils/compileBufferSync.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/shader/utils/compileBufferSync.mjs"() {
     init_uniformParsers();
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/shared/shader/utils/uboSyncFunctions.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/shader/utils/uboSyncFunctions.mjs
 function loopMatrix(col, row) {
   const total = col * row;
   return `
@@ -27352,7 +27352,7 @@ function loopMatrix(col, row) {
 }
 var uboSyncFunctionsSTD40, uboSyncFunctionsWGSL;
 var init_uboSyncFunctions = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/shared/shader/utils/uboSyncFunctions.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/shader/utils/uboSyncFunctions.mjs"() {
     "use strict";
     uboSyncFunctionsSTD40 = {
       f32: `
@@ -27435,7 +27435,7 @@ var init_uboSyncFunctions = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/gpu/shader/utils/generateArraySyncWGSL.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/gpu/shader/utils/generateArraySyncWGSL.mjs
 function generateArraySyncWGSL(uboElement, offsetToAdd) {
   const { size, align } = WGSL_ALIGN_SIZE_DATA[uboElement.data.type];
   const remainder = (Math.max(size, align) - size) / 4;
@@ -27459,12 +27459,12 @@ function generateArraySyncWGSL(uboElement, offsetToAdd) {
      `;
 }
 var init_generateArraySyncWGSL = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/gpu/shader/utils/generateArraySyncWGSL.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/gpu/shader/utils/generateArraySyncWGSL.mjs"() {
     init_createUboElementsWGSL();
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/gpu/shader/utils/createUboSyncFunctionWGSL.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/gpu/shader/utils/createUboSyncFunctionWGSL.mjs
 function createUboSyncFunctionWGSL(uboElements) {
   return compileBufferSync(
     uboElements,
@@ -27473,17 +27473,17 @@ function createUboSyncFunctionWGSL(uboElements) {
   );
 }
 var init_createUboSyncFunctionWGSL = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/gpu/shader/utils/createUboSyncFunctionWGSL.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/gpu/shader/utils/createUboSyncFunctionWGSL.mjs"() {
     init_compileBufferSync();
     init_uboSyncFunctions();
     init_generateArraySyncWGSL();
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/gpu/GpuUboSystem.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/gpu/GpuUboSystem.mjs
 var GpuUboSystem;
 var init_GpuUboSystem = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/gpu/GpuUboSystem.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/gpu/GpuUboSystem.mjs"() {
     init_Extensions();
     init_UboSystem();
     init_createUboElementsWGSL();
@@ -27503,10 +27503,10 @@ var init_GpuUboSystem = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/shared/buffer/BufferResource.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/buffer/BufferResource.mjs
 var BufferResource;
 var init_BufferResource = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/shared/buffer/BufferResource.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/buffer/BufferResource.mjs"() {
     init_eventemitter3();
     init_uid();
     BufferResource = class extends eventemitter3_default {
@@ -27574,10 +27574,10 @@ var init_BufferResource = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/gpu/buffer/UboBatch.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/gpu/buffer/UboBatch.mjs
 var UboBatch;
 var init_UboBatch = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/gpu/buffer/UboBatch.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/gpu/buffer/UboBatch.mjs"() {
     "use strict";
     UboBatch = class {
       constructor({ minUniformOffsetAlignment: minUniformOffsetAlignment2 }) {
@@ -27616,10 +27616,10 @@ var init_UboBatch = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/gpu/GpuUniformBatchPipe.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/gpu/GpuUniformBatchPipe.mjs
 var minUniformOffsetAlignment, GpuUniformBatchPipe;
 var init_GpuUniformBatchPipe = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/gpu/GpuUniformBatchPipe.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/gpu/GpuUniformBatchPipe.mjs"() {
     init_Extensions();
     init_Buffer();
     init_BufferResource();
@@ -27744,7 +27744,7 @@ var init_GpuUniformBatchPipe = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/gl/shader/program/ensureAttributes.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/shader/program/ensureAttributes.mjs
 function ensureAttributes(geometry, extractedData) {
   var _a2, _b, _c;
   for (const i2 in geometry.attributes) {
@@ -27782,16 +27782,16 @@ function ensureStartAndStride(geometry) {
   }
 }
 var init_ensureAttributes = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/gl/shader/program/ensureAttributes.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/shader/program/ensureAttributes.mjs"() {
     init_warn();
     init_getAttributeInfoFromFormat();
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/gpu/state/GpuStencilModesToPixi.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/gpu/state/GpuStencilModesToPixi.mjs
 var GpuStencilModesToPixi;
 var init_GpuStencilModesToPixi = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/gpu/state/GpuStencilModesToPixi.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/gpu/state/GpuStencilModesToPixi.mjs"() {
     init_const7();
     GpuStencilModesToPixi = [];
     GpuStencilModesToPixi[STENCIL_MODES.NONE] = void 0;
@@ -27844,7 +27844,7 @@ var init_GpuStencilModesToPixi = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/gpu/pipeline/PipelineSystem.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/gpu/pipeline/PipelineSystem.mjs
 function bakeOverridesIntoSource(source3, overrides) {
   for (const [name, value] of Object.entries(overrides)) {
     const re = new RegExp(
@@ -27876,7 +27876,7 @@ function getBundleStateKey(multiSampleCount, depthStencilFormat, depthReadOnly, 
 }
 var topologyStringToId, emptyOverrides, depthStencilFormatMap, emptyDepthStencilFormatData, colorFormatIds, nextColorFormatId, PipelineSystem;
 var init_PipelineSystem = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/gpu/pipeline/PipelineSystem.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/gpu/pipeline/PipelineSystem.mjs"() {
     init_Extensions();
     init_warn();
     init_ensureAttributes();
@@ -28295,7 +28295,7 @@ var init_PipelineSystem = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/gpu/renderTarget/calculateProjection.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/gpu/renderTarget/calculateProjection.mjs
 function calculateProjection(pm, x2, y2, width, height, flipY) {
   const sign = flipY ? 1 : -1;
   pm.identity();
@@ -28306,27 +28306,27 @@ function calculateProjection(pm, x2, y2, width, height, flipY) {
   return pm;
 }
 var init_calculateProjection = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/gpu/renderTarget/calculateProjection.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/gpu/renderTarget/calculateProjection.mjs"() {
     "use strict";
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/shared/renderTarget/isRenderingToScreen.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/renderTarget/isRenderingToScreen.mjs
 function isRenderingToScreen(renderTarget) {
   if (renderTarget.colorAttachments.length === 0) return false;
   const resource = renderTarget.colorTexture.resource;
   return globalThis.HTMLCanvasElement && resource instanceof HTMLCanvasElement && document.body.contains(resource);
 }
 var init_isRenderingToScreen = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/shared/renderTarget/isRenderingToScreen.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/renderTarget/isRenderingToScreen.mjs"() {
     "use strict";
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/shared/renderTarget/RenderTargetSystem.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/renderTarget/RenderTargetSystem.mjs
 var RenderTargetSystem;
 var init_RenderTargetSystem = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/shared/renderTarget/RenderTargetSystem.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/renderTarget/RenderTargetSystem.mjs"() {
     init_Matrix();
     init_Rectangle();
     init_deprecation();
@@ -28886,10 +28886,10 @@ var init_RenderTargetSystem = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/gpu/texture/GpuMsaaTexture.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/gpu/texture/GpuMsaaTexture.mjs
 var GpuMsaaTexture;
 var init_GpuMsaaTexture = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/gpu/texture/GpuMsaaTexture.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/gpu/texture/GpuMsaaTexture.mjs"() {
     "use strict";
     GpuMsaaTexture = class {
       /**
@@ -28921,10 +28921,10 @@ var init_GpuMsaaTexture = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/gpu/renderTarget/GpuDepthCopy.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/gpu/renderTarget/GpuDepthCopy.mjs
 var GpuDepthCopy;
 var init_GpuDepthCopy = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/gpu/renderTarget/GpuDepthCopy.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/gpu/renderTarget/GpuDepthCopy.mjs"() {
     "use strict";
     GpuDepthCopy = class {
       constructor(renderer) {
@@ -29044,10 +29044,10 @@ var init_GpuDepthCopy = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/gpu/renderTarget/GpuMsaaRestore.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/gpu/renderTarget/GpuMsaaRestore.mjs
 var GpuMsaaRestore;
 var init_GpuMsaaRestore = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/gpu/renderTarget/GpuMsaaRestore.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/gpu/renderTarget/GpuMsaaRestore.mjs"() {
     init_TextureSource();
     GpuMsaaRestore = class {
       constructor(renderer) {
@@ -29183,10 +29183,10 @@ var init_GpuMsaaRestore = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/gpu/renderTarget/GpuRenderTarget.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/gpu/renderTarget/GpuRenderTarget.mjs
 var GpuRenderTarget;
 var init_GpuRenderTarget = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/gpu/renderTarget/GpuRenderTarget.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/gpu/renderTarget/GpuRenderTarget.mjs"() {
     init_const7();
     GpuRenderTarget = class {
       constructor() {
@@ -29204,7 +29204,7 @@ var init_GpuRenderTarget = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/gpu/renderTarget/GpuRenderTargetAdaptor.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/gpu/renderTarget/GpuRenderTargetAdaptor.mjs
 function getCanvasContextFormat(format) {
   if (canvasAllowedFormats[format]) return format;
   const preferred = navigator.gpu.getPreferredCanvasFormat();
@@ -29213,7 +29213,7 @@ function getCanvasContextFormat(format) {
 }
 var canvasAllowedFormats, GpuRenderTargetAdaptor;
 var init_GpuRenderTargetAdaptor = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/gpu/renderTarget/GpuRenderTargetAdaptor.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/gpu/renderTarget/GpuRenderTargetAdaptor.mjs"() {
     init_warn();
     init_const5();
     init_CanvasSource();
@@ -29630,10 +29630,10 @@ var init_GpuRenderTargetAdaptor = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/gpu/renderTarget/GpuRenderTargetSystem.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/gpu/renderTarget/GpuRenderTargetSystem.mjs
 var GpuRenderTargetSystem;
 var init_GpuRenderTargetSystem = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/gpu/renderTarget/GpuRenderTargetSystem.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/gpu/renderTarget/GpuRenderTargetSystem.mjs"() {
     init_Extensions();
     init_RenderTargetSystem();
     init_GpuRenderTargetAdaptor();
@@ -29651,10 +29651,10 @@ var init_GpuRenderTargetSystem = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/gpu/shader/GpuShaderSystem.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/gpu/shader/GpuShaderSystem.mjs
 var GpuShaderSystem;
 var init_GpuShaderSystem = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/gpu/shader/GpuShaderSystem.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/gpu/shader/GpuShaderSystem.mjs"() {
     init_Extensions();
     GpuShaderSystem = class {
       constructor() {
@@ -29691,10 +29691,10 @@ var init_GpuShaderSystem = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/gpu/state/GpuBlendModesToPixi.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/gpu/state/GpuBlendModesToPixi.mjs
 var GpuBlendModesToPixi;
 var init_GpuBlendModesToPixi = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/gpu/state/GpuBlendModesToPixi.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/gpu/state/GpuBlendModesToPixi.mjs"() {
     "use strict";
     GpuBlendModesToPixi = {};
     GpuBlendModesToPixi.normal = {
@@ -29844,10 +29844,10 @@ var init_GpuBlendModesToPixi = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/gpu/state/GpuStateSystem.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/gpu/state/GpuStateSystem.mjs
 var GpuStateSystem;
 var init_GpuStateSystem = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/gpu/state/GpuStateSystem.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/gpu/state/GpuStateSystem.mjs"() {
     init_Extensions();
     init_State();
     init_isIntegerFormat();
@@ -29892,7 +29892,7 @@ var init_GpuStateSystem = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/shared/texture/utils/getTexelRangeRects.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/texture/utils/getTexelRangeRects.mjs
 function getTexelRangeRects(start, end, width, height, out2) {
   start = Math.max(0, start);
   end = Math.min(end, width * height);
@@ -29920,15 +29920,15 @@ function getTexelRangeRects(start, end, width, height, out2) {
   return count2;
 }
 var init_getTexelRangeRects = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/shared/texture/utils/getTexelRangeRects.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/texture/utils/getTexelRangeRects.mjs"() {
     "use strict";
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/gpu/texture/uploaders/gpuUploadBufferImageResource.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/gpu/texture/uploaders/gpuUploadBufferImageResource.mjs
 var tempRects, gpuUploadBufferImageResource;
 var init_gpuUploadBufferImageResource = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/gpu/texture/uploaders/gpuUploadBufferImageResource.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/gpu/texture/uploaders/gpuUploadBufferImageResource.mjs"() {
     init_Rectangle();
     init_getTexelRangeRects();
     tempRects = [new Rectangle(), new Rectangle(), new Rectangle()];
@@ -29972,10 +29972,10 @@ var init_gpuUploadBufferImageResource = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/gpu/texture/uploaders/gpuUploadCompressedTextureResource.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/gpu/texture/uploaders/gpuUploadCompressedTextureResource.mjs
 var blockDataMap, defaultBlockData, gpuUploadCompressedTextureResource;
 var init_gpuUploadCompressedTextureResource = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/gpu/texture/uploaders/gpuUploadCompressedTextureResource.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/gpu/texture/uploaders/gpuUploadCompressedTextureResource.mjs"() {
     "use strict";
     blockDataMap = {
       "bc1-rgba-unorm": { blockBytes: 8, blockWidth: 4, blockHeight: 4 },
@@ -30021,7 +30021,7 @@ var init_gpuUploadCompressedTextureResource = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/gpu/texture/uploaders/gpuUploadCubeTextureResource.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/gpu/texture/uploaders/gpuUploadCubeTextureResource.mjs
 function createGpuUploadCubeTextureResource(uploaders) {
   return {
     type: "cube",
@@ -30038,16 +30038,16 @@ function createGpuUploadCubeTextureResource(uploaders) {
 }
 var FACE_ORDER;
 var init_gpuUploadCubeTextureResource = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/gpu/texture/uploaders/gpuUploadCubeTextureResource.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/gpu/texture/uploaders/gpuUploadCubeTextureResource.mjs"() {
     "use strict";
     FACE_ORDER = ["right", "left", "top", "bottom", "front", "back"];
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/gpu/texture/uploaders/gpuUploadImageSource.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/gpu/texture/uploaders/gpuUploadImageSource.mjs
 var gpuUploadImageResource;
 var init_gpuUploadImageSource = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/gpu/texture/uploaders/gpuUploadImageSource.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/gpu/texture/uploaders/gpuUploadImageSource.mjs"() {
     init_adapter();
     init_warn();
     gpuUploadImageResource = {
@@ -30078,10 +30078,10 @@ var init_gpuUploadImageSource = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/gpu/texture/uploaders/gpuUploadVideoSource.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/gpu/texture/uploaders/gpuUploadVideoSource.mjs
 var gpuUploadVideoResource;
 var init_gpuUploadVideoSource = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/gpu/texture/uploaders/gpuUploadVideoSource.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/gpu/texture/uploaders/gpuUploadVideoSource.mjs"() {
     init_gpuUploadImageSource();
     gpuUploadVideoResource = {
       type: "video",
@@ -30092,7 +30092,7 @@ var init_gpuUploadVideoSource = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/gpu/texture/utils/Gpu3dMipmapGenerator.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/gpu/texture/utils/Gpu3dMipmapGenerator.mjs
 function assertMipmap3dTexture(format, storage) {
   if (!storage) {
     throw new Error("[Gpu3dMipmapGenerator] generating mipmaps for a 3D texture needs storage: true.");
@@ -30103,7 +30103,7 @@ function assertMipmap3dTexture(format, storage) {
 }
 var MIPMAP_3D_FORMATS, WORKGROUP_SIZE, Gpu3dMipmapGenerator;
 var init_Gpu3dMipmapGenerator = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/gpu/texture/utils/Gpu3dMipmapGenerator.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/gpu/texture/utils/Gpu3dMipmapGenerator.mjs"() {
     "use strict";
     MIPMAP_3D_FORMATS = ["rgba8unorm", "rgba16float"];
     WORKGROUP_SIZE = 4;
@@ -30198,10 +30198,10 @@ var init_Gpu3dMipmapGenerator = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/gpu/texture/utils/GpuMipmapGenerator.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/gpu/texture/utils/GpuMipmapGenerator.mjs
 var GpuMipmapGenerator;
 var init_GpuMipmapGenerator = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/gpu/texture/utils/GpuMipmapGenerator.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/gpu/texture/utils/GpuMipmapGenerator.mjs"() {
     "use strict";
     GpuMipmapGenerator = class {
       constructor(device) {
@@ -30361,7 +30361,7 @@ var init_GpuMipmapGenerator = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/gpu/texture/GpuTextureSystem.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/gpu/texture/GpuTextureSystem.mjs
 function srgbViewFormat(format) {
   return SRGB_CAPABLE.test(format) ? [`${format}-srgb`] : void 0;
 }
@@ -30370,7 +30370,7 @@ function getViewDescriptorKey(viewDescriptor) {
 }
 var GPUTextureGpuData, SRGB_CAPABLE, _GpuTextureSystem, GpuTextureSystem;
 var init_GpuTextureSystem = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/gpu/texture/GpuTextureSystem.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/gpu/texture/GpuTextureSystem.mjs"() {
     init_adapter();
     init_Extensions();
     init_GCManagedHash();
@@ -30699,14 +30699,14 @@ var init_GpuTextureSystem = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/gpu/WebGPURenderer.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/gpu/WebGPURenderer.mjs
 var WebGPURenderer_exports = {};
 __export(WebGPURenderer_exports, {
   WebGPURenderer: () => WebGPURenderer
 });
 var DefaultWebGPUSystems, DefaultWebGPUPipes, DefaultWebGPUAdapters, systems, renderPipes, renderPipeAdaptors, loaders, WebGPURenderer;
 var init_WebGPURenderer = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/gpu/WebGPURenderer.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/gpu/WebGPURenderer.mjs"() {
     init_Extensions();
     init_GpuGraphicsAdaptor();
     init_GpuMeshAdapter();
@@ -30771,10 +30771,10 @@ var init_WebGPURenderer = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/scene/graphics/gl/AbstractGlGraphicsAdaptor.mjs
+// ../story-reading/node_modules/pixi.js/lib/scene/graphics/gl/AbstractGlGraphicsAdaptor.mjs
 var AbstractGlGraphicsAdaptor;
 var init_AbstractGlGraphicsAdaptor = __esm({
-  "node_modules/pixi.js/lib/scene/graphics/gl/AbstractGlGraphicsAdaptor.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/scene/graphics/gl/AbstractGlGraphicsAdaptor.mjs"() {
     "use strict";
     AbstractGlGraphicsAdaptor = class {
       /**
@@ -30814,10 +30814,10 @@ var init_AbstractGlGraphicsAdaptor = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/scene/graphics/gl/GlGraphicsAdaptor.mjs
+// ../story-reading/node_modules/pixi.js/lib/scene/graphics/gl/GlGraphicsAdaptor.mjs
 var GlGraphicsAdaptor;
 var init_GlGraphicsAdaptor = __esm({
-  "node_modules/pixi.js/lib/scene/graphics/gl/GlGraphicsAdaptor.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/scene/graphics/gl/GlGraphicsAdaptor.mjs"() {
     init_Extensions();
     init_Matrix();
     init_compileHighShaderToProgram();
@@ -30867,10 +30867,10 @@ var init_GlGraphicsAdaptor = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/scene/mesh/gl/GlMeshAdaptor.mjs
+// ../story-reading/node_modules/pixi.js/lib/scene/mesh/gl/GlMeshAdaptor.mjs
 var GlMeshAdaptor;
 var init_GlMeshAdaptor = __esm({
-  "node_modules/pixi.js/lib/scene/mesh/gl/GlMeshAdaptor.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/scene/mesh/gl/GlMeshAdaptor.mjs"() {
     init_Extensions();
     init_Matrix();
     init_compileHighShaderToProgram();
@@ -30936,10 +30936,10 @@ var init_GlMeshAdaptor = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/batcher/gl/GlBatchAdaptor.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/batcher/gl/GlBatchAdaptor.mjs
 var GlBatchAdaptor;
 var init_GlBatchAdaptor = __esm({
-  "node_modules/pixi.js/lib/rendering/batcher/gl/GlBatchAdaptor.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/batcher/gl/GlBatchAdaptor.mjs"() {
     init_Extensions();
     init_State();
     GlBatchAdaptor = class {
@@ -30984,10 +30984,10 @@ var init_GlBatchAdaptor = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/gl/buffer/const.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/buffer/const.mjs
 var BUFFER_TYPE;
 var init_const8 = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/gl/buffer/const.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/buffer/const.mjs"() {
     "use strict";
     BUFFER_TYPE = /* @__PURE__ */ ((BUFFER_TYPE2) => {
       BUFFER_TYPE2[BUFFER_TYPE2["ELEMENT_ARRAY_BUFFER"] = 34963] = "ELEMENT_ARRAY_BUFFER";
@@ -30998,10 +30998,10 @@ var init_const8 = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/gl/buffer/GlBuffer.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/buffer/GlBuffer.mjs
 var GlBuffer;
 var init_GlBuffer = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/gl/buffer/GlBuffer.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/buffer/GlBuffer.mjs"() {
     "use strict";
     GlBuffer = class {
       constructor(buffer, type) {
@@ -31020,10 +31020,10 @@ var init_GlBuffer = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/gl/buffer/GlBufferSystem.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/buffer/GlBufferSystem.mjs
 var GlBufferSystem;
 var init_GlBufferSystem = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/gl/buffer/GlBufferSystem.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/buffer/GlBufferSystem.mjs"() {
     init_Extensions();
     init_GCManagedHash();
     init_const4();
@@ -31220,10 +31220,10 @@ var init_GlBufferSystem = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/gl/context/GlContextSystem.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/context/GlContextSystem.mjs
 var _GlContextSystem, GlContextSystem;
 var init_GlContextSystem = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/gl/context/GlContextSystem.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/context/GlContextSystem.mjs"() {
     init_adapter();
     init_Extensions();
     init_warn();
@@ -31497,10 +31497,10 @@ var init_GlContextSystem = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/gl/texture/const.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/texture/const.mjs
 var GL_FORMATS, GL_TARGETS, GL_TYPES;
 var init_const9 = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/gl/texture/const.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/texture/const.mjs"() {
     "use strict";
     GL_FORMATS = /* @__PURE__ */ ((GL_FORMATS2) => {
       GL_FORMATS2[GL_FORMATS2["RGBA"] = 6408] = "RGBA";
@@ -31553,14 +31553,14 @@ var init_const9 = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/gl/geometry/utils/getGlTypeFromFormat.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/geometry/utils/getGlTypeFromFormat.mjs
 function getGlTypeFromFormat(format) {
   var _a2;
   return (_a2 = infoMap[format]) != null ? _a2 : infoMap.float32;
 }
 var infoMap;
 var init_getGlTypeFromFormat = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/gl/geometry/utils/getGlTypeFromFormat.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/geometry/utils/getGlTypeFromFormat.mjs"() {
     init_const9();
     infoMap = {
       uint8x2: GL_TYPES.UNSIGNED_BYTE,
@@ -31597,10 +31597,10 @@ var init_getGlTypeFromFormat = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/gl/geometry/GlGeometrySystem.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/geometry/GlGeometrySystem.mjs
 var topologyToGlMap, GlGeometryGpuData, GlGeometrySystem;
 var init_GlGeometrySystem = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/gl/geometry/GlGeometrySystem.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/geometry/GlGeometrySystem.mjs"() {
     init_Extensions();
     init_GCManagedHash();
     init_getAttributeInfoFromFormat();
@@ -31900,10 +31900,10 @@ var init_GlGeometrySystem = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/gl/GlBackBufferSystem.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/GlBackBufferSystem.mjs
 var bigTriangleGeometry, _GlBackBufferSystem, GlBackBufferSystem;
 var init_GlBackBufferSystem = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/gl/GlBackBufferSystem.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/GlBackBufferSystem.mjs"() {
     init_Extensions();
     init_warn();
     init_Geometry();
@@ -32041,10 +32041,10 @@ var init_GlBackBufferSystem = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/gl/GlColorMaskSystem.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/GlColorMaskSystem.mjs
 var GlColorMaskSystem;
 var init_GlColorMaskSystem = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/gl/GlColorMaskSystem.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/GlColorMaskSystem.mjs"() {
     init_Extensions();
     GlColorMaskSystem = class {
       constructor(renderer) {
@@ -32071,10 +32071,10 @@ var init_GlColorMaskSystem = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/gl/GlEncoderSystem.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/GlEncoderSystem.mjs
 var GlEncoderSystem;
 var init_GlEncoderSystem = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/gl/GlEncoderSystem.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/GlEncoderSystem.mjs"() {
     init_Extensions();
     GlEncoderSystem = class {
       constructor(renderer) {
@@ -32109,10 +32109,10 @@ var init_GlEncoderSystem = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/gl/GlLimitsSystem.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/GlLimitsSystem.mjs
 var GlLimitsSystem;
 var init_GlLimitsSystem = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/gl/GlLimitsSystem.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/GlLimitsSystem.mjs"() {
     init_Extensions();
     init_checkMaxIfStatementsInShader();
     GlLimitsSystem = class {
@@ -32139,10 +32139,10 @@ var init_GlLimitsSystem = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/gl/GlStencilSystem.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/GlStencilSystem.mjs
 var GlStencilSystem;
 var init_GlStencilSystem = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/gl/GlStencilSystem.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/GlStencilSystem.mjs"() {
     init_Extensions();
     init_GpuStencilModesToPixi();
     init_const7();
@@ -32236,7 +32236,7 @@ var init_GlStencilSystem = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/gl/shader/utils/createUboElementsSTD40.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/shader/utils/createUboElementsSTD40.mjs
 function createUboElementsSTD40(uniformData) {
   const uboElements = uniformData.map((data) => ({
     data,
@@ -32271,7 +32271,7 @@ function createUboElementsSTD40(uniformData) {
 }
 var WGSL_TO_STD40_SIZE;
 var init_createUboElementsSTD40 = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/gl/shader/utils/createUboElementsSTD40.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/shader/utils/createUboElementsSTD40.mjs"() {
     "use strict";
     WGSL_TO_STD40_SIZE = {
       f32: 4,
@@ -32309,7 +32309,7 @@ var init_createUboElementsSTD40 = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/gl/shader/utils/generateArraySyncSTD40.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/shader/utils/generateArraySyncSTD40.mjs
 function generateArraySyncSTD40(uboElement, offsetToAdd) {
   const rowSize = Math.max(WGSL_TO_STD40_SIZE[uboElement.data.type] / 16, 1);
   const elementSize = uboElement.data.value.length / uboElement.data.size;
@@ -32334,12 +32334,12 @@ function generateArraySyncSTD40(uboElement, offsetToAdd) {
     `;
 }
 var init_generateArraySyncSTD40 = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/gl/shader/utils/generateArraySyncSTD40.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/shader/utils/generateArraySyncSTD40.mjs"() {
     init_createUboElementsSTD40();
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/gl/shader/utils/createUboSyncSTD40.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/shader/utils/createUboSyncSTD40.mjs
 function createUboSyncFunctionSTD40(uboElements) {
   return compileBufferSync(
     uboElements,
@@ -32348,17 +32348,17 @@ function createUboSyncFunctionSTD40(uboElements) {
   );
 }
 var init_createUboSyncSTD40 = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/gl/shader/utils/createUboSyncSTD40.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/shader/utils/createUboSyncSTD40.mjs"() {
     init_compileBufferSync();
     init_uboSyncFunctions();
     init_generateArraySyncSTD40();
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/gl/GlUboSystem.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/GlUboSystem.mjs
 var GlUboSystem;
 var init_GlUboSystem = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/gl/GlUboSystem.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/GlUboSystem.mjs"() {
     init_Extensions();
     init_UboSystem();
     init_createUboElementsSTD40();
@@ -32378,10 +32378,10 @@ var init_GlUboSystem = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/gl/GlRenderTarget.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/GlRenderTarget.mjs
 var GlRenderTarget;
 var init_GlRenderTarget = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/gl/GlRenderTarget.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/GlRenderTarget.mjs"() {
     init_const7();
     GlRenderTarget = class {
       constructor() {
@@ -32400,10 +32400,10 @@ var init_GlRenderTarget = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/gl/renderTarget/GlRenderTargetAdaptor.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/renderTarget/GlRenderTargetAdaptor.mjs
 var GlRenderTargetAdaptor;
 var init_GlRenderTargetAdaptor = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/gl/renderTarget/GlRenderTargetAdaptor.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/renderTarget/GlRenderTargetAdaptor.mjs"() {
     init_Rectangle();
     init_warn();
     init_CanvasSource();
@@ -33103,10 +33103,10 @@ var init_GlRenderTargetAdaptor = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/gl/renderTarget/GlRenderTargetSystem.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/renderTarget/GlRenderTargetSystem.mjs
 var GlRenderTargetSystem;
 var init_GlRenderTargetSystem = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/gl/renderTarget/GlRenderTargetSystem.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/renderTarget/GlRenderTargetSystem.mjs"() {
     init_Extensions();
     init_RenderTargetSystem();
     init_GlRenderTargetAdaptor();
@@ -33128,10 +33128,10 @@ var init_GlRenderTargetSystem = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/shared/texture/TextureView.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/texture/TextureView.mjs
 var TextureView;
 var init_TextureView = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/shared/texture/TextureView.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/texture/TextureView.mjs"() {
     init_eventemitter3();
     init_uid();
     TextureView = class extends eventemitter3_default {
@@ -33173,7 +33173,7 @@ var init_TextureView = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/gl/shader/GenerateShaderSyncCode.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/shader/GenerateShaderSyncCode.mjs
 function invert(layout) {
   const names = {};
   for (const name in layout) names[layout[name]] = name;
@@ -33237,7 +33237,7 @@ function generateShaderSyncCode(shader, shaderSystem) {
   return new Function("r", "s", "sD", functionSource);
 }
 var init_GenerateShaderSyncCode = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/gl/shader/GenerateShaderSyncCode.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/shader/GenerateShaderSyncCode.mjs"() {
     init_BufferResource();
     init_UniformGroup();
     init_TextureSource();
@@ -33245,10 +33245,10 @@ var init_GenerateShaderSyncCode = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/gl/shader/GlProgramData.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/shader/GlProgramData.mjs
 var GlProgramData;
 var init_GlProgramData = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/gl/shader/GlProgramData.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/shader/GlProgramData.mjs"() {
     "use strict";
     GlProgramData = class {
       /**
@@ -33273,7 +33273,7 @@ var init_GlProgramData = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/gl/shader/program/compileShader.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/shader/program/compileShader.mjs
 function compileShader(gl, type, src) {
   const shader = gl.createShader(type);
   gl.shaderSource(shader, src);
@@ -33281,12 +33281,12 @@ function compileShader(gl, type, src) {
   return shader;
 }
 var init_compileShader = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/gl/shader/program/compileShader.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/shader/program/compileShader.mjs"() {
     "use strict";
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/gl/shader/program/defaultValue.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/shader/program/defaultValue.mjs
 function booleanArray(size) {
   const array = new Array(size);
   for (let i2 = 0; i2 < array.length; i2++) {
@@ -33372,12 +33372,12 @@ function defaultValue(type, size) {
   return null;
 }
 var init_defaultValue = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/gl/shader/program/defaultValue.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/shader/program/defaultValue.mjs"() {
     "use strict";
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/gl/shader/program/mapType.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/shader/program/mapType.mjs
 function mapType(gl, type) {
   if (!GL_TABLE) {
     const typeNames = Object.keys(GL_TO_GLSL_TYPES);
@@ -33395,7 +33395,7 @@ function mapGlToVertexFormat(gl, type) {
 }
 var GL_TABLE, GL_TO_GLSL_TYPES, GLSL_TO_VERTEX_TYPES;
 var init_mapType = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/gl/shader/program/mapType.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/shader/program/mapType.mjs"() {
     "use strict";
     GL_TABLE = null;
     GL_TO_GLSL_TYPES = {
@@ -33455,7 +33455,7 @@ var init_mapType = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/gl/shader/program/extractAttributesFromGlProgram.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/shader/program/extractAttributesFromGlProgram.mjs
 function extractAttributesFromGlProgram(program, gl, sortAttributes = false) {
   const attributes = {};
   const totalAttributes = gl.getProgramParameter(program, gl.ACTIVE_ATTRIBUTES);
@@ -33491,13 +33491,13 @@ function extractAttributesFromGlProgram(program, gl, sortAttributes = false) {
   return attributes;
 }
 var init_extractAttributesFromGlProgram = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/gl/shader/program/extractAttributesFromGlProgram.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/shader/program/extractAttributesFromGlProgram.mjs"() {
     init_getAttributeInfoFromFormat();
     init_mapType();
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/gl/shader/program/getUboData.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/shader/program/getUboData.mjs
 function getUboData(program, gl, firstBinding = 0) {
   if (!gl.ACTIVE_UNIFORM_BLOCKS) return {};
   const uniformBlocks = {};
@@ -33516,12 +33516,12 @@ function getUboData(program, gl, firstBinding = 0) {
   return uniformBlocks;
 }
 var init_getUboData = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/gl/shader/program/getUboData.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/shader/program/getUboData.mjs"() {
     "use strict";
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/gl/shader/program/getUniformData.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/shader/program/getUniformData.mjs
 function getUniformData(program, gl) {
   const uniforms = {};
   const totalUniforms = gl.getProgramParameter(program, gl.ACTIVE_UNIFORMS);
@@ -33542,13 +33542,13 @@ function getUniformData(program, gl) {
   return uniforms;
 }
 var init_getUniformData = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/gl/shader/program/getUniformData.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/shader/program/getUniformData.mjs"() {
     init_defaultValue();
     init_mapType();
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/gl/shader/program/logProgramError.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/shader/program/logProgramError.mjs
 function logPrettyShaderError(gl, shader) {
   var _a2;
   const rawSource = gl.getShaderSource(shader);
@@ -33594,12 +33594,12 @@ function logProgramError(gl, program, vertexShader, fragmentShader) {
   }
 }
 var init_logProgramError = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/gl/shader/program/logProgramError.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/shader/program/logProgramError.mjs"() {
     "use strict";
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/gl/shader/program/generateProgram.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/shader/program/generateProgram.mjs
 function generateProgram(gl, program) {
   const glVertShader = compileShader(gl, gl.VERTEX_SHADER, program.vertex);
   const glFragShader = compileShader(gl, gl.FRAGMENT_SHADER, program.fragment);
@@ -33647,7 +33647,7 @@ function generateProgram(gl, program) {
   return glProgram;
 }
 var init_generateProgram = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/gl/shader/program/generateProgram.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/shader/program/generateProgram.mjs"() {
     init_warn();
     init_GlProgramData();
     init_compileShader();
@@ -33659,10 +33659,10 @@ var init_generateProgram = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/gl/shader/GlShaderSystem.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/shader/GlShaderSystem.mjs
 var defaultSyncData, GlShaderSystem;
 var init_GlShaderSystem = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/gl/shader/GlShaderSystem.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/shader/GlShaderSystem.mjs"() {
     init_Extensions();
     init_warn();
     init_GenerateShaderSyncCode();
@@ -33787,10 +33787,10 @@ var init_GlShaderSystem = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/gl/shader/utils/generateUniformsSyncTypes.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/shader/utils/generateUniformsSyncTypes.mjs
 var UNIFORM_TO_SINGLE_SETTERS, UNIFORM_TO_ARRAY_SETTERS;
 var init_generateUniformsSyncTypes = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/gl/shader/utils/generateUniformsSyncTypes.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/shader/utils/generateUniformsSyncTypes.mjs"() {
     "use strict";
     UNIFORM_TO_SINGLE_SETTERS = {
       f32: `if (cv !== v) {
@@ -33909,7 +33909,7 @@ var init_generateUniformsSyncTypes = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/gl/shader/utils/generateUniformsSync.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/shader/utils/generateUniformsSync.mjs
 function generateUniformsSync(group, uniformData) {
   const funcFragments = [`
         var v = null;
@@ -33961,7 +33961,7 @@ function generateUniformsSync(group, uniformData) {
   return new Function("ud", "uv", "renderer", "syncData", funcFragments.join("\n"));
 }
 var init_generateUniformsSync = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/gl/shader/utils/generateUniformsSync.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/shader/utils/generateUniformsSync.mjs"() {
     init_BufferResource();
     init_UniformGroup();
     init_uniformParsers();
@@ -33969,10 +33969,10 @@ var init_generateUniformsSync = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/gl/shader/GlUniformGroupSystem.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/shader/GlUniformGroupSystem.mjs
 var GlUniformGroupSystem;
 var init_GlUniformGroupSystem = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/gl/shader/GlUniformGroupSystem.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/shader/GlUniformGroupSystem.mjs"() {
     init_Extensions();
     init_generateUniformsSync();
     GlUniformGroupSystem = class {
@@ -34057,7 +34057,7 @@ var init_GlUniformGroupSystem = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/gl/state/mapWebGLBlendModesToPixi.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/state/mapWebGLBlendModesToPixi.mjs
 function mapWebGLBlendModesToPixi(gl) {
   const blendMap = {};
   blendMap.normal = [gl.ONE, gl.ONE_MINUS_SRC_ALPHA];
@@ -34083,15 +34083,15 @@ function mapWebGLBlendModesToPixi(gl) {
   return blendMap;
 }
 var init_mapWebGLBlendModesToPixi = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/gl/state/mapWebGLBlendModesToPixi.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/state/mapWebGLBlendModesToPixi.mjs"() {
     init_adapter();
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/gl/state/GlStateSystem.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/state/GlStateSystem.mjs
 var BLEND2, OFFSET2, CULLING2, DEPTH_TEST2, WINDING2, DEPTH_MASK2, _GlStateSystem, GlStateSystem;
 var init_GlStateSystem = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/gl/state/GlStateSystem.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/state/GlStateSystem.mjs"() {
     init_Extensions();
     init_State();
     init_mapWebGLBlendModesToPixi();
@@ -34326,10 +34326,10 @@ var init_GlStateSystem = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/gl/texture/GlTexture.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/texture/GlTexture.mjs
 var GlTexture;
 var init_GlTexture = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/gl/texture/GlTexture.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/texture/GlTexture.mjs"() {
     init_const9();
     GlTexture = class {
       constructor(texture) {
@@ -34352,10 +34352,10 @@ var init_GlTexture = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/gl/texture/uploaders/glUploadBufferImageResource.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/texture/uploaders/glUploadBufferImageResource.mjs
 var tempRects2, glUploadBufferImageResource;
 var init_glUploadBufferImageResource = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/gl/texture/uploaders/glUploadBufferImageResource.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/texture/uploaders/glUploadBufferImageResource.mjs"() {
     init_Rectangle();
     init_getTexelRangeRects();
     init_const9();
@@ -34457,10 +34457,10 @@ var init_glUploadBufferImageResource = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/gl/texture/uploaders/glUploadCompressedTextureResource.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/texture/uploaders/glUploadCompressedTextureResource.mjs
 var compressedFormatMap, glUploadCompressedTextureResource;
 var init_glUploadCompressedTextureResource = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/gl/texture/uploaders/glUploadCompressedTextureResource.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/texture/uploaders/glUploadCompressedTextureResource.mjs"() {
     "use strict";
     compressedFormatMap = {
       "bc1-rgba-unorm": true,
@@ -34561,7 +34561,7 @@ var init_glUploadCompressedTextureResource = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/gl/texture/uploaders/glUploadCubeTextureResource.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/texture/uploaders/glUploadCubeTextureResource.mjs
 function createGlUploadCubeTextureResource(uploaders) {
   return {
     id: "cube",
@@ -34592,13 +34592,13 @@ function createGlUploadCubeTextureResource(uploaders) {
 }
 var FACE_ORDER2;
 var init_glUploadCubeTextureResource = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/gl/texture/uploaders/glUploadCubeTextureResource.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/texture/uploaders/glUploadCubeTextureResource.mjs"() {
     init_const9();
     FACE_ORDER2 = ["right", "left", "top", "bottom", "front", "back"];
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/gl/texture/uploaders/glUploadImageResource.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/texture/uploaders/glUploadImageResource.mjs
 function uploadImageWebGL2(gl, target, glTexture, textureWidth, textureHeight, resourceWidth, resourceHeight, resource, needsAllocation, resourceFitsTexture) {
   if (!resourceFitsTexture) {
     if (needsAllocation) {
@@ -34700,7 +34700,7 @@ function uploadImageWebGL1(gl, target, glTexture, textureWidth, textureHeight, _
 }
 var glUploadImageResource;
 var init_glUploadImageResource = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/gl/texture/uploaders/glUploadImageResource.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/texture/uploaders/glUploadImageResource.mjs"() {
     "use strict";
     glUploadImageResource = {
       id: "image",
@@ -34734,21 +34734,21 @@ var init_glUploadImageResource = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/utils/browser/isSafari.mjs
+// ../story-reading/node_modules/pixi.js/lib/utils/browser/isSafari.mjs
 function isSafari() {
   const { userAgent } = DOMAdapter.get().getNavigator();
   return /^((?!chrome|android).)*safari/i.test(userAgent);
 }
 var init_isSafari = __esm({
-  "node_modules/pixi.js/lib/utils/browser/isSafari.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/utils/browser/isSafari.mjs"() {
     init_adapter();
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/gl/texture/uploaders/glUploadVideoResource.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/texture/uploaders/glUploadVideoResource.mjs
 var defaultForceAllocation, glUploadVideoResource;
 var init_glUploadVideoResource = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/gl/texture/uploaders/glUploadVideoResource.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/texture/uploaders/glUploadVideoResource.mjs"() {
     init_isSafari();
     init_glUploadImageResource();
     defaultForceAllocation = isSafari();
@@ -34776,10 +34776,10 @@ var init_glUploadVideoResource = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/gl/texture/utils/pixiToGlMaps.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/texture/utils/pixiToGlMaps.mjs
 var scaleModeToGlFilter, mipmapScaleModeToGlFilter, wrapModeToGlAddress, compareModeToGlCompare;
 var init_pixiToGlMaps = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/gl/texture/utils/pixiToGlMaps.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/texture/utils/pixiToGlMaps.mjs"() {
     "use strict";
     scaleModeToGlFilter = {
       linear: 9729,
@@ -34813,7 +34813,7 @@ var init_pixiToGlMaps = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/gl/texture/utils/applyStyleParams.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/texture/utils/applyStyleParams.mjs
 function applyStyleParams(style, gl, mipmaps, anisotropicExt, glFunctionName, firstParam, forceClamp, firstCreation) {
   const castParam = firstParam;
   if (!firstCreation || style.addressModeU !== "repeat" || style.addressModeV !== "repeat" || style.addressModeW !== "repeat") {
@@ -34847,12 +34847,12 @@ function applyStyleParams(style, gl, mipmaps, anisotropicExt, glFunctionName, fi
   }
 }
 var init_applyStyleParams = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/gl/texture/utils/applyStyleParams.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/texture/utils/applyStyleParams.mjs"() {
     init_pixiToGlMaps();
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/gl/texture/utils/mapFormatToGlFormat.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/texture/utils/mapFormatToGlFormat.mjs
 function mapFormatToGlFormat(gl) {
   return {
     // 8-bit formats
@@ -34907,12 +34907,12 @@ function mapFormatToGlFormat(gl) {
   };
 }
 var init_mapFormatToGlFormat = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/gl/texture/utils/mapFormatToGlFormat.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/texture/utils/mapFormatToGlFormat.mjs"() {
     "use strict";
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/gl/texture/utils/mapFormatToGlInternalFormat.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/texture/utils/mapFormatToGlInternalFormat.mjs
 function mapFormatToGlInternalFormat(gl, extensions2) {
   let srgb = {};
   let bgra8unorm = gl.RGBA;
@@ -35045,12 +35045,12 @@ function mapFormatToGlInternalFormat(gl, extensions2) {
   };
 }
 var init_mapFormatToGlInternalFormat = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/gl/texture/utils/mapFormatToGlInternalFormat.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/texture/utils/mapFormatToGlInternalFormat.mjs"() {
     init_adapter();
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/gl/texture/utils/mapFormatToGlType.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/texture/utils/mapFormatToGlType.mjs
 function mapFormatToGlType(gl) {
   return {
     // 8-bit formats
@@ -35105,12 +35105,12 @@ function mapFormatToGlType(gl) {
   };
 }
 var init_mapFormatToGlType = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/gl/texture/utils/mapFormatToGlType.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/texture/utils/mapFormatToGlType.mjs"() {
     "use strict";
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/gl/texture/utils/mapViewDimensionToGlTarget.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/texture/utils/mapViewDimensionToGlTarget.mjs
 function mapViewDimensionToGlTarget(gl) {
   return {
     "2d": gl.TEXTURE_2D,
@@ -35123,15 +35123,15 @@ function mapViewDimensionToGlTarget(gl) {
   };
 }
 var init_mapViewDimensionToGlTarget = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/gl/texture/utils/mapViewDimensionToGlTarget.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/texture/utils/mapViewDimensionToGlTarget.mjs"() {
     "use strict";
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/gl/texture/GlTextureSystem.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/texture/GlTextureSystem.mjs
 var BYTES_PER_PIXEL, _GlTextureSystem, GlTextureSystem;
 var init_GlTextureSystem = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/gl/texture/GlTextureSystem.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/texture/GlTextureSystem.mjs"() {
     init_adapter();
     init_Extensions();
     init_GCManagedHash();
@@ -35625,14 +35625,14 @@ var init_GlTextureSystem = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/gl/WebGLRenderer.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/WebGLRenderer.mjs
 var WebGLRenderer_exports = {};
 __export(WebGLRenderer_exports, {
   WebGLRenderer: () => WebGLRenderer
 });
 var DefaultWebGLSystems, DefaultWebGLPipes, DefaultWebGLAdapters, systems2, renderPipes2, renderPipeAdaptors2, loaders2, WebGLRenderer;
 var init_WebGLRenderer = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/gl/WebGLRenderer.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/gl/WebGLRenderer.mjs"() {
     init_Extensions();
     init_GlGraphicsAdaptor();
     init_GlMeshAdaptor();
@@ -35698,17 +35698,17 @@ var init_WebGLRenderer = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/scene/graphics/shared/const.mjs
+// ../story-reading/node_modules/pixi.js/lib/scene/graphics/shared/const.mjs
 var closePointEps, curveEps;
 var init_const10 = __esm({
-  "node_modules/pixi.js/lib/scene/graphics/shared/const.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/scene/graphics/shared/const.mjs"() {
     "use strict";
     closePointEps = 1e-4;
     curveEps = 1e-4;
   }
 });
 
-// node_modules/pixi.js/lib/scene/graphics/shared/buildCommands/buildLine.mjs
+// ../story-reading/node_modules/pixi.js/lib/scene/graphics/shared/buildCommands/buildLine.mjs
 function square(x2, y2, nx, ny, innerWeight, outerWeight, clockwise, verts) {
   const ix = x2 - nx * innerWeight;
   const iy = y2 - ny * innerWeight;
@@ -36064,14 +36064,14 @@ function buildLine(points, lineStyle, flipAlignment, closed, vertices, indices) 
   }
 }
 var init_buildLine = __esm({
-  "node_modules/pixi.js/lib/scene/graphics/shared/buildCommands/buildLine.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/scene/graphics/shared/buildCommands/buildLine.mjs"() {
     init_getOrientationOfPoints();
     init_Point();
     init_const10();
   }
 });
 
-// node_modules/pixi.js/lib/scene/graphics/shared/fill/FillGradient.mjs
+// ../story-reading/node_modules/pixi.js/lib/scene/graphics/shared/fill/FillGradient.mjs
 function addColorStops(gradient, colorStops) {
   for (let i2 = 0; i2 < colorStops.length; i2++) {
     const stop = colorStops[i2];
@@ -36100,7 +36100,7 @@ function ensureGradientOptions(args) {
 }
 var emptyColorStops, _FillGradient, FillGradient;
 var init_FillGradient = __esm({
-  "node_modules/pixi.js/lib/scene/graphics/shared/fill/FillGradient.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/scene/graphics/shared/fill/FillGradient.mjs"() {
     init_Color();
     init_adapter();
     init_Matrix();
@@ -36309,13 +36309,13 @@ var init_FillGradient = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/scene/graphics/shared/fill/FillPattern.mjs
+// ../story-reading/node_modules/pixi.js/lib/scene/graphics/shared/fill/FillPattern.mjs
 function isFillPatternOptions(value) {
   return value.texture !== void 0;
 }
 var repetitionMap, FillPattern;
 var init_FillPattern = __esm({
-  "node_modules/pixi.js/lib/scene/graphics/shared/fill/FillPattern.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/scene/graphics/shared/fill/FillPattern.mjs"() {
     init_Matrix();
     init_uid();
     repetitionMap = {
@@ -36392,7 +36392,7 @@ var init_FillPattern = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/shared/geometry/utils/buildUvs.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/geometry/utils/buildUvs.mjs
 function buildUvs(vertices, verticesStride, verticesOffset, uvs, uvsOffset, uvsStride, size, matrix = null) {
   let index = 0;
   verticesOffset *= verticesStride;
@@ -36424,12 +36424,12 @@ function buildSimpleUvs(uvs, uvsOffset, uvsStride, size) {
   }
 }
 var init_buildUvs = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/shared/geometry/utils/buildUvs.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/geometry/utils/buildUvs.mjs"() {
     "use strict";
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/shared/geometry/utils/transformVertices.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/geometry/utils/transformVertices.mjs
 function transformVertices(vertices, m2, offset, stride, size) {
   const a2 = m2.a;
   const b2 = m2.b;
@@ -36450,15 +36450,15 @@ function transformVertices(vertices, m2, offset, stride, size) {
   }
 }
 var init_transformVertices = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/shared/geometry/utils/transformVertices.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/shared/geometry/utils/transformVertices.mjs"() {
     "use strict";
   }
 });
 
-// node_modules/pixi.js/lib/scene/graphics/shared/AbstractBatchableGraphics.mjs
+// ../story-reading/node_modules/pixi.js/lib/scene/graphics/shared/AbstractBatchableGraphics.mjs
 var identityMatrix2, AbstractBatchableGraphics;
 var init_AbstractBatchableGraphics = __esm({
-  "node_modules/pixi.js/lib/scene/graphics/shared/AbstractBatchableGraphics.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/scene/graphics/shared/AbstractBatchableGraphics.mjs"() {
     init_Matrix();
     init_multiplyHexColors();
     identityMatrix2 = new Matrix();
@@ -36505,10 +36505,10 @@ var init_AbstractBatchableGraphics = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/scene/graphics/shared/BatchableGraphics.mjs
+// ../story-reading/node_modules/pixi.js/lib/scene/graphics/shared/BatchableGraphics.mjs
 var BatchableGraphics;
 var init_BatchableGraphics = __esm({
-  "node_modules/pixi.js/lib/scene/graphics/shared/BatchableGraphics.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/scene/graphics/shared/BatchableGraphics.mjs"() {
     init_AbstractBatchableGraphics();
     BatchableGraphics = class extends AbstractBatchableGraphics {
       constructor() {
@@ -36543,10 +36543,10 @@ var init_BatchableGraphics = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/scene/graphics/shared/buildCommands/buildCircle.mjs
+// ../story-reading/node_modules/pixi.js/lib/scene/graphics/shared/buildCommands/buildCircle.mjs
 var buildCircle, buildEllipse, buildRoundedRectangle;
 var init_buildCircle = __esm({
-  "node_modules/pixi.js/lib/scene/graphics/shared/buildCommands/buildCircle.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/scene/graphics/shared/buildCommands/buildCircle.mjs"() {
     init_Extensions();
     buildCircle = {
       extension: {
@@ -36695,7 +36695,7 @@ var init_buildCircle = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/scene/graphics/shared/buildCommands/buildPixelLine.mjs
+// ../story-reading/node_modules/pixi.js/lib/scene/graphics/shared/buildCommands/buildPixelLine.mjs
 function buildPixelLine(points, closed, vertices, indices) {
   const eps = closePointEps;
   if (points.length === 0) {
@@ -36721,12 +36721,12 @@ function buildPixelLine(points, closed, vertices, indices) {
   }
 }
 var init_buildPixelLine = __esm({
-  "node_modules/pixi.js/lib/scene/graphics/shared/buildCommands/buildPixelLine.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/scene/graphics/shared/buildCommands/buildPixelLine.mjs"() {
     init_const10();
   }
 });
 
-// node_modules/pixi.js/lib/scene/graphics/shared/utils/triangulateWithHoles.mjs
+// ../story-reading/node_modules/pixi.js/lib/scene/graphics/shared/utils/triangulateWithHoles.mjs
 function triangulateWithHoles(points, holes, vertices, verticesStride, verticesOffset, indices, indicesOffset) {
   const triangles = earcut2(points, holes, 2);
   if (!triangles) {
@@ -36745,15 +36745,15 @@ function triangulateWithHoles(points, holes, vertices, verticesStride, verticesO
   }
 }
 var init_triangulateWithHoles = __esm({
-  "node_modules/pixi.js/lib/scene/graphics/shared/utils/triangulateWithHoles.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/scene/graphics/shared/utils/triangulateWithHoles.mjs"() {
     init_utils();
   }
 });
 
-// node_modules/pixi.js/lib/scene/graphics/shared/buildCommands/buildPolygon.mjs
+// ../story-reading/node_modules/pixi.js/lib/scene/graphics/shared/buildCommands/buildPolygon.mjs
 var emptyArray, buildPolygon;
 var init_buildPolygon = __esm({
-  "node_modules/pixi.js/lib/scene/graphics/shared/buildCommands/buildPolygon.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/scene/graphics/shared/buildCommands/buildPolygon.mjs"() {
     init_Extensions();
     init_triangulateWithHoles();
     emptyArray = [];
@@ -36775,10 +36775,10 @@ var init_buildPolygon = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/scene/graphics/shared/buildCommands/buildRectangle.mjs
+// ../story-reading/node_modules/pixi.js/lib/scene/graphics/shared/buildCommands/buildRectangle.mjs
 var buildRectangle;
 var init_buildRectangle = __esm({
-  "node_modules/pixi.js/lib/scene/graphics/shared/buildCommands/buildRectangle.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/scene/graphics/shared/buildCommands/buildRectangle.mjs"() {
     init_Extensions();
     buildRectangle = {
       extension: {
@@ -36831,10 +36831,10 @@ var init_buildRectangle = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/scene/graphics/shared/buildCommands/buildTriangle.mjs
+// ../story-reading/node_modules/pixi.js/lib/scene/graphics/shared/buildCommands/buildTriangle.mjs
 var buildTriangle;
 var init_buildTriangle = __esm({
-  "node_modules/pixi.js/lib/scene/graphics/shared/buildCommands/buildTriangle.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/scene/graphics/shared/buildCommands/buildTriangle.mjs"() {
     init_Extensions();
     buildTriangle = {
       extension: {
@@ -36870,7 +36870,7 @@ var init_buildTriangle = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/scene/graphics/shared/utils/generateTextureFillMatrix.mjs
+// ../story-reading/node_modules/pixi.js/lib/scene/graphics/shared/utils/generateTextureFillMatrix.mjs
 function generateTextureMatrix(out2, style, shape, matrix) {
   const textureMatrix = style.matrix ? out2.copyFrom(style.matrix).invert() : out2.identity();
   if (style.textureSpace === "local") {
@@ -36920,7 +36920,7 @@ function generateTextureMatrix(out2, style, shape, matrix) {
 }
 var tempTextureMatrix, tempRect4, tempUvMatrix;
 var init_generateTextureFillMatrix = __esm({
-  "node_modules/pixi.js/lib/scene/graphics/shared/utils/generateTextureFillMatrix.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/scene/graphics/shared/utils/generateTextureFillMatrix.mjs"() {
     init_Matrix();
     init_Rectangle();
     init_FillGradient();
@@ -36930,7 +36930,7 @@ var init_generateTextureFillMatrix = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/scene/graphics/shared/utils/buildContextBatches.mjs
+// ../story-reading/node_modules/pixi.js/lib/scene/graphics/shared/utils/buildContextBatches.mjs
 function buildContextBatches(context2, gpuContext) {
   const { geometryData, batches } = gpuContext;
   batches.length = 0;
@@ -37071,7 +37071,7 @@ function getHoleArrays(holePrimitives) {
 }
 var shapeBuilders, tempRect5, tempTextureMatrix2;
 var init_buildContextBatches = __esm({
-  "node_modules/pixi.js/lib/scene/graphics/shared/utils/buildContextBatches.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/scene/graphics/shared/utils/buildContextBatches.mjs"() {
     init_Extensions();
     init_Matrix();
     init_Rectangle();
@@ -37096,7 +37096,7 @@ var init_buildContextBatches = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/scene/graphics/canvas/CanvasGraphicsAdaptor.mjs
+// ../story-reading/node_modules/pixi.js/lib/scene/graphics/canvas/CanvasGraphicsAdaptor.mjs
 function fillTriangles(context2, vertices, indices) {
   context2.beginPath();
   for (let i2 = 0; i2 < indices.length; i2 += 3) {
@@ -37249,7 +37249,7 @@ function getCanvasStyle(style, tint, textureMatrix, currentTransform) {
 }
 var emptyCanvasStyle, tempMatrix5, tempTextureMatrix3, tempGradientMatrix, tempPatternMatrix, tempUvMatrix2, CanvasGraphicsAdaptor;
 var init_CanvasGraphicsAdaptor = __esm({
-  "node_modules/pixi.js/lib/scene/graphics/canvas/CanvasGraphicsAdaptor.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/scene/graphics/canvas/CanvasGraphicsAdaptor.mjs"() {
     init_Extensions();
     init_groupD8();
     init_Matrix();
@@ -37448,10 +37448,10 @@ var init_CanvasGraphicsAdaptor = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/batcher/canvas/CanvasBatchAdaptor.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/batcher/canvas/CanvasBatchAdaptor.mjs
 var _CanvasBatchAdaptor, CanvasBatchAdaptor;
 var init_CanvasBatchAdaptor = __esm({
-  "node_modules/pixi.js/lib/rendering/batcher/canvas/CanvasBatchAdaptor.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/batcher/canvas/CanvasBatchAdaptor.mjs"() {
     init_Extensions();
     init_groupD8();
     init_Matrix();
@@ -37622,10 +37622,10 @@ var init_CanvasBatchAdaptor = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/mask/color/CanvasColorMaskPipe.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/mask/color/CanvasColorMaskPipe.mjs
 var CanvasColorMaskPipe;
 var init_CanvasColorMaskPipe = __esm({
-  "node_modules/pixi.js/lib/rendering/mask/color/CanvasColorMaskPipe.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/mask/color/CanvasColorMaskPipe.mjs"() {
     init_Extensions();
     CanvasColorMaskPipe = class {
       constructor(renderer) {
@@ -37684,7 +37684,7 @@ var init_CanvasColorMaskPipe = __esm({
   }
 });
 
-// node_modules/parse-svg-path/dist/index.mjs
+// ../story-reading/node_modules/parse-svg-path/dist/index.mjs
 function parse(path2) {
   const data = [];
   path2.replace(segment, (_, cmd, args) => {
@@ -37713,7 +37713,7 @@ function parseValues(args) {
 }
 var length, segment, number;
 var init_dist = __esm({
-  "node_modules/parse-svg-path/dist/index.mjs"() {
+  "../story-reading/node_modules/parse-svg-path/dist/index.mjs"() {
     length = {
       a: 7,
       c: 6,
@@ -37731,7 +37731,7 @@ var init_dist = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/scene/graphics/shared/svg/parseSVGPath.mjs
+// ../story-reading/node_modules/pixi.js/lib/scene/graphics/shared/svg/parseSVGPath.mjs
 function parseSVGPath(svgPath, path2) {
   const commands = parse(svgPath);
   const subpaths = [];
@@ -37942,16 +37942,16 @@ function parseSVGPath(svgPath, path2) {
   return path2;
 }
 var init_parseSVGPath = __esm({
-  "node_modules/pixi.js/lib/scene/graphics/shared/svg/parseSVGPath.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/scene/graphics/shared/svg/parseSVGPath.mjs"() {
     init_dist();
     init_warn();
   }
 });
 
-// node_modules/pixi.js/lib/scene/graphics/shared/AbstractGraphicsContextSystem.mjs
+// ../story-reading/node_modules/pixi.js/lib/scene/graphics/shared/AbstractGraphicsContextSystem.mjs
 var AbstractGraphicsContextRenderData, AbstractGpuGraphicsContext, AbstractGraphicsContextSystem;
 var init_AbstractGraphicsContextSystem = __esm({
-  "node_modules/pixi.js/lib/scene/graphics/shared/AbstractGraphicsContextSystem.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/scene/graphics/shared/AbstractGraphicsContextSystem.mjs"() {
     init_getTextureBatchBindGroup();
     init_InstructionSet();
     init_GCManagedHash();
@@ -38100,10 +38100,10 @@ var init_AbstractGraphicsContextSystem = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/scene/graphics/shared/GraphicsContextSystem.mjs
+// ../story-reading/node_modules/pixi.js/lib/scene/graphics/shared/GraphicsContextSystem.mjs
 var GpuGraphicsContext, GraphicsContextRenderData, _GraphicsContextSystem, GraphicsContextSystem;
 var init_GraphicsContextSystem = __esm({
-  "node_modules/pixi.js/lib/scene/graphics/shared/GraphicsContextSystem.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/scene/graphics/shared/GraphicsContextSystem.mjs"() {
     init_Extensions();
     init_DefaultBatcher();
     init_deprecation();
@@ -38188,7 +38188,7 @@ var init_GraphicsContextSystem = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/scene/graphics/shared/buildCommands/buildAdaptiveBezier.mjs
+// ../story-reading/node_modules/pixi.js/lib/scene/graphics/shared/buildCommands/buildAdaptiveBezier.mjs
 function buildAdaptiveBezier(points, sX, sY, cp1x, cp1y, cp2x, cp2y, eX, eY, smoothness) {
   const scale = 1;
   const smoothing = Math.min(
@@ -38309,7 +38309,7 @@ function recursive(x1, y1, x2, y2, x3, y3, x4, y4, points, distanceTolerance, le
 }
 var RECURSION_LIMIT, FLT_EPSILON, PATH_DISTANCE_EPSILON, curveAngleToleranceEpsilon, mAngleTolerance, mCuspLimit;
 var init_buildAdaptiveBezier = __esm({
-  "node_modules/pixi.js/lib/scene/graphics/shared/buildCommands/buildAdaptiveBezier.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/scene/graphics/shared/buildCommands/buildAdaptiveBezier.mjs"() {
     init_GraphicsContextSystem();
     RECURSION_LIMIT = 8;
     FLT_EPSILON = 11920929e-14;
@@ -38320,7 +38320,7 @@ var init_buildAdaptiveBezier = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/scene/graphics/shared/buildCommands/buildAdaptiveQuadratic.mjs
+// ../story-reading/node_modules/pixi.js/lib/scene/graphics/shared/buildCommands/buildAdaptiveQuadratic.mjs
 function buildAdaptiveQuadratic(points, sX, sY, cp1x, cp1y, eX, eY, smoothness) {
   const scale = 1;
   const smoothing = Math.min(
@@ -38377,7 +38377,7 @@ function recursive2(points, x1, y1, x2, y2, x3, y3, distanceTolerance, level) {
 }
 var RECURSION_LIMIT2, FLT_EPSILON2, PATH_DISTANCE_EPSILON2, curveAngleToleranceEpsilon2, mAngleTolerance2;
 var init_buildAdaptiveQuadratic = __esm({
-  "node_modules/pixi.js/lib/scene/graphics/shared/buildCommands/buildAdaptiveQuadratic.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/scene/graphics/shared/buildCommands/buildAdaptiveQuadratic.mjs"() {
     init_GraphicsContextSystem();
     RECURSION_LIMIT2 = 8;
     FLT_EPSILON2 = 11920929e-14;
@@ -38387,7 +38387,7 @@ var init_buildAdaptiveQuadratic = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/scene/graphics/shared/buildCommands/buildArc.mjs
+// ../story-reading/node_modules/pixi.js/lib/scene/graphics/shared/buildCommands/buildArc.mjs
 function buildArc(points, x2, y2, radius, start, end, clockwise, steps) {
   let dist = Math.abs(start - end);
   if (!clockwise && start > end) {
@@ -38410,12 +38410,12 @@ function buildArc(points, x2, y2, radius, start, end, clockwise, steps) {
   }
 }
 var init_buildArc = __esm({
-  "node_modules/pixi.js/lib/scene/graphics/shared/buildCommands/buildArc.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/scene/graphics/shared/buildCommands/buildArc.mjs"() {
     "use strict";
   }
 });
 
-// node_modules/pixi.js/lib/scene/graphics/shared/buildCommands/buildArcTo.mjs
+// ../story-reading/node_modules/pixi.js/lib/scene/graphics/shared/buildCommands/buildArcTo.mjs
 function buildArcTo(points, x1, y1, x2, y2, radius) {
   const fromX = points[points.length - 2];
   const fromY = points[points.length - 1];
@@ -38456,12 +38456,12 @@ function buildArcTo(points, x1, y1, x2, y2, radius) {
   );
 }
 var init_buildArcTo = __esm({
-  "node_modules/pixi.js/lib/scene/graphics/shared/buildCommands/buildArcTo.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/scene/graphics/shared/buildCommands/buildArcTo.mjs"() {
     init_buildArc();
   }
 });
 
-// node_modules/pixi.js/lib/scene/graphics/shared/buildCommands/buildArcToSvg.mjs
+// ../story-reading/node_modules/pixi.js/lib/scene/graphics/shared/buildCommands/buildArcToSvg.mjs
 function approxUnitArc(ang1, ang2) {
   const a1 = ang2 === -1.5707963267948966 ? -0.551915024494 : 4 / 3 * Math.tan(ang2 / 4);
   const a2 = ang2 === 1.5707963267948966 ? 0.551915024494 : a1;
@@ -38551,7 +38551,7 @@ function buildArcToSvg(points, px, py, cx, cy, rx, ry, xAxisRotation = 0, largeA
 }
 var TAU, out, mapToEllipse, vectorAngle, getArcCenter;
 var init_buildArcToSvg = __esm({
-  "node_modules/pixi.js/lib/scene/graphics/shared/buildCommands/buildArcToSvg.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/scene/graphics/shared/buildCommands/buildArcToSvg.mjs"() {
     init_buildAdaptiveBezier();
     TAU = Math.PI * 2;
     out = {
@@ -38615,7 +38615,7 @@ var init_buildArcToSvg = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/scene/graphics/shared/path/roundShape.mjs
+// ../story-reading/node_modules/pixi.js/lib/scene/graphics/shared/path/roundShape.mjs
 function roundedShapeArc(g2, points, radius) {
   var _a2;
   const vecFrom = (p2, pp) => {
@@ -38744,15 +38744,15 @@ function roundedShapeQuadraticCurve(g2, points, radius, smoothness) {
   }
 }
 var init_roundShape = __esm({
-  "node_modules/pixi.js/lib/scene/graphics/shared/path/roundShape.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/scene/graphics/shared/path/roundShape.mjs"() {
     "use strict";
   }
 });
 
-// node_modules/pixi.js/lib/scene/graphics/shared/path/ShapePath.mjs
+// ../story-reading/node_modules/pixi.js/lib/scene/graphics/shared/path/ShapePath.mjs
 var tempRectangle, ShapePath;
 var init_ShapePath = __esm({
-  "node_modules/pixi.js/lib/scene/graphics/shared/path/ShapePath.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/scene/graphics/shared/path/ShapePath.mjs"() {
     init_Circle();
     init_Ellipse();
     init_Polygon();
@@ -39291,7 +39291,7 @@ var init_ShapePath = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/scene/graphics/shared/path/GraphicsPath.mjs
+// ../story-reading/node_modules/pixi.js/lib/scene/graphics/shared/path/GraphicsPath.mjs
 function adjustTransform(currentMatrix, transform) {
   if (currentMatrix) {
     return currentMatrix.prepend(transform);
@@ -39300,7 +39300,7 @@ function adjustTransform(currentMatrix, transform) {
 }
 var GraphicsPath;
 var init_GraphicsPath = __esm({
-  "node_modules/pixi.js/lib/scene/graphics/shared/path/GraphicsPath.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/scene/graphics/shared/path/GraphicsPath.mjs"() {
     init_Point();
     init_uid();
     init_warn();
@@ -39751,18 +39751,18 @@ var init_GraphicsPath = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/scene/graphics/shared/svg/parseSVGFloatAttribute.mjs
+// ../story-reading/node_modules/pixi.js/lib/scene/graphics/shared/svg/parseSVGFloatAttribute.mjs
 function parseSVGFloatAttribute(svg, id, defaultValue2) {
   const value = svg.getAttribute(id);
   return value ? Number(value) : defaultValue2;
 }
 var init_parseSVGFloatAttribute = __esm({
-  "node_modules/pixi.js/lib/scene/graphics/shared/svg/parseSVGFloatAttribute.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/scene/graphics/shared/svg/parseSVGFloatAttribute.mjs"() {
     "use strict";
   }
 });
 
-// node_modules/pixi.js/lib/scene/graphics/shared/svg/parseSVGDefinitions.mjs
+// ../story-reading/node_modules/pixi.js/lib/scene/graphics/shared/svg/parseSVGDefinitions.mjs
 function parseSVGDefinitions(svg, session) {
   const definitions = svg.querySelectorAll("defs");
   for (let i2 = 0; i2 < definitions.length; i2++) {
@@ -39834,25 +39834,25 @@ function parseRadialGradient(child) {
   });
 }
 var init_parseSVGDefinitions = __esm({
-  "node_modules/pixi.js/lib/scene/graphics/shared/svg/parseSVGDefinitions.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/scene/graphics/shared/svg/parseSVGDefinitions.mjs"() {
     init_Color();
     init_FillGradient();
     init_parseSVGFloatAttribute();
   }
 });
 
-// node_modules/pixi.js/lib/scene/graphics/shared/svg/utils/extractSvgUrlId.mjs
+// ../story-reading/node_modules/pixi.js/lib/scene/graphics/shared/svg/utils/extractSvgUrlId.mjs
 function extractSvgUrlId(url) {
   const match = url.match(/url\s*\(\s*['"]?\s*#([^'"\s)]+)\s*['"]?\s*\)/i);
   return match ? match[1] : "";
 }
 var init_extractSvgUrlId = __esm({
-  "node_modules/pixi.js/lib/scene/graphics/shared/svg/utils/extractSvgUrlId.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/scene/graphics/shared/svg/utils/extractSvgUrlId.mjs"() {
     "use strict";
   }
 });
 
-// node_modules/pixi.js/lib/scene/graphics/shared/svg/parseSVGStyle.mjs
+// ../story-reading/node_modules/pixi.js/lib/scene/graphics/shared/svg/parseSVGStyle.mjs
 function parseSVGStyle(svg, session) {
   const style = svg.getAttribute("style");
   const strokeStyle = {};
@@ -39927,7 +39927,7 @@ function parseAttribute(session, result, id, value) {
 }
 var styleAttributes;
 var init_parseSVGStyle = __esm({
-  "node_modules/pixi.js/lib/scene/graphics/shared/svg/parseSVGStyle.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/scene/graphics/shared/svg/parseSVGStyle.mjs"() {
     init_Color();
     init_extractSvgUrlId();
     styleAttributes = {
@@ -39960,7 +39960,7 @@ var init_parseSVGStyle = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/scene/graphics/shared/svg/utils/fillOperations.mjs
+// ../story-reading/node_modules/pixi.js/lib/scene/graphics/shared/svg/utils/fillOperations.mjs
 function checkForNestedPattern(subpathsWithArea) {
   if (subpathsWithArea.length <= 2) {
     return true;
@@ -39976,12 +39976,12 @@ function checkForNestedPattern(subpathsWithArea) {
   return true;
 }
 var init_fillOperations = __esm({
-  "node_modules/pixi.js/lib/scene/graphics/shared/svg/utils/fillOperations.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/scene/graphics/shared/svg/utils/fillOperations.mjs"() {
     "use strict";
   }
 });
 
-// node_modules/pixi.js/lib/scene/graphics/shared/svg/utils/pathOperations.mjs
+// ../story-reading/node_modules/pixi.js/lib/scene/graphics/shared/svg/utils/pathOperations.mjs
 function extractSubpaths(pathData) {
   const parts = pathData.split(/(?=[Mm])/);
   const subpaths = parts.filter((part) => part.trim().length > 0);
@@ -40014,12 +40014,12 @@ function appendSVGPath(pathData, graphicsPath) {
   }
 }
 var init_pathOperations = __esm({
-  "node_modules/pixi.js/lib/scene/graphics/shared/svg/utils/pathOperations.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/scene/graphics/shared/svg/utils/pathOperations.mjs"() {
     init_GraphicsPath();
   }
 });
 
-// node_modules/pixi.js/lib/scene/graphics/shared/svg/SVGParser.mjs
+// ../story-reading/node_modules/pixi.js/lib/scene/graphics/shared/svg/SVGParser.mjs
 function SVGParser(svg, graphicsContext) {
   if (typeof svg === "string") {
     const div2 = document.createElement("div");
@@ -40203,7 +40203,7 @@ function renderChildren(svg, session, fillStyle, strokeStyle) {
   }
 }
 var init_SVGParser = __esm({
-  "node_modules/pixi.js/lib/scene/graphics/shared/svg/SVGParser.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/scene/graphics/shared/svg/SVGParser.mjs"() {
     init_warn();
     init_GraphicsPath();
     init_parseSVGDefinitions();
@@ -40214,7 +40214,7 @@ var init_SVGParser = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/scene/graphics/shared/utils/convertFillInputToFillStyle.mjs
+// ../story-reading/node_modules/pixi.js/lib/scene/graphics/shared/utils/convertFillInputToFillStyle.mjs
 function isColorLike(value) {
   return Color.isColorLike(value);
 }
@@ -40300,7 +40300,7 @@ function toStrokeStyle(value, defaultStyle) {
   };
 }
 var init_convertFillInputToFillStyle = __esm({
-  "node_modules/pixi.js/lib/scene/graphics/shared/utils/convertFillInputToFillStyle.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/scene/graphics/shared/utils/convertFillInputToFillStyle.mjs"() {
     init_Color();
     init_Texture();
     init_FillGradient();
@@ -40308,7 +40308,7 @@ var init_convertFillInputToFillStyle = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/scene/graphics/shared/utils/getMaxMiterRatio.mjs
+// ../story-reading/node_modules/pixi.js/lib/scene/graphics/shared/utils/getMaxMiterRatio.mjs
 function getMaxMiterRatio(path2, miterLimit) {
   let maxRatio = 1;
   const shapePrimitives = path2.shapePath.shapePrimitives;
@@ -40350,15 +40350,15 @@ function getMaxMiterRatio(path2, miterLimit) {
   return maxRatio;
 }
 var init_getMaxMiterRatio = __esm({
-  "node_modules/pixi.js/lib/scene/graphics/shared/utils/getMaxMiterRatio.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/scene/graphics/shared/utils/getMaxMiterRatio.mjs"() {
     "use strict";
   }
 });
 
-// node_modules/pixi.js/lib/scene/graphics/shared/GraphicsContext.mjs
+// ../story-reading/node_modules/pixi.js/lib/scene/graphics/shared/GraphicsContext.mjs
 var tmpPoint, tempMatrix6, _GraphicsContext, GraphicsContext;
 var init_GraphicsContext = __esm({
-  "node_modules/pixi.js/lib/scene/graphics/shared/GraphicsContext.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/scene/graphics/shared/GraphicsContext.mjs"() {
     init_eventemitter3();
     init_Color();
     init_Matrix();
@@ -41190,10 +41190,10 @@ var init_GraphicsContext = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/scene/graphics/canvas/CanvasGraphicsContextSystem.mjs
+// ../story-reading/node_modules/pixi.js/lib/scene/graphics/canvas/CanvasGraphicsContextSystem.mjs
 var CanvasGraphicsContext, CanvasGraphicsContextRenderData, _CanvasGraphicsContextSystem, CanvasGraphicsContextSystem;
 var init_CanvasGraphicsContextSystem = __esm({
-  "node_modules/pixi.js/lib/scene/graphics/canvas/CanvasGraphicsContextSystem.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/scene/graphics/canvas/CanvasGraphicsContextSystem.mjs"() {
     init_Extensions();
     init_InstructionSet();
     init_GCManagedHash();
@@ -41329,10 +41329,10 @@ var init_CanvasGraphicsContextSystem = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/scene/graphics/canvas/CanvasGraphicsPipe.mjs
+// ../story-reading/node_modules/pixi.js/lib/scene/graphics/canvas/CanvasGraphicsPipe.mjs
 var CanvasGraphicsPipe;
 var init_CanvasGraphicsPipe = __esm({
-  "node_modules/pixi.js/lib/scene/graphics/canvas/CanvasGraphicsPipe.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/scene/graphics/canvas/CanvasGraphicsPipe.mjs"() {
     init_Extensions();
     init_State();
     init_GCManagedHash();
@@ -41377,10 +41377,10 @@ var init_CanvasGraphicsPipe = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/scene/graphics/shared/AbstractGraphicsPipe.mjs
+// ../story-reading/node_modules/pixi.js/lib/scene/graphics/shared/AbstractGraphicsPipe.mjs
 var GraphicsGpuData, AbstractGraphicsPipe;
 var init_AbstractGraphicsPipe = __esm({
-  "node_modules/pixi.js/lib/scene/graphics/shared/AbstractGraphicsPipe.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/scene/graphics/shared/AbstractGraphicsPipe.mjs"() {
     init_State();
     init_GCManagedHash();
     init_PoolGroup();
@@ -41503,10 +41503,10 @@ var init_AbstractGraphicsPipe = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/scene/graphics/shared/GraphicsPipe.mjs
+// ../story-reading/node_modules/pixi.js/lib/scene/graphics/shared/GraphicsPipe.mjs
 var GraphicsPipe;
 var init_GraphicsPipe = __esm({
-  "node_modules/pixi.js/lib/scene/graphics/shared/GraphicsPipe.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/scene/graphics/shared/GraphicsPipe.mjs"() {
     init_Extensions();
     init_AbstractGraphicsPipe();
     init_BatchableGraphics();
@@ -41529,9 +41529,9 @@ var init_GraphicsPipe = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/scene/graphics/init.mjs
+// ../story-reading/node_modules/pixi.js/lib/scene/graphics/init.mjs
 var init_init7 = __esm({
-  "node_modules/pixi.js/lib/scene/graphics/init.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/scene/graphics/init.mjs"() {
     init_Extensions();
     init_CanvasGraphicsContextSystem();
     init_CanvasGraphicsPipe();
@@ -41544,10 +41544,10 @@ var init_init7 = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/scene/graphics/shared/Graphics.mjs
+// ../story-reading/node_modules/pixi.js/lib/scene/graphics/shared/Graphics.mjs
 var Graphics;
 var init_Graphics = __esm({
-  "node_modules/pixi.js/lib/scene/graphics/shared/Graphics.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/scene/graphics/shared/Graphics.mjs"() {
     init_deprecation();
     init_ViewContainer();
     init_GraphicsContext();
@@ -42379,7 +42379,7 @@ var init_Graphics = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/mask/stencil/CanvasStencilMaskPipe.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/mask/stencil/CanvasStencilMaskPipe.mjs
 function buildRoundedRectPath2(context2, x2, y2, width, height, radius) {
   radius = Math.max(0, Math.min(radius, Math.min(width, height) / 2));
   context2.moveTo(x2 + radius, y2);
@@ -42489,7 +42489,7 @@ function addHolePaths2(context2, holes) {
 }
 var CanvasStencilMaskPipe;
 var init_CanvasStencilMaskPipe = __esm({
-  "node_modules/pixi.js/lib/rendering/mask/stencil/CanvasStencilMaskPipe.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/mask/stencil/CanvasStencilMaskPipe.mjs"() {
     init_Extensions();
     init_buildLine();
     init_Graphics();
@@ -42632,7 +42632,7 @@ var init_CanvasStencilMaskPipe = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/canvas/utils/mapCanvasBlendModesToPixi.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/canvas/utils/mapCanvasBlendModesToPixi.mjs
 function mapCanvasBlendModesToPixi() {
   const supportsAdvanced = canUseNewCanvasBlendModes();
   const map = /* @__PURE__ */ Object.create(null);
@@ -42673,16 +42673,16 @@ function mapCanvasBlendModesToPixi() {
 }
 var FALLBACK_BLEND;
 var init_mapCanvasBlendModesToPixi = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/canvas/utils/mapCanvasBlendModesToPixi.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/canvas/utils/mapCanvasBlendModesToPixi.mjs"() {
     init_canUseNewCanvasBlendModes();
     FALLBACK_BLEND = "source-over";
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/canvas/CanvasContextSystem.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/canvas/CanvasContextSystem.mjs
 var tempMatrix7, CanvasContextSystem;
 var init_CanvasContextSystem = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/canvas/CanvasContextSystem.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/canvas/CanvasContextSystem.mjs"() {
     init_Color();
     init_Extensions();
     init_Matrix();
@@ -42823,10 +42823,10 @@ var init_CanvasContextSystem = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/canvas/CanvasLimitsSystem.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/canvas/CanvasLimitsSystem.mjs
 var CanvasLimitsSystem;
 var init_CanvasLimitsSystem = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/canvas/CanvasLimitsSystem.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/canvas/CanvasLimitsSystem.mjs"() {
     init_Extensions();
     CanvasLimitsSystem = class {
       constructor() {
@@ -42847,10 +42847,10 @@ var init_CanvasLimitsSystem = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/canvas/renderTarget/CanvasRenderTargetAdaptor.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/canvas/renderTarget/CanvasRenderTargetAdaptor.mjs
 var CanvasRenderTargetAdaptor;
 var init_CanvasRenderTargetAdaptor = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/canvas/renderTarget/CanvasRenderTargetAdaptor.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/canvas/renderTarget/CanvasRenderTargetAdaptor.mjs"() {
     init_Color();
     init_adapter();
     init_warn();
@@ -43017,10 +43017,10 @@ var init_CanvasRenderTargetAdaptor = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/canvas/renderTarget/CanvasRenderTargetSystem.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/canvas/renderTarget/CanvasRenderTargetSystem.mjs
 var CanvasRenderTargetSystem;
 var init_CanvasRenderTargetSystem = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/canvas/renderTarget/CanvasRenderTargetSystem.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/canvas/renderTarget/CanvasRenderTargetSystem.mjs"() {
     init_Extensions();
     init_RenderTargetSystem();
     init_CanvasRenderTargetAdaptor();
@@ -43038,10 +43038,10 @@ var init_CanvasRenderTargetSystem = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/canvas/texture/CanvasTextureSystem.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/canvas/texture/CanvasTextureSystem.mjs
 var CanvasTextureSystem;
 var init_CanvasTextureSystem = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/canvas/texture/CanvasTextureSystem.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/canvas/texture/CanvasTextureSystem.mjs"() {
     init_adapter();
     init_Extensions();
     init_canvasUtils();
@@ -43121,14 +43121,14 @@ var init_CanvasTextureSystem = __esm({
   }
 });
 
-// node_modules/pixi.js/lib/rendering/renderers/canvas/CanvasRenderer.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/canvas/CanvasRenderer.mjs
 var CanvasRenderer_exports = {};
 __export(CanvasRenderer_exports, {
   CanvasRenderer: () => CanvasRenderer
 });
 var DefaultCanvasSystems, DefaultCanvasPipes, DefaultCanvasAdapters, systems3, renderPipes3, renderPipeAdaptors3, loaders3, CanvasRenderer;
 var init_CanvasRenderer = __esm({
-  "node_modules/pixi.js/lib/rendering/renderers/canvas/CanvasRenderer.mjs"() {
+  "../story-reading/node_modules/pixi.js/lib/rendering/renderers/canvas/CanvasRenderer.mjs"() {
     init_Extensions();
     init_CustomRenderPipe();
     init_RenderGroupPipe();
@@ -50987,7 +50987,7 @@ function pickAnims(figs2, max, within) {
   return want;
 }
 
-// node_modules/pixi.js/lib/environment-browser/browserExt.mjs
+// ../story-reading/node_modules/pixi.js/lib/environment-browser/browserExt.mjs
 init_Extensions();
 var browserExt = {
   extension: {
@@ -51001,7 +51001,7 @@ var browserExt = {
   }
 };
 
-// node_modules/pixi.js/lib/environment-webworker/webworkerExt.mjs
+// ../story-reading/node_modules/pixi.js/lib/environment-webworker/webworkerExt.mjs
 init_Extensions();
 var webworkerExt = {
   extension: {
@@ -51015,15 +51015,15 @@ var webworkerExt = {
   }
 };
 
-// node_modules/pixi.js/lib/index.mjs
+// ../story-reading/node_modules/pixi.js/lib/index.mjs
 init_Extensions();
 init_init5();
 init_init4();
 
-// node_modules/pixi.js/lib/app/Application.mjs
+// ../story-reading/node_modules/pixi.js/lib/app/Application.mjs
 init_Extensions();
 
-// node_modules/pixi.js/lib/utils/browser/isWebGLSupported.mjs
+// ../story-reading/node_modules/pixi.js/lib/utils/browser/isWebGLSupported.mjs
 init_adapter();
 init_AbstractRenderer();
 var _isWebGLSupported;
@@ -51057,7 +51057,7 @@ function isWebGLSupported(failIfMajorPerformanceCaveat) {
   return _isWebGLSupported;
 }
 
-// node_modules/pixi.js/lib/utils/browser/isWebGPUSupported.mjs
+// ../story-reading/node_modules/pixi.js/lib/utils/browser/isWebGPUSupported.mjs
 init_adapter();
 var _isWebGPUSupported;
 async function isWebGPUSupported(options = {}) {
@@ -51078,7 +51078,7 @@ async function isWebGPUSupported(options = {}) {
   return _isWebGPUSupported;
 }
 
-// node_modules/pixi.js/lib/rendering/renderers/autoDetectRenderer.mjs
+// ../story-reading/node_modules/pixi.js/lib/rendering/renderers/autoDetectRenderer.mjs
 init_AbstractRenderer();
 var renderPriority = ["webgl", "webgpu", "canvas"];
 async function autoDetectRenderer(options) {
@@ -51132,15 +51132,15 @@ async function autoDetectRenderer(options) {
   return renderer;
 }
 
-// node_modules/pixi.js/lib/app/Application.mjs
+// ../story-reading/node_modules/pixi.js/lib/app/Application.mjs
 init_Container();
 init_globalHooks();
 init_deprecation();
 
-// node_modules/pixi.js/lib/app/init.mjs
+// ../story-reading/node_modules/pixi.js/lib/app/init.mjs
 init_Extensions();
 
-// node_modules/pixi.js/lib/app/ResizePlugin.mjs
+// ../story-reading/node_modules/pixi.js/lib/app/ResizePlugin.mjs
 init_Extensions();
 var ResizePlugin = class {
   /**
@@ -51217,7 +51217,7 @@ var ResizePlugin = class {
 };
 ResizePlugin.extension = ExtensionType.Application;
 
-// node_modules/pixi.js/lib/app/TickerPlugin.mjs
+// ../story-reading/node_modules/pixi.js/lib/app/TickerPlugin.mjs
 init_Extensions();
 init_const2();
 init_Ticker();
@@ -51277,11 +51277,11 @@ var TickerPlugin = class {
 };
 TickerPlugin.extension = ExtensionType.Application;
 
-// node_modules/pixi.js/lib/app/init.mjs
+// ../story-reading/node_modules/pixi.js/lib/app/init.mjs
 extensions.add(ResizePlugin);
 extensions.add(TickerPlugin);
 
-// node_modules/pixi.js/lib/app/Application.mjs
+// ../story-reading/node_modules/pixi.js/lib/app/Application.mjs
 var _Application = class _Application2 {
   constructor(...args) {
     this.stage = new Container();
@@ -51470,7 +51470,7 @@ var Application = _Application;
 extensions.handleByList(ExtensionType.Application, Application._plugins);
 extensions.add(ApplicationInitHook);
 
-// node_modules/pixi.js/lib/scene/mesh/shared/Mesh.mjs
+// ../story-reading/node_modules/pixi.js/lib/scene/mesh/shared/Mesh.mjs
 init_pointInTriangle();
 init_Geometry();
 init_State();
@@ -51478,7 +51478,7 @@ init_Texture();
 init_deprecation();
 init_ViewContainer();
 
-// node_modules/pixi.js/lib/scene/mesh/shared/MeshGeometry.mjs
+// ../story-reading/node_modules/pixi.js/lib/scene/mesh/shared/MeshGeometry.mjs
 init_Buffer();
 init_const4();
 init_Geometry();
@@ -51585,10 +51585,10 @@ _MeshGeometry.defaultOptions = {
 };
 var MeshGeometry = _MeshGeometry;
 
-// node_modules/pixi.js/lib/scene/mesh/init.mjs
+// ../story-reading/node_modules/pixi.js/lib/scene/mesh/init.mjs
 init_Extensions();
 
-// node_modules/pixi.js/lib/scene/mesh/shared/MeshPipe.mjs
+// ../story-reading/node_modules/pixi.js/lib/scene/mesh/shared/MeshPipe.mjs
 init_Extensions();
 init_Matrix();
 init_BindGroup();
@@ -51596,7 +51596,7 @@ init_UniformGroup();
 init_getAdjustedBlendModeBlend();
 init_colorToUniform();
 
-// node_modules/pixi.js/lib/scene/mesh/shared/BatchableMesh.mjs
+// ../story-reading/node_modules/pixi.js/lib/scene/mesh/shared/BatchableMesh.mjs
 var BatchableMesh = class {
   constructor() {
     this.batcherName = "default";
@@ -51677,7 +51677,7 @@ var BatchableMesh = class {
   }
 };
 
-// node_modules/pixi.js/lib/scene/mesh/shared/MeshPipe.mjs
+// ../story-reading/node_modules/pixi.js/lib/scene/mesh/shared/MeshPipe.mjs
 var MeshGpuData = class {
   destroy() {
   }
@@ -51806,10 +51806,10 @@ MeshPipe.extension = {
   name: "mesh"
 };
 
-// node_modules/pixi.js/lib/scene/mesh/init.mjs
+// ../story-reading/node_modules/pixi.js/lib/scene/mesh/init.mjs
 extensions.add(MeshPipe);
 
-// node_modules/pixi.js/lib/scene/mesh/shared/Mesh.mjs
+// ../story-reading/node_modules/pixi.js/lib/scene/mesh/shared/Mesh.mjs
 var Mesh = class extends ViewContainer {
   constructor(...args) {
     var _a2;
@@ -51989,7 +51989,7 @@ var Mesh = class extends ViewContainer {
   }
 };
 
-// node_modules/pixi.js/lib/index.mjs
+// ../story-reading/node_modules/pixi.js/lib/index.mjs
 init_ImageSource();
 init_Texture();
 init_textureFrom();
@@ -53584,7 +53584,7 @@ var PlayerService = class {
   }
 };
 
-// node_modules/hls.js/dist/hls.light.mjs
+// ../story-reading/node_modules/hls.js/dist/hls.light.mjs
 var isFiniteNumber = Number.isFinite || function(value) {
   return typeof value === "number" && isFinite(value);
 };
