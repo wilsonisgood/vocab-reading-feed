@@ -63,6 +63,18 @@ export class Figure {
     this.img.src = src.imgUrl;
     this.frame.append(this.img);
     this.el.append(this.frame);
+    // Hidden (space kept, so the text doesn't jump) until the picture is decoded and the ink layer is ready:
+    // otherwise the frame's paper background flashes as a blank block first.
+    this.el.classList.add("rf-story-loading");
+    this.img.decode().then(
+      () => {
+        this.imgReady = true;
+        this.tryReveal();
+      },
+      () => {
+        this.el.style.display = "none"; // broken picture: no empty box
+      },
+    );
     if (reduce) return; // reduced motion: the final coloured picture only
 
     const G = inkGl();
@@ -89,6 +101,17 @@ export class Figure {
     });
   }
 
+  private imgReady = false;
+
+  /** Fade in once the picture is decoded and (with ink) the ink layer is ready or has failed. */
+  private tryReveal(): void {
+    if (this.dead || !this.imgReady || !this.el.classList.contains("rf-story-loading")) return;
+    if (this.ink && !this.ink.ready && !this.ink.failed) return;
+    if (!this.reduce) this.render(); // paint the first frame (ink / light) before it becomes visible
+    this.el.classList.remove("rf-story-loading");
+    requestRender();
+  }
+
   private get hasInk(): boolean {
     return this.ink !== null && !this.ink.failed;
   }
@@ -102,11 +125,13 @@ export class Figure {
       if (!(this.img.complete && this.img.naturalWidth && map.complete && map.naturalWidth)) return;
       ink.upload(this.img, map);
       this.el.classList.remove("rf-story-wait");
+      this.tryReveal();
       requestRender();
     };
     const fail = () => {
       ink.fail();
       this.el.classList.remove("rf-story-wait");
+      this.tryReveal();
       requestRender();
     };
     this.img.addEventListener("load", done);

@@ -9,6 +9,9 @@
   transform-origin: 50% 60%; will-change: transform, filter; margin: 0;
 }
 .rf-story-wait .rf-story-frame img { opacity: 0; }
+/* Not shown until the picture is decoded and the ink layer is ready (space kept, so the text doesn't jump). */
+.rf-story-frame { transition: opacity 0.25s ease; }
+.rf-story-loading .rf-story-frame { opacity: 0; }
 .rf-story-fx { position: absolute; inset: 0; pointer-events: none; will-change: opacity; opacity: 0; }
 .rf-story-tint { mix-blend-mode: soft-light; }
 .rf-story-win, .rf-story-shaft, .rf-story-glow { mix-blend-mode: screen; }
@@ -18,4 +21,5 @@
 @media (prefers-reduced-motion: reduce) {
   .rf-story-pxcv, .rf-story-fx, .rf-story-inkcv { display: none !important; }
   .rf-story-wait .rf-story-frame img { opacity: 1; }
+  .rf-story-frame { transition: none; }
 }

@@ -52829,6 +52829,7 @@ var Figure = class {
     this.scroller = null;
     /** Distance of the figure centre from the scroller centre, in scroller heights (set by render). */
     this.dist = Infinity;
+    this.imgReady = false;
     this.wantAnim = false;
     const im = src.image;
     this.keys = presetKeys(im.motion.preset);
@@ -52842,6 +52843,16 @@ var Figure = class {
     this.img.src = src.imgUrl;
     this.frame.append(this.img);
     this.el.append(this.frame);
+    this.el.classList.add("rf-story-loading");
+    this.img.decode().then(
+      () => {
+        this.imgReady = true;
+        this.tryReveal();
+      },
+      () => {
+        this.el.style.display = "none";
+      }
+    );
     if (reduce) return;
     const G = inkGl();
     this.withInk = !!G && !!src.mapUrl;
@@ -52866,6 +52877,14 @@ var Figure = class {
       requestRender();
     });
   }
+  /** Fade in once the picture is decoded and (with ink) the ink layer is ready or has failed. */
+  tryReveal() {
+    if (this.dead || !this.imgReady || !this.el.classList.contains("rf-story-loading")) return;
+    if (this.ink && !this.ink.ready && !this.ink.failed) return;
+    if (!this.reduce) this.render();
+    this.el.classList.remove("rf-story-loading");
+    requestRender();
+  }
   get hasInk() {
     return this.ink !== null && !this.ink.failed;
   }
@@ -52878,11 +52897,13 @@ var Figure = class {
       if (!(this.img.complete && this.img.naturalWidth && map.complete && map.naturalWidth)) return;
       ink.upload(this.img, map);
       this.el.classList.remove("rf-story-wait");
+      this.tryReveal();
       requestRender();
     };
     const fail = () => {
       ink.fail();
       this.el.classList.remove("rf-story-wait");
+      this.tryReveal();
       requestRender();
     };
     this.img.addEventListener("load", done);

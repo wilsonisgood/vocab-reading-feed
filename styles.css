@@ -1264,6 +1264,12 @@ body.theme-dark .rf-shelf-card.has-img .rf-shelf-lnk {
 .rf-story-wait .rf-story-frame img {
   opacity: 0;
 }
+.rf-story-frame {
+  transition: opacity 0.25s ease;
+}
+.rf-story-loading .rf-story-frame {
+  opacity: 0;
+}
 .rf-story-fx {
   position: absolute;
   inset: 0;
@@ -1305,6 +1311,9 @@ body.theme-dark .rf-shelf-card.has-img .rf-shelf-lnk {
   }
   .rf-story-wait .rf-story-frame img {
     opacity: 1;
+  }
+  .rf-story-frame {
+    transition: none;
   }
 }
 
