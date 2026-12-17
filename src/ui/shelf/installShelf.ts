@@ -2,6 +2,7 @@
 import { normalizePath, type MarkdownView, type Plugin, type TFile } from "obsidian";
 import type { ReadingFeedSettings } from "../../core/types";
 import { VocabCache } from "../../services/vocab/VocabCache";
+import { VtSource } from "../../services/vocab/VtSource";
 import { ShelfPanel, type ShelfDeps } from "./ShelfPanel";
 import { SHELF_VIEW_TYPE, ShelfView } from "./ShelfView";
 import { SHELF_BLOCK_LANG, SHELF_FILE_TEMPLATE, shelfFilePath } from "./logic";
@@ -19,7 +20,15 @@ export function installShelf(
   });
   const ready = cache.load().catch(() => undefined);
   plugin.register(() => void cache.flush());
-  const deps: ShelfDeps = { getSettings, saveSettings, cache, ready };
+  // Vocab Tracker's own files (id `vocab-tracker`), read-only; never through app.plugins.
+  const vt = new VtSource(
+    {
+      stat: async (p) => (await adapter.stat(p))?.mtime ?? null,
+      read: (p) => adapter.read(p),
+    },
+    `${plugin.app.vault.configDir}/plugins/vocab-tracker`,
+  );
+  const deps: ShelfDeps = { getSettings, saveSettings, cache, ready, vt };
 
   plugin.registerView(SHELF_VIEW_TYPE, (leaf) => new ShelfView(leaf, deps));
   plugin.registerMarkdownCodeBlockProcessor(SHELF_BLOCK_LANG, (_src, el, ctx) => {

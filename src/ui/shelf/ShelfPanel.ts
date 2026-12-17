@@ -7,7 +7,9 @@ import { DEFAULT_SHELF_STATE } from "../../core/shelf/types";
 import type { LevelCounts, ShelfArticle, ShelfBook, ShelfSection, ShelfState, ShelfUnit } from "../../core/shelf/types";
 import type { ReadingFeedSettings } from "../../core/types";
 import { countsOf, unionCounts, WORDLIST_CREDIT } from "../../core/vocab/levels";
+import { vtCountsOf, vtCountsOfBook, type VtCounts } from "../../core/shelf/vt";
 import type { VocabCache } from "../../services/vocab/VocabCache";
+import type { VtSource } from "../../services/vocab/VtSource";
 import { collectInputs, type ParaCache } from "./collect";
 import { isShelfFile, toggleIn, underFolder, vocabRows } from "./logic";
 
@@ -15,6 +17,8 @@ export interface ShelfDeps {
   getSettings: () => ReadingFeedSettings;
   saveSettings: () => Promise<void>;
   cache: VocabCache;
+  /** Vocab Tracker's liked / strong sets (read from its data files); get() = null when VT is not installed. */
+  vt: VtSource;
   /** Resolves once the vocab cache file has been loaded. */
   ready: Promise<void>;
 }
@@ -35,6 +39,9 @@ export class ShelfPanel extends MarkdownRenderChild {
   /** Key of the open vocab popover: book id, or `c|<path>` for a chapter. */
   private pop: string | null = null;
   private loaded = false;
+  /** VT numerators per book id / note path; empty when VT data is unavailable. */
+  private bookVt = new Map<string, VtCounts>();
+  private noteVt = new Map<string, VtCounts>();
 
   /** `embedded` = drawn inside a note (flows with the page) instead of filling a tab. */
   constructor(
@@ -112,6 +119,18 @@ export class ShelfPanel extends MarkdownRenderChild {
     this.sections = buildShelf(inputs, this.st.sort);
     for (const sec of this.sections) {
       for (const b of sec.books) b.vocab = unionCounts(b.articles.map((a) => a.words));
+    }
+    this.bookVt.clear();
+    this.noteVt.clear();
+    const sets = await this.deps.vt.get();
+    if (sets) {
+      for (const sec of this.sections) {
+        for (const b of sec.books) {
+          const bv = vtCountsOfBook(b.articles.map((a) => a.words), sets);
+          if (bv) this.bookVt.set(b.id, bv);
+          for (const a of b.articles) if (a.words) this.noteVt.set(a.path, vtCountsOf(a.words, sets));
+        }
+      }
     }
     return pending;
   }
@@ -242,7 +261,7 @@ export class ShelfPanel extends MarkdownRenderChild {
       right.createSpan({ cls: `${P}lnk dis`, text: "尚未開始" });
     }
 
-    if (this.pop === b.id) this.renderPop(card, "單字（B1–C2）", "這本", b.vocab, false);
+    if (this.pop === b.id) this.renderPop(card, "單字（B1–C2）", "這本", b.vocab, this.bookVt.get(b.id) ?? null, false);
     if (open) this.renderBookBody(cell, b);
   }
 
@@ -319,7 +338,11 @@ export class ShelfPanel extends MarkdownRenderChild {
     const pct = r1.createSpan(`${P}cc-pct`);
     if (a.started) pct.setText(percentLabel(a.pct));
     if (a.done) pct.createSpan({ cls: `${P}cc-ok`, text: " ✓" });
-    main.createDiv({ cls: `${P}cc-r2`, text: this.stampText(a.last, a.seconds, read) });
+    const r2 = main.createDiv({ cls: `${P}cc-r2`, text: this.stampText(a.last, a.seconds, read) });
+    const hearts = this.noteVt.get(a.path)?.hearts;
+    if (a.started && hearts !== undefined) {
+      r2.createSpan({ cls: `${P}cc-h`, text: `♥${hearts}`, attr: { title: "這章出現的愛心或勾的字（B1–C2）" } });
+    }
     if (showBook) main.createDiv({ cls: `${P}cc-r2`, text: `${a.section} › ${a.book}` });
 
     const r3 = cc.createDiv(`${P}cc-r3`);
@@ -334,10 +357,10 @@ export class ShelfPanel extends MarkdownRenderChild {
     } else {
       r3.createSpan();
     }
-    if (this.pop === key) this.renderPop(cc, "這章單字（B1–C2）", "這章", a.words ? countsOf(a.words) : null, true);
+    if (this.pop === key) this.renderPop(cc, "這章單字（B1–C2）", "這章", a.words ? countsOf(a.words) : null, this.noteVt.get(a.path) ?? null, true);
   }
 
-  private renderPop(parent: HTMLElement, title: string, who: string, counts: LevelCounts | null, chapter: boolean): void {
+  private renderPop(parent: HTMLElement, title: string, who: string, counts: LevelCounts | null, vt: VtCounts | null, chapter: boolean): void {
     const pop = parent.createDiv({ cls: `${P}pop${chapter ? " cpop" : ""}`, attr: { role: "dialog" } });
     pop.createDiv({ cls: `${P}pop-h`, text: title });
     if (!counts) {
@@ -345,14 +368,23 @@ export class ShelfPanel extends MarkdownRenderChild {
     } else {
       const grid = pop.createDiv(`${P}vocab`);
       for (const r of vocabRows(counts)) {
-        const vc = grid.createDiv({ cls: `${P}vc`, attr: { title: `${r.level}：共 ${r.n} 字` } });
+        const liked = vt?.liked[r.level] ?? 0;
+        const strong = vt?.strong[r.level] ?? 0;
+        const title = vt ? `${r.level}：愛心或勾 ${liked}、答對 5 次以上 ${strong}、共 ${r.n} 字` : `${r.level}：共 ${r.n} 字`;
+        const vc = grid.createDiv({ cls: `${P}vc`, attr: { title } });
         vc.createSpan({ cls: `${P}lv`, text: r.level });
-        vc.createSpan({ cls: `${P}vn`, text: String(r.n) });
+        vc.createSpan({ cls: `${P}vn`, text: vt ? `${liked}/${r.n}` : String(r.n) });
         const bar = vc.createDiv(`${P}vbar`);
-        bar.createEl("i").style.width = `${r.pct}%`;
+        if (vt) {
+          const t = Math.max(1, r.n);
+          bar.createEl("i", { cls: "l" }).style.width = `${(liked / t) * 100}%`;
+          bar.createEl("i", { cls: "s" }).style.width = `${(strong / t) * 100}%`;
+        } else {
+          bar.createEl("i").style.width = `${r.pct}%`;
+        }
       }
     }
-    pop.createDiv({ cls: `${P}pop-n`, text: `${who}不重複字數（難度分布）` });
+    pop.createDiv({ cls: `${P}pop-n`, text: vt ? `愛心或勾 / ${who}不重複字數` : `${who}不重複字數（難度分布）` });
     pop.createDiv({ cls: `${P}pop-n ${P}credit`, text: WORDLIST_CREDIT });
   }
 

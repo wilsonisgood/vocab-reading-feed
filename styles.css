@@ -951,6 +951,21 @@ body.theme-light .rf-shelf-card.has-img .rf-shelf-ib:focus-visible {
   background: var(--text-faint);
   opacity: .7;
 }
+.rf-shelf-vbar i.l {
+  background: #c9b6fb;
+  opacity: 1;
+}
+.rf-shelf-vbar i.s {
+  background: #6a3fe6;
+  opacity: 1;
+}
+.rf-shelf-cc-h {
+  color: #ff7a90;
+  margin-left: 8px;
+}
+body.theme-light .rf-shelf-cc-h {
+  color: #d1435b;
+}
 .rf-shelf-open-chs {
   padding: 8px 0;
 }

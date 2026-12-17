@@ -5465,11 +5465,11 @@ var init_pow2 = __esm({
 });
 
 // ../story-reading/node_modules/pixi.js/lib/scene/container/utils/definedProps.mjs
-function definedProps(obj) {
+function definedProps(obj2) {
   const result = {};
-  for (const key in obj) {
-    if (obj[key] !== void 0) {
-      result[key] = obj[key];
+  for (const key in obj2) {
+    if (obj2[key] !== void 0) {
+      result[key] = obj2[key];
     }
   }
   return result;
@@ -37685,7 +37685,7 @@ var init_CanvasColorMaskPipe = __esm({
 });
 
 // ../story-reading/node_modules/parse-svg-path/dist/index.mjs
-function parse(path2) {
+function parse2(path2) {
   const data = [];
   path2.replace(segment, (_, cmd, args) => {
     let type = cmd.toLowerCase();
@@ -37733,7 +37733,7 @@ var init_dist = __esm({
 
 // ../story-reading/node_modules/pixi.js/lib/scene/graphics/shared/svg/parseSVGPath.mjs
 function parseSVGPath(svgPath, path2) {
-  const commands = parse(svgPath);
+  const commands = parse2(svgPath);
   const subpaths = [];
   let currentSubPath = null;
   let lastX = 0;
@@ -50004,6 +50004,117 @@ var VocabCache = class {
   }
 };
 
+// src/core/shelf/vt.ts
+var STRONG_CORRECT = 5;
+var obj = (v2) => v2 && typeof v2 === "object" && !Array.isArray(v2) ? v2 : null;
+var num2 = (v2) => typeof v2 === "number" && Number.isFinite(v2) ? v2 : 0;
+function parse(text) {
+  if (!text) return null;
+  try {
+    return obj(JSON.parse(text));
+  } catch (e3) {
+    return null;
+  }
+}
+function parseVtSets(dataText, learnerText) {
+  var _a2, _b, _c;
+  const data = parse(dataText);
+  if (!data || !Array.isArray(data.entries)) return null;
+  const learner = parse(learnerText);
+  const ticked = /* @__PURE__ */ new Set();
+  const notePassages = learner == null ? void 0 : learner.notePassages;
+  if (Array.isArray(notePassages)) {
+    for (const p2 of notePassages) {
+      const checked = (_a2 = obj(p2)) == null ? void 0 : _a2.checked;
+      if (Array.isArray(checked)) {
+        for (const id of checked) if (typeof id === "string") ticked.add(id);
+      }
+    }
+  }
+  const correct = /* @__PURE__ */ new Map();
+  const events = learner == null ? void 0 : learner.events;
+  if (Array.isArray(events)) {
+    for (const e3 of events) {
+      const o2 = obj(e3);
+      const focus = obj(o2 == null ? void 0 : o2.focus);
+      if (!o2 || !focus || o2.track !== "vocab" || o2.result !== "correct" || focus.kind !== "word") continue;
+      if (typeof focus.id === "string") correct.set(focus.id, ((_b = correct.get(focus.id)) != null ? _b : 0) + 1);
+    }
+  }
+  const liked = /* @__PURE__ */ new Set();
+  const strong = /* @__PURE__ */ new Set();
+  for (const raw2 of data.entries) {
+    const e3 = obj(raw2);
+    if (!e3 || typeof e3.word !== "string" || typeof e3.id !== "string" || e3.deletedAt) continue;
+    if (e3.liked !== true && !ticked.has(e3.id)) continue;
+    const word = e3.word.trim().toLowerCase();
+    if (!word) continue;
+    liked.add(word);
+    const srs = obj(e3.srs);
+    const n2 = ((_c = correct.get(e3.id)) != null ? _c : 0) + (srs ? Math.max(0, num2(srs.reps) - num2(srs.lapses)) : 0);
+    if (n2 >= STRONG_CORRECT) strong.add(word);
+  }
+  return { liked, strong };
+}
+function vtCountsOf(words, sets) {
+  const liked = {};
+  const strong = {};
+  const seen = /* @__PURE__ */ new Set();
+  for (const lv of SHELF_LEVELS) {
+    liked[lv] = 0;
+    strong[lv] = 0;
+    for (const w2 of words[lv]) {
+      if (!sets.liked.has(w2)) continue;
+      liked[lv]++;
+      seen.add(w2);
+      if (sets.strong.has(w2)) strong[lv]++;
+    }
+  }
+  return { liked, strong, hearts: seen.size };
+}
+function vtCountsOfBook(list, sets) {
+  const merged = {};
+  for (const lv of SHELF_LEVELS) merged[lv] = /* @__PURE__ */ new Set();
+  for (const w2 of list) {
+    if (!w2) return null;
+    for (const lv of SHELF_LEVELS) for (const x2 of w2[lv]) merged[lv].add(x2);
+  }
+  const words = {};
+  for (const lv of SHELF_LEVELS) words[lv] = [...merged[lv]];
+  return vtCountsOf(words, sets);
+}
+
+// src/services/vocab/VtSource.ts
+var VtSource = class {
+  constructor(files, dir) {
+    this.files = files;
+    this.dir = dir;
+    this.key = "";
+    this.sets = null;
+  }
+  async get() {
+    try {
+      const dataPath = `${this.dir}/data.json`;
+      const learnerPath = `${this.dir}/store/learner.json`;
+      const [dm, lm] = await Promise.all([this.files.stat(dataPath), this.files.stat(learnerPath)]);
+      const key = `${dm}|${lm}`;
+      if (key === this.key) return this.sets;
+      this.key = key;
+      if (dm === null) {
+        this.sets = null;
+        return null;
+      }
+      const data = await this.files.read(dataPath);
+      const learner = lm === null ? null : await this.files.read(learnerPath).catch(() => null);
+      this.sets = parseVtSets(data, learner);
+    } catch (e3) {
+      this.key = "";
+      this.sets = null;
+    }
+    return this.sets;
+  }
+};
+
 // src/ui/shelf/ShelfPanel.ts
 var import_obsidian4 = require("obsidian");
 
@@ -50261,17 +50372,17 @@ function locate(path2, folder) {
   if (parts.length < 3) return null;
   return { section, book: parts[1], kind };
 }
-var num2 = (v2) => {
+var num3 = (v2) => {
   const n2 = typeof v2 === "number" ? v2 : typeof v2 === "string" && v2.trim() !== "" ? Number(v2) : NaN;
   return Number.isFinite(n2) ? n2 : null;
 };
 var str2 = (v2) => typeof v2 === "string" && v2.trim() !== "" ? v2.trim() : null;
 function unitFromFm(fm) {
   if (!fm) return null;
-  const index = num2(fm["rf-unit"]);
+  const index = num3(fm["rf-unit"]);
   const title = str2(fm["rf-unit-title"]);
   const color = str2(fm["rf-unit-color"]);
-  const inUnit = num2(fm["rf-chapter-in-unit"]);
+  const inUnit = num3(fm["rf-chapter-in-unit"]);
   if (index === null || title === null || color === null || inUnit === null) return null;
   return { index, title, color, inUnit };
 }
@@ -50280,7 +50391,7 @@ function coverFromFm(fm) {
   return c2 && /^https?:\/\//i.test(c2) ? c2 : null;
 }
 function episodeFromFm(fm) {
-  return num2(fm == null ? void 0 : fm["episode"]);
+  return num3(fm == null ? void 0 : fm["episode"]);
 }
 function vocabRows(counts2) {
   const max = Math.max(1, ...SHELF_LEVELS.map((l2) => counts2[l2]));
@@ -50349,6 +50460,9 @@ var ShelfPanel = class extends import_obsidian4.MarkdownRenderChild {
     /** Key of the open vocab popover: book id, or `c|<path>` for a chapter. */
     this.pop = null;
     this.loaded = false;
+    /** VT numerators per book id / note path; empty when VT data is unavailable. */
+    this.bookVt = /* @__PURE__ */ new Map();
+    this.noteVt = /* @__PURE__ */ new Map();
   }
   get st() {
     const s2 = this.deps.getSettings();
@@ -50410,6 +50524,18 @@ var ShelfPanel = class extends import_obsidian4.MarkdownRenderChild {
     this.sections = buildShelf(inputs, this.st.sort);
     for (const sec of this.sections) {
       for (const b2 of sec.books) b2.vocab = unionCounts(b2.articles.map((a2) => a2.words));
+    }
+    this.bookVt.clear();
+    this.noteVt.clear();
+    const sets = await this.deps.vt.get();
+    if (sets) {
+      for (const sec of this.sections) {
+        for (const b2 of sec.books) {
+          const bv = vtCountsOfBook(b2.articles.map((a2) => a2.words), sets);
+          if (bv) this.bookVt.set(b2.id, bv);
+          for (const a2 of b2.articles) if (a2.words) this.noteVt.set(a2.path, vtCountsOf(a2.words, sets));
+        }
+      }
     }
     return pending;
   }
@@ -50493,6 +50619,7 @@ var ShelfPanel = class extends import_obsidian4.MarkdownRenderChild {
     }
   }
   renderBook(grid, b2) {
+    var _a2;
     const open = this.openBooks.has(b2.id);
     const cell = grid.createDiv({ cls: `${P}cell${open ? " wide" : ""}` });
     const card = cell.createDiv({ cls: `${P}card${b2.cover ? " has-img" : ""}` });
@@ -50527,7 +50654,7 @@ var ShelfPanel = class extends import_obsidian4.MarkdownRenderChild {
     } else {
       right.createSpan({ cls: `${P}lnk dis`, text: "\u5C1A\u672A\u958B\u59CB" });
     }
-    if (this.pop === b2.id) this.renderPop(card, "\u55AE\u5B57\uFF08B1\u2013C2\uFF09", "\u9019\u672C", b2.vocab, false);
+    if (this.pop === b2.id) this.renderPop(card, "\u55AE\u5B57\uFF08B1\u2013C2\uFF09", "\u9019\u672C", b2.vocab, (_a2 = this.bookVt.get(b2.id)) != null ? _a2 : null, false);
     if (open) this.renderBookBody(cell, b2);
   }
   renderBookBody(cell, b2) {
@@ -50586,6 +50713,7 @@ var ShelfPanel = class extends import_obsidian4.MarkdownRenderChild {
     });
   }
   renderChapter(parent, a2, showBook) {
+    var _a2, _b;
     const key = `c|${a2.path}`;
     const read = a2.started && a2.last > 0;
     const cc = parent.createDiv({ cls: `${P}cc${read ? "" : " new"}` });
@@ -50600,7 +50728,11 @@ var ShelfPanel = class extends import_obsidian4.MarkdownRenderChild {
     const pct = r1.createSpan(`${P}cc-pct`);
     if (a2.started) pct.setText(percentLabel(a2.pct));
     if (a2.done) pct.createSpan({ cls: `${P}cc-ok`, text: " \u2713" });
-    main.createDiv({ cls: `${P}cc-r2`, text: this.stampText(a2.last, a2.seconds, read) });
+    const r2 = main.createDiv({ cls: `${P}cc-r2`, text: this.stampText(a2.last, a2.seconds, read) });
+    const hearts = (_a2 = this.noteVt.get(a2.path)) == null ? void 0 : _a2.hearts;
+    if (a2.started && hearts !== void 0) {
+      r2.createSpan({ cls: `${P}cc-h`, text: `\u2665${hearts}`, attr: { title: "\u9019\u7AE0\u51FA\u73FE\u7684\u611B\u5FC3\u6216\u52FE\u7684\u5B57\uFF08B1\u2013C2\uFF09" } });
+    }
     if (showBook) main.createDiv({ cls: `${P}cc-r2`, text: `${a2.section} \u203A ${a2.book}` });
     const r3 = cc.createDiv(`${P}cc-r3`);
     const vb = r3.createEl("button", { cls: `${P}ib sm ${P}popbtn`, attr: { "aria-label": "\u9019\u7AE0\u7684\u55AE\u5B57\u7D1A\u5225" } });
@@ -50614,9 +50746,10 @@ var ShelfPanel = class extends import_obsidian4.MarkdownRenderChild {
     } else {
       r3.createSpan();
     }
-    if (this.pop === key) this.renderPop(cc, "\u9019\u7AE0\u55AE\u5B57\uFF08B1\u2013C2\uFF09", "\u9019\u7AE0", a2.words ? countsOf(a2.words) : null, true);
+    if (this.pop === key) this.renderPop(cc, "\u9019\u7AE0\u55AE\u5B57\uFF08B1\u2013C2\uFF09", "\u9019\u7AE0", a2.words ? countsOf(a2.words) : null, (_b = this.noteVt.get(a2.path)) != null ? _b : null, true);
   }
-  renderPop(parent, title, who, counts2, chapter) {
+  renderPop(parent, title, who, counts2, vt, chapter) {
+    var _a2, _b;
     const pop = parent.createDiv({ cls: `${P}pop${chapter ? " cpop" : ""}`, attr: { role: "dialog" } });
     pop.createDiv({ cls: `${P}pop-h`, text: title });
     if (!counts2) {
@@ -50624,14 +50757,23 @@ var ShelfPanel = class extends import_obsidian4.MarkdownRenderChild {
     } else {
       const grid = pop.createDiv(`${P}vocab`);
       for (const r2 of vocabRows(counts2)) {
-        const vc = grid.createDiv({ cls: `${P}vc`, attr: { title: `${r2.level}\uFF1A\u5171 ${r2.n} \u5B57` } });
+        const liked = (_a2 = vt == null ? void 0 : vt.liked[r2.level]) != null ? _a2 : 0;
+        const strong = (_b = vt == null ? void 0 : vt.strong[r2.level]) != null ? _b : 0;
+        const title2 = vt ? `${r2.level}\uFF1A\u611B\u5FC3\u6216\u52FE ${liked}\u3001\u7B54\u5C0D 5 \u6B21\u4EE5\u4E0A ${strong}\u3001\u5171 ${r2.n} \u5B57` : `${r2.level}\uFF1A\u5171 ${r2.n} \u5B57`;
+        const vc = grid.createDiv({ cls: `${P}vc`, attr: { title: title2 } });
         vc.createSpan({ cls: `${P}lv`, text: r2.level });
-        vc.createSpan({ cls: `${P}vn`, text: String(r2.n) });
+        vc.createSpan({ cls: `${P}vn`, text: vt ? `${liked}/${r2.n}` : String(r2.n) });
         const bar = vc.createDiv(`${P}vbar`);
-        bar.createEl("i").style.width = `${r2.pct}%`;
+        if (vt) {
+          const t2 = Math.max(1, r2.n);
+          bar.createEl("i", { cls: "l" }).style.width = `${liked / t2 * 100}%`;
+          bar.createEl("i", { cls: "s" }).style.width = `${strong / t2 * 100}%`;
+        } else {
+          bar.createEl("i").style.width = `${r2.pct}%`;
+        }
       }
     }
-    pop.createDiv({ cls: `${P}pop-n`, text: `${who}\u4E0D\u91CD\u8907\u5B57\u6578\uFF08\u96E3\u5EA6\u5206\u5E03\uFF09` });
+    pop.createDiv({ cls: `${P}pop-n`, text: vt ? `\u611B\u5FC3\u6216\u52FE / ${who}\u4E0D\u91CD\u8907\u5B57\u6578` : `${who}\u4E0D\u91CD\u8907\u5B57\u6578\uFF08\u96E3\u5EA6\u5206\u5E03\uFF09` });
     pop.createDiv({ cls: `${P}pop-n ${P}credit`, text: WORDLIST_CREDIT });
   }
   togglePop(key) {
@@ -50718,7 +50860,17 @@ function installShelf(plugin, getSettings, saveSettings) {
   });
   const ready = cache.load().catch(() => void 0);
   plugin.register(() => void cache.flush());
-  const deps = { getSettings, saveSettings, cache, ready };
+  const vt = new VtSource(
+    {
+      stat: async (p2) => {
+        var _a2, _b;
+        return (_b = (_a2 = await adapter.stat(p2)) == null ? void 0 : _a2.mtime) != null ? _b : null;
+      },
+      read: (p2) => adapter.read(p2)
+    },
+    `${plugin.app.vault.configDir}/plugins/vocab-tracker`
+  );
+  const deps = { getSettings, saveSettings, cache, ready, vt };
   plugin.registerView(SHELF_VIEW_TYPE, (leaf) => new ShelfView(leaf, deps));
   plugin.registerMarkdownCodeBlockProcessor(SHELF_BLOCK_LANG, (_src, el, ctx) => {
     ctx.addChild(new ShelfPanel(plugin.app, el, deps, true));
@@ -54774,8 +54926,8 @@ function unsafeGetArrayBuffer(view$1) {
   if (isArrayBufferLike(view$1)) return view$1;
   else return view$1.buffer;
 }
-function isArrayBufferView(obj) {
-  return obj && isArrayBufferLike(obj.buffer) && obj.byteLength !== void 0 && obj.byteOffset !== void 0;
+function isArrayBufferView(obj2) {
+  return obj2 && isArrayBufferLike(obj2.buffer) && obj2.byteLength !== void 0 && obj2.byteOffset !== void 0;
 }
 function utf8ArrayToStr(array, exitOnNull = false) {
   const byteLength = exitOnNull ? array.indexOf(0) : array.length;
@@ -55353,8 +55505,8 @@ function skipBERInteger(bytes, i2) {
 function toHex(x2) {
   return ("0" + x2.toString(16).toUpperCase()).slice(-2);
 }
-function addLeadingZero(num3) {
-  return (num3 < 10 ? "0" : "") + num3;
+function addLeadingZero(num4) {
+  return (num4 < 10 ? "0" : "") + num4;
 }
 function patchEncyptionData(initSegment, decryptdata) {
   if (!initSegment || !decryptdata) {
@@ -56291,13 +56443,13 @@ function videoCodecPreferenceValue(videoCodec) {
 }
 function codecsSetSelectionPreferenceValue(codecSet) {
   const limitedHevcSupport = userAgentHevcSupportIsInaccurate();
-  return codecSet.split(",").reduce((num3, fourCC) => {
+  return codecSet.split(",").reduce((num4, fourCC) => {
     const lowerPriority = limitedHevcSupport && isHEVC(fourCC);
     const preferenceValue = lowerPriority ? 9 : sampleEntryCodesISO.video[fourCC];
     if (preferenceValue) {
-      return (preferenceValue * 2 + num3) / (num3 ? 3 : 2);
+      return (preferenceValue * 2 + num4) / (num4 ? 3 : 2);
     }
-    return (sampleEntryCodesISO.audio[fourCC] + num3) / (num3 ? 2 : 1);
+    return (sampleEntryCodesISO.audio[fourCC] + num4) / (num4 ? 2 : 1);
   }, 0);
 }
 var CODEC_COMPATIBLE_NAMES = {};
@@ -74829,17 +74981,17 @@ function mergeConfig(defaultConfig, userConfig, logger2) {
   });
   return _objectSpread2(_objectSpread2({}, defaultsCopy), userConfig);
 }
-function deepCpy(obj) {
-  if (obj && typeof obj === "object") {
-    if (Array.isArray(obj)) {
-      return obj.map(deepCpy);
+function deepCpy(obj2) {
+  if (obj2 && typeof obj2 === "object") {
+    if (Array.isArray(obj2)) {
+      return obj2.map(deepCpy);
     }
-    return Object.keys(obj).reduce((result, key) => {
-      result[key] = deepCpy(obj[key]);
+    return Object.keys(obj2).reduce((result, key) => {
+      result[key] = deepCpy(obj2[key]);
       return result;
     }, {});
   }
-  return obj;
+  return obj2;
 }
 function enableStreamingMode(config, logger2) {
   const currentLoader = config.loader;
