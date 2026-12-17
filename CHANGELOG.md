@@ -3,6 +3,10 @@
 格式：每版一節 `## [X.Y.Z] - YYYY-MM-DD`。發版時 GitHub Actions 會把這一節抓成
 release notes（見 `.github/workflows/release.yml`），所以標題要一字不差。
 
+## [0.2.1] - 2026-12-17
+
+- 「我的書」也能下載故事：書庫裡標成故事的書會下載到「存放資料夾/Stories/書名/」，出現在書架的 Stories 區（手機也能用）。
+
 ## [0.2.0] - 2026-12-17
 
 ### 故事閱讀
