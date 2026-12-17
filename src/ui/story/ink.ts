@@ -12,17 +12,16 @@ void main(){
   vec3 col=texture2D(uImg,v).rgb; vec3 m=texture2D(uMap,v).rgb; float ink=m.r;
   float o=uOrder<.5?m.g:(uOrder<1.5?.82*v.y+.18*m.b:(uOrder<2.5?.82*(1.-v.y)+.18*m.b:m.b));
   o=clamp(o+(n(v*vec2(70.,40.))-.5)*.035,0.,1.);
-  float grain=.5*n(v*vec2(900.,506.))+.5*n(v*vec2(160.,90.));
-  vec3 paper=vec3(.955,.925,.865)*(.975+.045*grain);
   float lo=clamp(.45*(1.-ink)+.55*o,0.,1.);
   float inkA=ink*smoothstep(lo-.06,lo,uLine*1.06);
-  vec3 base=paper*(1.-inkA*.9);
+  // 2026-12-17 (user): transparent ground and grey lines instead of paper and black, so it sits on light and dark themes.
+  vec3 line=vec3(.55);
+  float lineA=inkA*.85;
   float t=uColor*(1.+uSoft);
   float cm=1.-smoothstep(t-uSoft,t,o);
   float front=exp(-pow((o-(t-uSoft*.5))/(uSoft*.5+.006),2.))*(1.-step(.999,uColor));
-  vec3 wash=mix(col,mix(paper,col,.82),.3*(1.-uColor));
-  vec3 colored=wash*(1.-inkA*.35*(1.-uColor))*(1.-.16*front);
-  gl_FragColor=vec4(mix(base,colored,cm),1.);
+  vec3 colored=col*(1.-inkA*.35*(1.-uColor))*(1.-.16*front);
+  gl_FragColor=vec4(mix(line,colored,cm),mix(lineA,1.,cm));
 }`;
 
 const INK = { L: 0.45, soft: 0.08, order: 0 };
@@ -169,6 +168,8 @@ export class InkLayer {
     gl.uniform1f(U.uSoft, INK.soft);
     gl.uniform1f(U.uOrder, INK.order);
     gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+    // The wash is transparent where nothing is drawn yet: clear, or earlier frames would show through.
+    this.ctx.clearRect(0, 0, w, h);
     this.ctx.drawImage(c, 0, 0);
     return false;
   }

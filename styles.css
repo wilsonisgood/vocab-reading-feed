@@ -1247,8 +1247,14 @@ body.theme-dark .rf-shelf-card.has-img .rf-shelf-lnk {
   border-radius: 6px;
   aspect-ratio: 16 / 9;
   width: 100%;
-  background: #f3eee4;
+  background: transparent;
   box-shadow: 0 12px 40px rgba(40, 25, 10, 0.18);
+}
+.rf-story-inking .rf-story-frame {
+  box-shadow: none;
+}
+.rf-story-inking .rf-story-frame img {
+  opacity: 0;
 }
 .rf-story-frame img {
   position: absolute;
@@ -1265,7 +1271,7 @@ body.theme-dark .rf-shelf-card.has-img .rf-shelf-lnk {
   opacity: 0;
 }
 .rf-story-frame {
-  transition: opacity 0.25s ease;
+  transition: opacity 0.25s ease, box-shadow 0.4s ease;
 }
 .rf-story-loading .rf-story-frame {
   opacity: 0;

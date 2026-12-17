@@ -187,6 +187,7 @@ export class Figure {
     } else if (this.ink?.failed) {
       failed = true;
     }
+    this.el.classList.toggle("rf-story-inking", !!this.ink && !this.ink.failed && !this.ink.done);
     const lw = lightWeight(c, withInk, inkDone, failed);
     const p = lightProgress(c, withInk);
     const v = at(this.keys, p);
