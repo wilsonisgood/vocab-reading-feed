@@ -108,6 +108,23 @@ describe("VtSource", () => {
     expect(m.reads.length).toBe(3);
   });
 
+  it("two callers at once share one read and both get the sets", async () => {
+    const m = mem({ [`${D}/data.json`]: { m: 1, text: data([{ id: "1", word: "a", liked: true }]) } });
+    const src = new VtSource(m.port, D);
+    const [x, y] = await Promise.all([src.get(), src.get()]);
+    expect(x!.liked.has("a")).toBe(true);
+    expect(y!.liked.has("a")).toBe(true);
+    expect(m.reads).toEqual([`${D}/data.json`]);
+  });
+
+  it("a data.json that doesn't parse is read again next time", async () => {
+    const m = mem({ [`${D}/data.json`]: { m: 1, text: "{half" } });
+    const src = new VtSource(m.port, D);
+    expect(await src.get()).toBeNull();
+    m.files[`${D}/data.json`].text = data([{ id: "1", word: "a", liked: true }]);
+    expect((await src.get())!.liked.has("a")).toBe(true);
+  });
+
   it("a throwing port gives null", async () => {
     const src = new VtSource({ stat: async () => { throw new Error("x"); }, read: async () => "" }, D);
     expect(await src.get()).toBeNull();

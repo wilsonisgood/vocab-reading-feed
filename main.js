@@ -50091,27 +50091,45 @@ var VtSource = class {
     this.dir = dir;
     this.key = "";
     this.sets = null;
+    // One read per file state: the shelf can be drawn twice at once (reading view and Live Preview of Bookshelf.md),
+    // and a second caller must wait for the first read instead of taking the not-yet-filled result.
+    this.pending = null;
   }
   async get() {
+    var _a2;
+    const dataPath = `${this.dir}/data.json`;
+    const learnerPath = `${this.dir}/store/learner.json`;
+    let key;
+    let dm;
+    let lm;
     try {
-      const dataPath = `${this.dir}/data.json`;
-      const learnerPath = `${this.dir}/store/learner.json`;
-      const [dm, lm] = await Promise.all([this.files.stat(dataPath), this.files.stat(learnerPath)]);
-      const key = `${dm}|${lm}`;
-      if (key === this.key) return this.sets;
-      this.key = key;
-      if (dm === null) {
-        this.sets = null;
-        return null;
-      }
+      [dm, lm] = await Promise.all([this.files.stat(dataPath), this.files.stat(learnerPath)]);
+      key = `${dm}|${lm}`;
+    } catch (e3) {
+      return null;
+    }
+    if (key === this.key) return this.sets;
+    if (((_a2 = this.pending) == null ? void 0 : _a2.key) === key) return this.pending.done;
+    const done = (async () => {
+      if (dm === null) return null;
       const data = await this.files.read(dataPath);
       const learner = lm === null ? null : await this.files.read(learnerPath).catch(() => null);
-      this.sets = parseVtSets(data, learner);
-    } catch (e3) {
-      this.key = "";
-      this.sets = null;
-    }
-    return this.sets;
+      return parseVtSets(data, learner);
+    })().then(
+      (sets) => {
+        if (sets !== null || dm === null) {
+          this.key = key;
+          this.sets = sets;
+        }
+        return sets;
+      },
+      () => null
+    ).finally(() => {
+      var _a3;
+      if (((_a3 = this.pending) == null ? void 0 : _a3.key) === key) this.pending = null;
+    });
+    this.pending = { key, done };
+    return done;
   }
 };
 
