@@ -541,6 +541,29 @@
   margin: 0 auto;
   min-width: 0;
 }
+.rf-shelf-embed {
+  position: relative;
+  overflow: visible !important;
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 12px;
+  margin: 8px 0;
+  padding: 0;
+}
+.rf-shelf-embed .rf-shelf-corner {
+  border-top-right-radius: 12px;
+}
+.rf-shelf-embed .rf-shelf-scroll {
+  position: static;
+  overflow: visible;
+}
+.rf-shelf-embed .rf-shelf-pane {
+  padding: 14px 12px 20px;
+  max-width: none;
+}
+.cm-embed-block:has(.rf-shelf-embed) > .edit-block-button {
+  top: auto;
+  bottom: 6px;
+}
 .rf-shelf-title {
   font-size: 18px;
   font-weight: 700;
@@ -945,7 +968,7 @@ body.theme-light .rf-shelf-card.has-img .rf-shelf-ib:focus-visible {
   background: #232326;
   color: #f1f1f1;
   border-radius: 16px;
-  padding: 12px 14px 4px 12px;
+  padding: 12px 14px 8px 12px;
   border: 1px solid #333;
 }
 .rf-shelf-cc.new {
@@ -1021,7 +1044,7 @@ body.theme-light .rf-shelf-card.has-img .rf-shelf-ib:focus-visible {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  margin: -4px 0 0 -2px;
+  margin: 0;
 }
 .rf-shelf-cc .rf-shelf-ib {
   color: #ddd;
@@ -1029,7 +1052,7 @@ body.theme-light .rf-shelf-card.has-img .rf-shelf-ib:focus-visible {
 .rf-shelf-cc .rf-shelf-ib.sm {
   min-width: 40px;
   min-height: 40px;
-  margin-left: -10px;
+  margin-left: -5px;
 }
 .rf-shelf-cc .rf-shelf-ib:hover,
 .rf-shelf-cc .rf-shelf-ib[aria-expanded=true] {
