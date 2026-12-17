@@ -46,6 +46,12 @@ describe("vault paths", () => {
     expect(chapterFileName({ name: "../x/02 TWO", episode: 2, title: "TWO", id: "ch02" })).toBe("x 02 TWO.md");
     expect(chapterFileName({ name: "", episode: 3, title: "THREE", id: "ch03" })).toBe("03 THREE.md");
   });
+  it("section: Stories goes under Stories/, anything else under Private Podcast/", () => {
+    expect(bookFolderPath("Reading Feed", { folder: "Notes from a Fractured Decade", slug: "fractured-decade", section: "Stories" })).toBe(
+      "Reading Feed/Stories/Notes from a Fractured Decade",
+    );
+    expect(bookFolderPath("Reading Feed", { folder: "F", slug: "f", section: "Private Podcast" })).toBe("Reading Feed/Private Podcast/F");
+  });
 });
 
 describe("parse", () => {
@@ -67,6 +73,13 @@ describe("parse", () => {
       chapters: [{ id: "ch01", episode: 1, title: "ONE", file: "ch01.md", name: "01 ONE.md", sha: "abc", timed: false }, { id: "x" }],
     });
     expect(b.chapters).toEqual([{ id: "ch01", episode: 1, title: "ONE", file: "ch01.md", name: "01 ONE.md", sha: "abc", timed: false }]);
+  });
+  it("book.json section: only known sections, default Private Podcast", () => {
+    const base = { schema: 1, slug: "s", chapters: [] };
+    expect(parseBook(base).section).toBe("Private Podcast");
+    expect(parseBook({ ...base, section: "Stories" }).section).toBe("Stories");
+    expect(parseBook({ ...base, section: "../etc" }).section).toBe("Private Podcast");
+    expect(parseBook({ ...base, section: "TED" }).section).toBe("Private Podcast");
   });
 });
 

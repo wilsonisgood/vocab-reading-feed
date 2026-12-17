@@ -29,7 +29,7 @@ export class ReadingFeedSettingTab extends PluginSettingTab {
       .setName("書庫網址（我的書）")
       .setDesc(
         `你自己的私人書庫網址（結尾是 /，或 …/library.json）。插件只連你填的這個網址，本身不提供任何書庫；` +
-          `書會下載到「存放資料夾/${BOOKS_SUBFOLDER}/書名/」。網址含私密金鑰，不要分享。`,
+          `書會下載到「存放資料夾/${BOOKS_SUBFOLDER}/書名/」，故事下載到「存放資料夾/Stories/書名/」。網址含私密金鑰，不要分享。`,
       );
     lib.addText((t) => {
       t.inputEl.type = "password";

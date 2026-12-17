@@ -49337,6 +49337,10 @@ var import_obsidian3 = require("obsidian");
 
 // src/core/library/logic.ts
 var BOOKS_SUBFOLDER = "Private Podcast";
+var BOOK_SECTIONS = ["Private Podcast", "Stories"];
+function sectionOf(v2) {
+  return BOOK_SECTIONS.includes(v2) ? v2 : BOOKS_SUBFOLDER;
+}
 function normalizeLibraryUrl(input) {
   let u2;
   try {
@@ -49375,7 +49379,7 @@ function bookFolderPath(rootFolder, book) {
   var _a2, _b;
   const root = rootFolder.replace(/^\/+|\/+$/g, "");
   const name = (_b = (_a2 = safeSegment(book.folder)) != null ? _a2 : safeSegment(book.slug)) != null ? _b : "book";
-  return [root, BOOKS_SUBFOLDER, name].filter((p2) => p2 !== "").join("/");
+  return [root, sectionOf(book.section), name].filter((p2) => p2 !== "").join("/");
 }
 function chapterFileName(ch) {
   var _a2, _b, _c;
@@ -49440,6 +49444,7 @@ function parseBook(json) {
     title: (_d = str(o2.title)) != null ? _d : slug,
     author: (_e = str(o2.author)) != null ? _e : "",
     folder: (_f = str(o2.folder)) != null ? _f : slug,
+    section: sectionOf(o2.section),
     updated: (_g = str(o2.updated)) != null ? _g : "",
     chapters
   };
@@ -53257,7 +53262,7 @@ var ReadingFeedSettingTab = class extends import_obsidian6.PluginSettingTab {
       })
     );
     const lib = new import_obsidian6.Setting(containerEl).setName("\u66F8\u5EAB\u7DB2\u5740\uFF08\u6211\u7684\u66F8\uFF09").setDesc(
-      `\u4F60\u81EA\u5DF1\u7684\u79C1\u4EBA\u66F8\u5EAB\u7DB2\u5740\uFF08\u7D50\u5C3E\u662F /\uFF0C\u6216 \u2026/library.json\uFF09\u3002\u63D2\u4EF6\u53EA\u9023\u4F60\u586B\u7684\u9019\u500B\u7DB2\u5740\uFF0C\u672C\u8EAB\u4E0D\u63D0\u4F9B\u4EFB\u4F55\u66F8\u5EAB\uFF1B\u66F8\u6703\u4E0B\u8F09\u5230\u300C\u5B58\u653E\u8CC7\u6599\u593E/${BOOKS_SUBFOLDER}/\u66F8\u540D/\u300D\u3002\u7DB2\u5740\u542B\u79C1\u5BC6\u91D1\u9470\uFF0C\u4E0D\u8981\u5206\u4EAB\u3002`
+      `\u4F60\u81EA\u5DF1\u7684\u79C1\u4EBA\u66F8\u5EAB\u7DB2\u5740\uFF08\u7D50\u5C3E\u662F /\uFF0C\u6216 \u2026/library.json\uFF09\u3002\u63D2\u4EF6\u53EA\u9023\u4F60\u586B\u7684\u9019\u500B\u7DB2\u5740\uFF0C\u672C\u8EAB\u4E0D\u63D0\u4F9B\u4EFB\u4F55\u66F8\u5EAB\uFF1B\u66F8\u6703\u4E0B\u8F09\u5230\u300C\u5B58\u653E\u8CC7\u6599\u593E/${BOOKS_SUBFOLDER}/\u66F8\u540D/\u300D\uFF0C\u6545\u4E8B\u4E0B\u8F09\u5230\u300C\u5B58\u653E\u8CC7\u6599\u593E/Stories/\u66F8\u540D/\u300D\u3002\u7DB2\u5740\u542B\u79C1\u5BC6\u91D1\u9470\uFF0C\u4E0D\u8981\u5206\u4EAB\u3002`
     );
     lib.addText((t2) => {
       t2.inputEl.type = "password";

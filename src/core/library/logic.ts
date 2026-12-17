@@ -32,6 +32,8 @@ export interface BookDetail {
   title: string;
   author: string;
   folder: string;
+  /** Shelf section the book goes under (`book.json` `section`; METHOD §5). Default "Private Podcast". */
+  section: BookSection;
   updated: string;
   chapters: BookChapter[];
 }
@@ -55,8 +57,16 @@ export interface LibrarySync {
 
 export const EMPTY_SYNC: LibrarySync = { chapters: {}, books: {} };
 
-/** Sub-folder of the plugin folder that holds downloaded books. */
+/** Sub-folder of the plugin folder that holds downloaded books (unless book.json names another section). */
 export const BOOKS_SUBFOLDER = "Private Podcast";
+
+/** Sections a library book may go under (2026-12-17: stories are downloaded too, into `Stories/`). */
+export const BOOK_SECTIONS = ["Private Podcast", "Stories"] as const;
+export type BookSection = (typeof BOOK_SECTIONS)[number];
+
+function sectionOf(v: unknown): BookSection {
+  return (BOOK_SECTIONS as readonly unknown[]).includes(v) ? (v as BookSection) : BOOKS_SUBFOLDER;
+}
 
 /**
  * User-pasted library address → base URL ending in `/`, or null when it is not an http(s) URL.
@@ -106,11 +116,11 @@ export function safeSegment(name: string): string | null {
   return s === "" ? null : s;
 }
 
-/** Vault folder of a book: `<folder>/Private Podcast/<book.folder>`; falls back to the slug. */
-export function bookFolderPath(rootFolder: string, book: Pick<BookDetail, "folder" | "slug">): string {
+/** Vault folder of a book: `<folder>/<section>/<book.folder>` (section default Private Podcast); falls back to the slug. */
+export function bookFolderPath(rootFolder: string, book: Pick<BookDetail, "folder" | "slug"> & { section?: BookSection }): string {
   const root = rootFolder.replace(/^\/+|\/+$/g, "");
   const name = safeSegment(book.folder) ?? safeSegment(book.slug) ?? "book";
-  return [root, BOOKS_SUBFOLDER, name].filter((p) => p !== "").join("/");
+  return [root, sectionOf(book.section), name].filter((p) => p !== "").join("/");
 }
 
 /** Vault file name of a chapter: `name` cleaned, always `.md`; falls back to `<episode> <title>.md`, then `<id>.md`. */
@@ -181,6 +191,7 @@ export function parseBook(json: unknown): BookDetail {
     title: str(o.title) ?? slug,
     author: str(o.author) ?? "",
     folder: str(o.folder) ?? slug,
+    section: sectionOf(o.section),
     updated: str(o.updated) ?? "",
     chapters,
   };

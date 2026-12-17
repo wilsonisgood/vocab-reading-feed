@@ -272,6 +272,8 @@ v1 不做。設計保留在 git 歷史 `ed3a6c8` 的 METHOD.md（段落切法、
 
 ### 5.2 下載位置
 - `<存放資料夾>/Private Podcast/<book.folder>/<chapter.name>`（預設 `Reading Feed/Private Podcast/<書名>/01 ONE.md`）。
+- `book.json` 可選 `section`（2026-12-17，讓手機從書庫下載故事）：只接受 `"Stories"`／`"Private Podcast"`，其他值或沒寫一律 `Private Podcast`。
+  故事（`rf-source: story`，§1.3）用 `"section":"Stories"` → `<存放資料夾>/Stories/<book.folder>/`。
 - `folder`／`name` 來自網路 → 再清理一次：`\/:*?"<>|#^[]` 與控制字元換成空白、壓空白、去頭尾空白與點；清完是空的就退回
   `slug`／`<兩位集數> <章名>`／`<id>`。結尾一律 `.md`。章名保留集數前綴（順序與「接下一章」靠它）。
 - 每章的 rf-id = `<slug>-<chapter.id>`（§1.2）。
