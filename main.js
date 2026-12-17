@@ -50979,6 +50979,14 @@ function lightWeight(c2, withInk, inkDone, inkFailed) {
   return inkDone ? smoothstep(INK_E + 0.02, INK_E - 0.1, c2) : 0;
 }
 
+// src/core/story/schedule.ts
+function pickAnims(figs2, max, within) {
+  const order = figs2.map((f2, i2) => ({ f: f2, i: i2 })).filter(({ f: f2 }) => f2.live && Number.isFinite(f2.dist) && f2.dist < within).sort((a2, b2) => a2.f.dist - b2.f.dist).slice(0, Math.max(0, max));
+  const want = figs2.map(() => false);
+  for (const { i: i2 } of order) want[i2] = true;
+  return want;
+}
+
 // node_modules/pixi.js/lib/environment-browser/browserExt.mjs
 init_Extensions();
 var browserExt = {
@@ -51988,6 +51996,7 @@ init_textureFrom();
 init_Container();
 init_Graphics();
 init_Sprite();
+init_Ticker();
 init_eventemitter3();
 extensions.add(browserExt, webworkerExt);
 
@@ -52111,6 +52120,14 @@ function warpMesh(E2, rect, nx, ny, disp) {
   };
 }
 var sprite = (E2, name) => new Sprite(E2.tex[name]);
+var running = 0;
+function setRunning(delta) {
+  running = Math.max(0, running + delta);
+  const sys = Ticker.system;
+  sys.autoStart = false;
+  if (running > 0 && !sys.started) sys.start();
+  else if (running === 0 && sys.started) sys.stop();
+}
 var FX = {
   rain(c2, E2) {
     const C0 = new Container();
@@ -52520,6 +52537,7 @@ var FX = {
   }
 };
 async function createAnim(opts) {
+  var _a2;
   const { frame, before, img, specs, getColor } = opts;
   const cv = document.createElement("canvas");
   cv.className = "rf-story-pxcv";
@@ -52539,6 +52557,8 @@ async function createAnim(opts) {
       autoStart: false,
       preference: "webgl"
     });
+    (_a2 = app.renderer.events) == null ? void 0 : _a2.setTargetElement(null);
+    setRunning(0);
     const a2 = app;
     const E2 = {
       app: a2,
@@ -52580,8 +52600,14 @@ async function createAnim(opts) {
       canvas: cv,
       sync(visible, filter, transform) {
         if (dead) return;
-        if (visible && !a2.ticker.started) a2.ticker.start();
-        if (!visible && a2.ticker.started) a2.ticker.stop();
+        if (visible && !a2.ticker.started) {
+          a2.ticker.start();
+          setRunning(1);
+        }
+        if (!visible && a2.ticker.started) {
+          a2.ticker.stop();
+          setRunning(-1);
+        }
         cv.style.filter = filter;
         cv.style.transform = transform;
       },
@@ -52589,6 +52615,7 @@ async function createAnim(opts) {
         if (dead) return;
         dead = true;
         try {
+          if (a2.ticker.started) setRunning(-1);
           a2.ticker.stop();
           a2.destroy(true, { children: true, texture: true });
         } catch (e3) {
@@ -52874,10 +52901,15 @@ var Figure = class {
     const bottom = r2.bottom - sr.top;
     return { c: (top + r2.height / 2) / sr.height, top, bottom, sh: sr.height };
   }
+  /** Paint for the current scroll position. False when it cannot be measured (hidden tab): effects pause. */
   render() {
-    if (this.reduce || this.dead) return;
+    if (this.dead) return false;
     const m2 = this.measure();
-    if (!m2) return;
+    if (!m2 || this.frame.getBoundingClientRect().height === 0) {
+      this.pause();
+      return false;
+    }
+    if (this.reduce) return true;
     const { c: c2, top, bottom, sh } = m2;
     this.dist = Math.abs(c2 - 0.5);
     const onScreen = bottom > -50 && top < sh + 50;
@@ -52886,6 +52918,13 @@ var Figure = class {
       const vis = bottom > 0 && top < sh;
       this.anim.sync(vis, this.img.style.filter, this.img.style.transform);
     }
+    return true;
+  }
+  /** Not on screen any more (section virtualized away, tab hidden): stop the ticker; the runtime drops Pixi. */
+  pause() {
+    var _a2;
+    this.dist = Infinity;
+    (_a2 = this.anim) == null ? void 0 : _a2.sync(false, this.img.style.filter, this.img.style.transform);
   }
   paint(c2) {
     var _a2, _b;
@@ -52996,18 +53035,16 @@ function unbindUnused() {
 }
 function renderAll() {
   let pending = false;
+  const live = /* @__PURE__ */ new Map();
   for (const f2 of [...figs]) {
     if (f2.dead) {
       figs.delete(f2);
       continue;
     }
     if (!f2.el.isConnected) {
-      if (f2.seen || Date.now() - f2.born > 15e3) {
-        f2.destroy();
-        figs.delete(f2);
-      } else {
-        pending = true;
-      }
+      f2.pause();
+      live.set(f2, false);
+      if (!f2.seen && Date.now() - f2.born < 15e3) pending = true;
       continue;
     }
     f2.seen = true;
@@ -53016,10 +53053,15 @@ function renderAll() {
       f2.scroller = s2;
       if (s2) bindScroller(s2);
     }
-    f2.render();
+    live.set(f2, f2.render());
   }
-  const live = [...figs].filter((f2) => !f2.dead && f2.el.isConnected).sort((a2, b2) => a2.dist - b2.dist);
-  live.forEach((f2, i2) => f2.manageAnim(i2 < MAX_ANIMS && f2.dist < 1.3));
+  const list = [...live.keys()];
+  const want = pickAnims(
+    list.map((f2) => ({ live: live.get(f2) === true, dist: f2.dist })),
+    MAX_ANIMS,
+    1.3
+  );
+  list.forEach((f2, i2) => f2.manageAnim(want[i2]));
   unbindUnused();
   if (pending) setTimeout(requestRender, 100);
 }
@@ -53124,6 +53166,15 @@ function installStory(plugin, http) {
     if (!(file instanceof import_obsidian5.TFile)) return;
     const sec = ctx.getSectionInfo(el);
     if (!sec) return;
+    const life = new import_obsidian5.MarkdownRenderChild(el);
+    const owned = [];
+    let gone = false;
+    life.onunload = () => {
+      gone = true;
+      for (const f2 of owned) f2.destroy();
+      owned.length = 0;
+    };
+    ctx.addChild(life);
     const times = await timesOf(file);
     const hits = [];
     times.forEach((t2, k) => {
@@ -53142,7 +53193,7 @@ function installStory(plugin, http) {
       if (el.querySelector(`[data-rf-img="${CSS.escape(im.key)}"]`)) continue;
       const fig = await buildFigure(manifestUrl, im);
       if (!fig) continue;
-      if (el.querySelector(`[data-rf-img="${CSS.escape(im.key)}"]`)) {
+      if (gone || el.querySelector(`[data-rf-img="${CSS.escape(im.key)}"]`)) {
         fig.destroy();
         continue;
       }
@@ -53154,6 +53205,7 @@ function installStory(plugin, http) {
       } else {
         el.append(fig.el);
       }
+      owned.push(fig);
       addFigure(fig);
     }
   });
@@ -53162,6 +53214,7 @@ function installStory(plugin, http) {
     void store.whenIdle();
   });
   plugin.registerEvent(app.workspace.on("layout-change", requestRender));
+  plugin.registerEvent(app.workspace.on("active-leaf-change", requestRender));
 }
 
 // src/ui/settings/SettingsTab.ts

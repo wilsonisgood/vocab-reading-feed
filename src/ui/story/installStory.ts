@@ -1,6 +1,6 @@
 // Story illustrations in reading mode (METHOD §1.3): notes with `rf-source: story` + `rf-images` get their pictures
 // inserted after the paragraph named by `after`, with ink-wash, light-and-shade and element effects on scroll.
-import { TFile, type MarkdownPostProcessorContext, type Plugin } from "obsidian";
+import { MarkdownRenderChild, TFile, type MarkdownPostProcessorContext, type Plugin } from "obsidian";
 import type { HttpPort } from "../../core/ports";
 import type { ParagraphTime } from "../../core/types";
 import { parseTimestamps } from "../../core/note/parse";
@@ -103,6 +103,18 @@ export function installStory(plugin: Plugin, http: HttpPort): void {
     const sec = ctx.getSectionInfo(el);
     if (!sec) return;
 
+    // Figures live as long as this rendered section: Obsidian keeps the section element while it is scrolled out of
+    // the DOM and re-attaches it without re-running post-processors, and unloads this child when it drops the section.
+    const life = new MarkdownRenderChild(el);
+    const owned: Figure[] = [];
+    let gone = false;
+    life.onunload = () => {
+      gone = true;
+      for (const f of owned) f.destroy();
+      owned.length = 0;
+    };
+    ctx.addChild(life);
+
     const times = await timesOf(file);
     const hits: number[] = [];
     times.forEach((t, k) => {
@@ -123,8 +135,8 @@ export function installStory(plugin: Plugin, http: HttpPort): void {
       if (el.querySelector(`[data-rf-img="${CSS.escape(im.key)}"]`)) continue;
       const fig = await buildFigure(manifestUrl, im);
       if (!fig) continue;
-      // Another run of this processor may have inserted it while we were loading.
-      if (el.querySelector(`[data-rf-img="${CSS.escape(im.key)}"]`)) {
+      // The section was dropped, or another run of this processor inserted it, while we were loading.
+      if (gone || el.querySelector(`[data-rf-img="${CSS.escape(im.key)}"]`)) {
         fig.destroy();
         continue;
       }
@@ -137,6 +149,7 @@ export function installStory(plugin: Plugin, http: HttpPort): void {
       } else {
         el.append(fig.el);
       }
+      owned.push(fig);
       addFigure(fig);
     }
   });
@@ -146,4 +159,6 @@ export function installStory(plugin: Plugin, http: HttpPort): void {
     void store.whenIdle();
   });
   plugin.registerEvent(app.workspace.on("layout-change", requestRender));
+  // Switching tabs hides the old view without a scroll: re-measure so its effects pause.
+  plugin.registerEvent(app.workspace.on("active-leaf-change", requestRender));
 }

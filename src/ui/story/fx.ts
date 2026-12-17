@@ -148,6 +148,20 @@ function warpMesh(E: Env, rect: number[], nx: number, ny: number, disp: (x: numb
 
 const sprite = (E: Env, name: string): any => new PX.Sprite(E.tex[name]);
 
+/**
+ * Every Pixi renderer hangs its scheduler (texture GC) on the global Ticker.system, which then requests a frame
+ * forever while any app exists, even when every figure is paused. Pixi is only used here, so Ticker.system runs
+ * only while at least one effect ticker does.
+ */
+let running = 0;
+function setRunning(delta: number): void {
+  running = Math.max(0, running + delta);
+  const sys = PX.Ticker.system;
+  sys.autoStart = false;
+  if (running > 0 && !sys.started) sys.start();
+  else if (running === 0 && sys.started) sys.stop();
+}
+
 const FX: Record<string, (c: C, E: Env) => Upd> = {
   rain(c, E) {
     const C0 = new PX.Container();
@@ -594,6 +608,10 @@ export async function createAnim(opts: {
       autoStart: false,
       preference: "webgl",
     });
+    // No pointer interaction here. Detach Pixi's event system (a capturing document pointermove listener and
+    // touch-action: none on the canvas otherwise). Pixi's own destroy() makes the same call.
+    app.renderer.events?.setTargetElement(null as unknown as HTMLElement);
+    setRunning(0); // init re-armed Ticker.system (SchedulerSystem); stop it again unless an effect is running
     const a = app;
     const E: Env = {
       app: a,
@@ -636,8 +654,14 @@ export async function createAnim(opts: {
       canvas: cv,
       sync(visible, filter, transform) {
         if (dead) return;
-        if (visible && !a.ticker.started) a.ticker.start();
-        if (!visible && a.ticker.started) a.ticker.stop();
+        if (visible && !a.ticker.started) {
+          a.ticker.start();
+          setRunning(+1);
+        }
+        if (!visible && a.ticker.started) {
+          a.ticker.stop();
+          setRunning(-1);
+        }
         cv.style.filter = filter;
         cv.style.transform = transform;
       },
@@ -645,6 +669,7 @@ export async function createAnim(opts: {
         if (dead) return;
         dead = true;
         try {
+          if (a.ticker.started) setRunning(-1);
           a.ticker.stop();
           a.destroy(true, { children: true, texture: true });
         } catch {

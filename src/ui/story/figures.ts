@@ -2,6 +2,7 @@
 // every live figure (ported from story_no1 demo `render` / `animManage`).
 import { at, inkProgress, lightProgress, lightWeight, mix, presetKeys } from "../../core/story/light";
 import type { StoryImage } from "../../core/story/types";
+import { pickAnims } from "../../core/story/schedule";
 import { createAnim, type Anim } from "./fx";
 import { InkLayer, inkGl } from "./ink";
 
@@ -126,10 +127,15 @@ export class Figure {
     return { c: (top + r.height / 2) / sr.height, top, bottom, sh: sr.height };
   }
 
-  render(): void {
-    if (this.reduce || this.dead) return;
+  /** Paint for the current scroll position. False when it cannot be measured (hidden tab): effects pause. */
+  render(): boolean {
+    if (this.dead) return false;
     const m = this.measure();
-    if (!m) return;
+    if (!m || this.frame.getBoundingClientRect().height === 0) {
+      this.pause();
+      return false;
+    }
+    if (this.reduce) return true;
     const { c, top, bottom, sh } = m;
     this.dist = Math.abs(c - 0.5);
     const onScreen = bottom > -50 && top < sh + 50;
@@ -138,6 +144,13 @@ export class Figure {
       const vis = bottom > 0 && top < sh;
       this.anim.sync(vis, this.img.style.filter, this.img.style.transform);
     }
+    return true;
+  }
+
+  /** Not on screen any more (section virtualized away, tab hidden): stop the ticker; the runtime drops Pixi. */
+  pause(): void {
+    this.dist = Infinity;
+    this.anim?.sync(false, this.img.style.filter, this.img.style.transform);
   }
 
   private paint(c: number): void {
@@ -253,19 +266,19 @@ function unbindUnused(): void {
 
 function renderAll(): void {
   let pending = false;
+  const live = new Map<Figure, boolean>();
   for (const f of [...figs]) {
     if (f.dead) {
       figs.delete(f);
       continue;
     }
     if (!f.el.isConnected) {
-      // Not attached yet (sections are built off-screen first) → wait a little; once seen then removed → virtualized.
-      if (f.seen || Date.now() - f.born > 15000) {
-        f.destroy();
-        figs.delete(f);
-      } else {
-        pending = true;
-      }
+      // Out of the DOM: either not attached yet (sections are built off-screen first) or its section was virtualized
+      // away. Obsidian re-attaches the same element without re-running post-processors, so the figure is kept
+      // (paused, Pixi released) and destroyed only when its section unloads (installStory's MarkdownRenderChild).
+      f.pause();
+      live.set(f, false);
+      if (!f.seen && Date.now() - f.born < 15000) pending = true;
       continue;
     }
     f.seen = true;
@@ -274,11 +287,16 @@ function renderAll(): void {
       f.scroller = s;
       if (s) bindScroller(s);
     }
-    f.render();
+    live.set(f, f.render());
   }
-  // Element effects: only the nearest MAX_ANIMS figures that are within ~1.3 screens.
-  const live = [...figs].filter((f) => !f.dead && f.el.isConnected).sort((a, b) => a.dist - b.dist);
-  live.forEach((f, i) => f.manageAnim(i < MAX_ANIMS && f.dist < 1.3));
+  // Element effects: only the nearest MAX_ANIMS live figures within ~1.3 screens.
+  const list = [...live.keys()];
+  const want = pickAnims(
+    list.map((f) => ({ live: live.get(f) === true, dist: f.dist })),
+    MAX_ANIMS,
+    1.3,
+  );
+  list.forEach((f, i) => f.manageAnim(want[i]));
   unbindUnused();
   if (pending) setTimeout(requestRender, 100);
 }
